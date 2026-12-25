@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #cbd5e1; }
+      #root { position: relative; width: 100%; height: 100%; }
+      #root > div { position: absolute; inset: 0; }
+      #captions { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="65.427" data-width="1080" data-height="1920">
+      <div id="sh01_alo_echo_hook" data-composition-id="sh01_alo_echo_hook" data-composition-src="compositions/sh01_alo_echo_hook.html" data-start="0.000" data-duration="7.604" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh02_teu_looks_around" data-composition-id="sh02_teu_looks_around" data-composition-src="compositions/sh02_teu_looks_around.html" data-start="7.604" data-duration="6.038" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh03_tep_kinh_enter" data-composition-id="sh03_tep_kinh_enter" data-composition-src="compositions/sh03_tep_kinh_enter.html" data-start="13.642" data-duration="6.109" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh04_hard_walls_bounce" data-composition-id="sh04_hard_walls_bounce" data-composition-src="compositions/sh04_hard_walls_bounce.html" data-start="19.751" data-duration="7.667" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh05_echo_overlap_ecu" data-composition-id="sh05_echo_overlap_ecu" data-composition-src="compositions/sh05_echo_overlap_ecu.html" data-start="27.418" data-duration="5.871" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh06_rug_curtain_setup" data-composition-id="sh06_rug_curtain_setup" data-composition-src="compositions/sh06_rug_curtain_setup.html" data-start="33.289" data-duration="6.799" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh07_soft_absorb_ecu" data-composition-id="sh07_soft_absorb_ecu" data-composition-src="compositions/sh07_soft_absorb_ecu.html" data-start="40.088" data-duration="7.599" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh08_room_calm_ms" data-composition-id="sh08_room_calm_ms" data-composition-src="compositions/sh08_room_calm_ms.html" data-start="47.687" data-duration="4.283" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh09_teu_test_alo_cu" data-composition-id="sh09_teu_test_alo_cu" data-composition-src="compositions/sh09_teu_test_alo_cu.html" data-start="51.970" data-duration="7.328" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh10_friends_laugh_end" data-composition-id="sh10_friends_laugh_end" data-composition-src="compositions/sh10_friends_laugh_end.html" data-start="59.298" data-duration="6.129" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="65.427" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="65.427" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

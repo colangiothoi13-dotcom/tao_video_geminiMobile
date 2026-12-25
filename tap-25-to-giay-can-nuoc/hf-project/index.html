@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #99f6e4; }
+      #root { position: relative; width: 100%; height: 100%; }
+      #root > div { position: absolute; inset: 0; }
+      #captions { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="52.019" data-width="1080" data-height="1920">
+      <div id="sh01_sink_bet_hook" data-composition-id="sh01_sink_bet_hook" data-composition-src="compositions/sh01_sink_bet_hook.html" data-start="0.000" data-duration="9.764" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh02_press_flip_cu" data-composition-id="sh02_press_flip_cu" data-composition-src="compositions/sh02_press_flip_cu.html" data-start="9.764" data-duration="5.984" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh03_teu_shocked_ms" data-composition-id="sh03_teu_shocked_ms" data-composition-src="compositions/sh03_teu_shocked_ms.html" data-start="15.748" data-duration="6.231" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh04_air_pressure_up_ecu" data-composition-id="sh04_air_pressure_up_ecu" data-composition-src="compositions/sh04_air_pressure_up_ecu.html" data-start="21.980" data-duration="6.740" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh05_wet_rim_seal_ecu" data-composition-id="sh05_wet_rim_seal_ecu" data-composition-src="compositions/sh05_wet_rim_seal_ecu.html" data-start="28.719" data-duration="5.937" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh06_teu_pokes_corner_cu" data-composition-id="sh06_teu_pokes_corner_cu" data-composition-src="compositions/sh06_teu_pokes_corner_cu.html" data-start="34.657" data-duration="5.409" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh07_splash_into_sink_ms" data-composition-id="sh07_splash_into_sink_ms" data-composition-src="compositions/sh07_splash_into_sink_ms.html" data-start="40.066" data-duration="5.295" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh08_towel_laugh_end" data-composition-id="sh08_towel_laugh_end" data-composition-src="compositions/sh08_towel_laugh_end.html" data-start="45.360" data-duration="6.658" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="52.019" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="52.019" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

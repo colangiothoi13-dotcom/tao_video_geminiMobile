@@ -1,0 +1,338 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 62.4478,
+  "total_frames_30fps": 1873,
+  "scenes": [
+    {
+      "id": "sh01_mirror_wave_hook",
+      "start": 0.0,
+      "end": 5.975,
+      "duration": 5.975,
+      "clauses": [
+        {
+          "id": "sh01_mirror_wave_hook_0",
+          "text": "Na giơ tay phải đeo vòng đỏ lên trước gương phòng thử đồ, vậy mà bóng phản chiếu lại giơ đúng tay trái lên vẫy chào.",
+          "subs": [
+            "Na giơ tay phải đeo vòng đỏ lên trước gương phòng thử đồ,",
+            "vậy mà bóng phản chiếu lại giơ đúng tay trái",
+            "lên vẫy chào."
+          ],
+          "start": 0.0,
+          "end": 5.975,
+          "duration": 5.975
+        }
+      ]
+    },
+    {
+      "id": "sh02_head_to_toe_tilt",
+      "start": 5.975,
+      "end": 12.8354,
+      "duration": 6.8604,
+      "clauses": [
+        {
+          "id": "sh02_head_to_toe_tilt_0",
+          "text": "Na nghiêng đầu nhìn từ cái nơ trên tóc xuống tới đôi giày: đầu vẫn ở trên, chân vẫn ở dưới, chẳng có gì lộn ngược cả.",
+          "subs": [
+            "Na nghiêng đầu nhìn từ cái nơ trên tóc xuống tới đôi giày:",
+            "đầu vẫn ở trên, chân vẫn ở dưới,",
+            "chẳng có gì lộn ngược cả."
+          ],
+          "start": 5.975,
+          "end": 12.6154,
+          "duration": 6.6404
+        }
+      ]
+    },
+    {
+      "id": "sh03_dressing_room_ws",
+      "start": 12.8354,
+      "end": 18.7818,
+      "duration": 5.9464,
+      "clauses": [
+        {
+          "id": "sh03_dressing_room_ws_0",
+          "text": "Thấy Na đứng xoay qua xoay lại mãi, Kính bước từ sau rèm cửa ra cùng một tấm nhựa trong suốt ghi chữ tên Na.",
+          "subs": [
+            "Thấy Na đứng xoay qua xoay lại mãi,",
+            "Kính bước từ sau rèm cửa ra cùng một tấm nhựa trong suốt",
+            "ghi chữ tên Na."
+          ],
+          "start": 12.8354,
+          "end": 18.7818,
+          "duration": 5.9464
+        }
+      ]
+    },
+    {
+      "id": "sh04_kinh_clear_card_ots",
+      "start": 18.7818,
+      "end": 24.2238,
+      "duration": 5.442,
+      "clauses": [
+        {
+          "id": "sh04_kinh_clear_card_ots_0",
+          "text": "Kính giữ thẳng tấm nhựa hướng vào mặt gương: kỳ lạ chưa, dòng chữ trong gương vẫn đọc xuôi ngon ơ!",
+          "subs": [
+            "Kính giữ thẳng tấm nhựa hướng vào mặt gương:",
+            "kỳ lạ chưa, dòng chữ trong gương vẫn đọc xuôi ngon ơ!"
+          ],
+          "start": 18.7818,
+          "end": 24.2238,
+          "duration": 5.442
+        }
+      ]
+    },
+    {
+      "id": "sh05_paper_flip_demo_ms",
+      "start": 24.2238,
+      "end": 30.5093,
+      "duration": 6.2855,
+      "clauses": [
+        {
+          "id": "sh05_paper_flip_demo_ms_0",
+          "text": "Rồi cậu lấy tấm bìa giấy đục, tự tay xoay ngang một nửa vòng để úp mặt chữ vào gương. Lúc này chữ mới bị ngược.",
+          "subs": [
+            "Rồi cậu lấy tấm bìa giấy đục, tự tay xoay ngang một nửa vòng",
+            "để úp mặt chữ vào gương.",
+            "Lúc này chữ mới bị ngược."
+          ],
+          "start": 24.2238,
+          "end": 30.2893,
+          "duration": 6.0655
+        }
+      ]
+    },
+    {
+      "id": "sh06_z_axis_diagram_ecu",
+      "start": 30.5093,
+      "end": 38.7733,
+      "duration": 8.2641,
+      "clauses": [
+        {
+          "id": "sh06_z_axis_diagram_ecu_0",
+          "text": "Trước gương chẳng hề đảo trái sang phải đâu. Thứ duy nhất nó lật ngược là chiều trước với sau: mũi bạn hướng vào kính thì ảnh phản chiếu hướng ngược ra ngoài.",
+          "subs": [
+            "Trước gương chẳng hề đảo trái sang phải đâu.",
+            "Thứ duy nhất nó lật ngược là chiều trước với sau:",
+            "mũi bạn hướng vào kính thì ảnh phản chiếu hướng ngược ra ngoài."
+          ],
+          "start": 30.5093,
+          "end": 38.7733,
+          "duration": 8.2641
+        }
+      ]
+    },
+    {
+      "id": "sh07_glove_flip_ecu",
+      "start": 38.7733,
+      "end": 45.3711,
+      "duration": 6.5978,
+      "clauses": [
+        {
+          "id": "sh07_glove_flip_ecu_0",
+          "text": "Hệt như lúc bạn lộn trái một chiếc găng tay: trên vẫn trên, trái vẫn trái, chỉ có mặt trước đổi chỗ thành mặt sau.",
+          "subs": [
+            "Hệt như lúc bạn lộn trái một chiếc găng tay:",
+            "trên vẫn trên, trái vẫn trái,",
+            "chỉ có mặt trước đổi chỗ thành mặt sau."
+          ],
+          "start": 38.7733,
+          "end": 45.1511,
+          "duration": 6.3778
+        }
+      ]
+    },
+    {
+      "id": "sh08_top_bottom_check_ms",
+      "start": 45.3711,
+      "end": 51.969,
+      "duration": 6.5979,
+      "clauses": [
+        {
+          "id": "sh08_top_bottom_check_ms_0",
+          "text": "Kính lật tấm bìa từ trên xuống dưới, chữ trong gương liền lộn ngược đầu ngay trước mắt Na.",
+          "subs": [
+            "Kính lật tấm bìa từ trên xuống dưới,",
+            "chữ trong gương liền lộn ngược đầu ngay trước mắt Na."
+          ],
+          "start": 45.3711,
+          "end": 51.969,
+          "duration": 6.5979
+        }
+      ]
+    },
+    {
+      "id": "sh09_mirror_wink_end",
+      "start": 51.969,
+      "end": 62.4478,
+      "duration": 10.4788,
+      "clauses": [
+        {
+          "id": "sh09_mirror_wink_end_0",
+          "text": "Na bật cười nháy mắt với chính mình trong gương, rồi rút tấm nhựa cất gọn vào túi áo như vừa nắm trọn bí mật của tiệm thử đồ.",
+          "subs": [
+            "Na bật cười nháy mắt với chính mình trong gương,",
+            "rồi rút tấm nhựa cất gọn vào túi áo",
+            "như vừa nắm trọn bí mật của tiệm thử đồ."
+          ],
+          "start": 51.969,
+          "end": 61.9978,
+          "duration": 10.0288
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_mirror_wave_hook",
+      "text": "Na giơ tay phải đeo vòng đỏ lên trước gương phòng thử đồ,",
+      "start": 0.0,
+      "end": 2.9875
+    },
+    {
+      "scene": "sh01_mirror_wave_hook",
+      "text": "vậy mà bóng phản chiếu lại giơ đúng tay trái",
+      "start": 2.9875,
+      "end": 5.2936
+    },
+    {
+      "scene": "sh01_mirror_wave_hook",
+      "text": "lên vẫy chào.",
+      "start": 5.2936,
+      "end": 5.975
+    },
+    {
+      "scene": "sh02_head_to_toe_tilt",
+      "text": "Na nghiêng đầu nhìn từ cái nơ trên tóc xuống tới đôi giày:",
+      "start": 5.975,
+      "end": 9.3241
+    },
+    {
+      "scene": "sh02_head_to_toe_tilt",
+      "text": "đầu vẫn ở trên, chân vẫn ở dưới,",
+      "start": 9.3241,
+      "end": 11.1718
+    },
+    {
+      "scene": "sh02_head_to_toe_tilt",
+      "text": "chẳng có gì lộn ngược cả.",
+      "start": 11.1718,
+      "end": 12.6154
+    },
+    {
+      "scene": "sh03_dressing_room_ws",
+      "text": "Thấy Na đứng xoay qua xoay lại mãi,",
+      "start": 12.8354,
+      "end": 14.7988
+    },
+    {
+      "scene": "sh03_dressing_room_ws",
+      "text": "Kính bước từ sau rèm cửa ra cùng một tấm nhựa trong suốt",
+      "start": 14.7988,
+      "end": 17.9403
+    },
+    {
+      "scene": "sh03_dressing_room_ws",
+      "text": "ghi chữ tên Na.",
+      "start": 17.9403,
+      "end": 18.7818
+    },
+    {
+      "scene": "sh04_kinh_clear_card_ots",
+      "text": "Kính giữ thẳng tấm nhựa hướng vào mặt gương:",
+      "start": 18.7818,
+      "end": 21.2503
+    },
+    {
+      "scene": "sh04_kinh_clear_card_ots",
+      "text": "kỳ lạ chưa, dòng chữ trong gương vẫn đọc xuôi ngon ơ!",
+      "start": 21.2503,
+      "end": 24.2238
+    },
+    {
+      "scene": "sh05_paper_flip_demo_ms",
+      "text": "Rồi cậu lấy tấm bìa giấy đục, tự tay xoay ngang một nửa vòng",
+      "start": 24.2238,
+      "end": 27.5626
+    },
+    {
+      "scene": "sh05_paper_flip_demo_ms",
+      "text": "để úp mặt chữ vào gương.",
+      "start": 27.5626,
+      "end": 28.8981
+    },
+    {
+      "scene": "sh05_paper_flip_demo_ms",
+      "text": "Lúc này chữ mới bị ngược.",
+      "start": 28.8981,
+      "end": 30.2893
+    },
+    {
+      "scene": "sh06_z_axis_diagram_ecu",
+      "text": "Trước gương chẳng hề đảo trái sang phải đâu.",
+      "start": 30.5093,
+      "end": 32.8401
+    },
+    {
+      "scene": "sh06_z_axis_diagram_ecu",
+      "text": "Thứ duy nhất nó lật ngược là chiều trước với sau:",
+      "start": 32.8401,
+      "end": 35.4359
+    },
+    {
+      "scene": "sh06_z_axis_diagram_ecu",
+      "text": "mũi bạn hướng vào kính thì ảnh phản chiếu hướng ngược ra ngoài.",
+      "start": 35.4359,
+      "end": 38.7733
+    },
+    {
+      "scene": "sh07_glove_flip_ecu",
+      "text": "Hệt như lúc bạn lộn trái một chiếc găng tay:",
+      "start": 38.7733,
+      "end": 41.2789
+    },
+    {
+      "scene": "sh07_glove_flip_ecu",
+      "text": "trên vẫn trên, trái vẫn trái,",
+      "start": 41.2789,
+      "end": 42.9303
+    },
+    {
+      "scene": "sh07_glove_flip_ecu",
+      "text": "chỉ có mặt trước đổi chỗ thành mặt sau.",
+      "start": 42.9303,
+      "end": 45.1511
+    },
+    {
+      "scene": "sh08_top_bottom_check_ms",
+      "text": "Kính lật tấm bìa từ trên xuống dưới,",
+      "start": 45.3711,
+      "end": 48.0399
+    },
+    {
+      "scene": "sh08_top_bottom_check_ms",
+      "text": "chữ trong gương liền lộn ngược đầu ngay trước mắt Na.",
+      "start": 48.0399,
+      "end": 51.969
+    },
+    {
+      "scene": "sh09_mirror_wink_end",
+      "text": "Na bật cười nháy mắt với chính mình trong gương,",
+      "start": 51.969,
+      "end": 55.8827
+    },
+    {
+      "scene": "sh09_mirror_wink_end",
+      "text": "rồi rút tấm nhựa cất gọn vào túi áo",
+      "start": 55.8827,
+      "end": 58.7364
+    },
+    {
+      "scene": "sh09_mirror_wink_end",
+      "text": "như vừa nắm trọn bí mật của tiệm thử đồ.",
+      "start": 58.7364,
+      "end": 61.9978
+    }
+  ]
+}

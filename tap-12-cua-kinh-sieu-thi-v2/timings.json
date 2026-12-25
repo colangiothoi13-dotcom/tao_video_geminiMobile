@@ -1,0 +1,272 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.03x)",
+  "atempo": 1.03,
+  "total_duration": 45.0915,
+  "total_frames_30fps": 1353,
+  "scenes": [
+    {
+      "id": "sh01_door_open_bonk_hook",
+      "start": 0.0,
+      "end": 3.9805,
+      "duration": 3.9805,
+      "clauses": [
+        {
+          "id": "sh01_door_open_bonk_hook_0",
+          "text": "Cửa siêu thị mở toang. Tếu vẫn đâm sầm vào kính!",
+          "subs": [
+            "Cửa siêu thị mở toang.",
+            "Tếu vẫn đâm sầm vào kính!"
+          ],
+          "start": 0.0,
+          "end": 3.9805,
+          "duration": 3.9805
+        }
+      ]
+    },
+    {
+      "id": "sh02_rub_forehead_na_pass",
+      "start": 3.9805,
+      "end": 11.3056,
+      "duration": 7.3251,
+      "clauses": [
+        {
+          "id": "sh02_rub_forehead_na_pass_0",
+          "text": "Cậu xoa trán, nhìn Na đi vào ngon lành. Ủa, sao cùng một cái cửa mà chỉ mình Tếu bị u đầu?",
+          "subs": [
+            "Cậu xoa trán, nhìn Na đi vào ngon lành.",
+            "Ủa, sao cùng một cái cửa",
+            "mà chỉ mình Tếu bị u đầu?"
+          ],
+          "start": 3.9805,
+          "end": 11.0856,
+          "duration": 7.1051
+        }
+      ]
+    },
+    {
+      "id": "sh03_teu_sees_icecream_pov",
+      "start": 11.3056,
+      "end": 19.299,
+      "duration": 7.9934,
+      "clauses": [
+        {
+          "id": "sh03_teu_sees_icecream_pov_0",
+          "text": "Lúc nãy, từ bên kia đường, Tếu đã trông thấy một cây kem dâu to tướng. Mắt cứ dán vào cây kem, chân thì nhắm thẳng hướng đó mà chạy.",
+          "subs": [
+            "Lúc nãy, từ bên kia đường, Tếu đã trông thấy",
+            "một cây kem dâu to tướng. Mắt cứ dán vào cây kem,",
+            "chân thì nhắm thẳng hướng đó mà chạy."
+          ],
+          "start": 11.3056,
+          "end": 19.299,
+          "duration": 7.9934
+        }
+      ]
+    },
+    {
+      "id": "sh04_kinh_signals_look",
+      "start": 19.299,
+      "end": 22.348,
+      "duration": 3.0491,
+      "clauses": [
+        {
+          "id": "sh04_kinh_signals_look_0",
+          "text": "Kính ra hiệu cho Tếu nhìn kỹ cây kem thêm lần nữa.",
+          "subs": [
+            "Kính ra hiệu cho Tếu nhìn kỹ",
+            "cây kem thêm lần nữa."
+          ],
+          "start": 19.299,
+          "end": 22.128,
+          "duration": 2.8291
+        }
+      ]
+    },
+    {
+      "id": "sh05_na_exits_door_slides",
+      "start": 22.348,
+      "end": 29.5752,
+      "duration": 7.2271,
+      "clauses": [
+        {
+          "id": "sh05_na_exits_door_slides_0",
+          "text": "Na bước ra. Hai cánh cửa trượt sang hai bên. Riêng cây kem vẫn nằm nguyên ngay trước trán Tếu.",
+          "subs": [
+            "Na bước ra. Hai cánh cửa trượt sang hai bên.",
+            "Riêng cây kem vẫn nằm nguyên ngay trước trán Tếu."
+          ],
+          "start": 22.348,
+          "end": 29.5752,
+          "duration": 7.2271
+        }
+      ]
+    },
+    {
+      "id": "sh06_fixed_glass_reveal",
+      "start": 29.5752,
+      "end": 35.4369,
+      "duration": 5.8617,
+      "clauses": [
+        {
+          "id": "sh06_fixed_glass_reveal_0",
+          "text": "Hóa ra hình cây kem được dán trên tấm kính cố định. Lối vào ở ngay bên cạnh.",
+          "subs": [
+            "Hóa ra hình cây kem được dán trên tấm kính cố định.",
+            "Lối vào ở ngay bên cạnh."
+          ],
+          "start": 29.5752,
+          "end": 35.2169,
+          "duration": 5.6417
+        }
+      ]
+    },
+    {
+      "id": "sh07_teu_grope_exit_ms",
+      "start": 35.4369,
+      "end": 40.9982,
+      "duration": 5.5613,
+      "clauses": [
+        {
+          "id": "sh07_teu_grope_exit_ms_0",
+          "text": "Lúc đi ra, Tếu cầm chắc cây kem dâu trong một tay. Tay kia cứ quờ quờ phía trước.",
+          "subs": [
+            "Lúc đi ra, Tếu cầm chắc cây kem dâu trong một tay.",
+            "Tay kia cứ quờ quờ phía trước."
+          ],
+          "start": 35.4369,
+          "end": 40.9982,
+          "duration": 5.5613
+        }
+      ]
+    },
+    {
+      "id": "sh08_kinh_follows_grope_end",
+      "start": 40.9982,
+      "end": 45.0915,
+      "duration": 4.0933,
+      "clauses": [
+        {
+          "id": "sh08_kinh_follows_grope_end_0",
+          "text": "Kính đứng bên cạnh cũng lặng lẽ giơ tay dò đường theo ông bạn.",
+          "subs": [
+            "Kính đứng bên cạnh cũng lặng lẽ",
+            "giơ tay dò đường theo ông bạn."
+          ],
+          "start": 40.9982,
+          "end": 44.6415,
+          "duration": 3.6433
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_door_open_bonk_hook",
+      "text": "Cửa siêu thị mở toang.",
+      "start": 0.0,
+      "end": 1.8632
+    },
+    {
+      "scene": "sh01_door_open_bonk_hook",
+      "text": "Tếu vẫn đâm sầm vào kính!",
+      "start": 1.8632,
+      "end": 3.9805
+    },
+    {
+      "scene": "sh02_rub_forehead_na_pass",
+      "text": "Cậu xoa trán, nhìn Na đi vào ngon lành.",
+      "start": 3.9805,
+      "end": 7.1293
+    },
+    {
+      "scene": "sh02_rub_forehead_na_pass",
+      "text": "Ủa, sao cùng một cái cửa",
+      "start": 7.1293,
+      "end": 9.0671
+    },
+    {
+      "scene": "sh02_rub_forehead_na_pass",
+      "text": "mà chỉ mình Tếu bị u đầu?",
+      "start": 9.0671,
+      "end": 11.0856
+    },
+    {
+      "scene": "sh03_teu_sees_icecream_pov",
+      "text": "Lúc nãy, từ bên kia đường, Tếu đã trông thấy",
+      "start": 11.3056,
+      "end": 14.011
+    },
+    {
+      "scene": "sh03_teu_sees_icecream_pov",
+      "text": "một cây kem dâu to tướng. Mắt cứ dán vào cây kem,",
+      "start": 14.011,
+      "end": 17.0239
+    },
+    {
+      "scene": "sh03_teu_sees_icecream_pov",
+      "text": "chân thì nhắm thẳng hướng đó mà chạy.",
+      "start": 17.0239,
+      "end": 19.299
+    },
+    {
+      "scene": "sh04_kinh_signals_look",
+      "text": "Kính ra hiệu cho Tếu nhìn kỹ",
+      "start": 19.299,
+      "end": 20.9156
+    },
+    {
+      "scene": "sh04_kinh_signals_look",
+      "text": "cây kem thêm lần nữa.",
+      "start": 20.9156,
+      "end": 22.128
+    },
+    {
+      "scene": "sh05_na_exits_door_slides",
+      "text": "Na bước ra. Hai cánh cửa trượt sang hai bên.",
+      "start": 22.348,
+      "end": 25.7673
+    },
+    {
+      "scene": "sh05_na_exits_door_slides",
+      "text": "Riêng cây kem vẫn nằm nguyên ngay trước trán Tếu.",
+      "start": 25.7673,
+      "end": 29.5752
+    },
+    {
+      "scene": "sh06_fixed_glass_reveal",
+      "text": "Hóa ra hình cây kem được dán trên tấm kính cố định.",
+      "start": 29.5752,
+      "end": 33.4115
+    },
+    {
+      "scene": "sh06_fixed_glass_reveal",
+      "text": "Lối vào ở ngay bên cạnh.",
+      "start": 33.4115,
+      "end": 35.2169
+    },
+    {
+      "scene": "sh07_teu_grope_exit_ms",
+      "text": "Lúc đi ra, Tếu cầm chắc cây kem dâu trong một tay.",
+      "start": 35.4369,
+      "end": 38.9127
+    },
+    {
+      "scene": "sh07_teu_grope_exit_ms",
+      "text": "Tay kia cứ quờ quờ phía trước.",
+      "start": 38.9127,
+      "end": 40.9982
+    },
+    {
+      "scene": "sh08_kinh_follows_grope_end",
+      "text": "Kính đứng bên cạnh cũng lặng lẽ",
+      "start": 40.9982,
+      "end": 42.8497
+    },
+    {
+      "scene": "sh08_kinh_follows_grope_end",
+      "text": "giơ tay dò đường theo ông bạn.",
+      "start": 42.8497,
+      "end": 44.6415
+    }
+  ]
+}

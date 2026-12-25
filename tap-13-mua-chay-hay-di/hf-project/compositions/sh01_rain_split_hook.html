@@ -1,0 +1,157 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #0f172a; }
+
+    .dusk-rain-sky {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #0f172a 0%, #1e293b 48%, #334155 100%);
+    }
+    .city-silhouettes {
+      position: absolute; left: -240px; top: 680px; width: 1560px; height: 680px;
+      background: repeating-linear-gradient(90deg, #1e293b 0 140px, #0f172a 140px 260px, #172033 260px 410px);
+      opacity: 0.72;
+    }
+    .streetlamp-glow {
+      position: absolute; right: 120px; top: 260px; width: 420px; height: 420px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(253,224,71,0.45) 0%, rgba(253,224,71,0) 70%);
+    }
+    .wet-asphalt {
+      position: absolute; left: -240px; top: 1335px; width: 1560px; height: 740px;
+      background: linear-gradient(180deg, #334155 0%, #1e293b 45%, #0f172a 100%);
+      border-top: 10px solid #64748b;
+    }
+    .shelter-warm-bg {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #1e293b 0%, #2d3748 45%, #3b2f2f 100%);
+    }
+    .shelter-awning {
+      position: absolute; left: -80px; top: 0; width: 1240px; height: 220px;
+      background: repeating-linear-gradient(90deg, #b45309 0 90px, #fef3c7 90px 180px);
+      border-bottom: 14px solid #78350f;
+    }
+    .shelter-lamp {
+      position: absolute; left: 50%; top: 200px; transform: translateX(-50%);
+      width: 960px; height: 820px;
+      background: radial-gradient(circle, rgba(254,240,138,0.34) 0%, rgba(254,240,138,0) 70%);
+    }
+    .physics-dark-bg {
+      position: absolute; inset: -160px;
+      background: radial-gradient(circle at 50% 42%, #1e3a5f 0%, #0f172a 70%, #020617 100%);
+    }
+    .fg-lamp-post {
+      position: absolute; left: 40px; top: -60px; width: 44px; height: 2040px;
+      background: linear-gradient(90deg, #020617, #1e293b);
+      opacity: 0.72;
+    }
+    .sky-question {
+      padding: 12px 30px; border-radius: 999px;
+      background: rgba(255, 250, 232, 0.96); color: #1c1917;
+      border: 5px solid #1c1917; font-size: 30px; font-weight: 800;
+      box-shadow: 0 8px 0 rgba(28,25,23,0.85);
+    }
+
+    .sh01_rain_split_hook-cam { transform-origin: 540px 1040px; }
+
+  </style>
+  <div id="root" data-composition-id="sh01_rain_split_hook" data-width="1080" data-height="1920">
+    <div id="sh01_rain_split_hook-far" class="layer">
+      <div class="dusk-rain-sky"></div>
+      <div class="city-silhouettes"></div>
+      <div class="streetlamp-glow"></div>
+    </div>
+    <div id="sh01_rain_split_hook-floor" class="layer sh01_rain_split_hook-cam"><div class="wet-asphalt"></div></div>
+    <div id="sh01_rain_split_hook-mid" class="layer sh01_rain_split_hook-cam">
+      <video id="sh01_rain_split_hook-stage" class="clip stage-vid-full" muted src="assets/clips/sh01_rain_split_hook.webm" data-start="0" data-duration="5.975" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+    <div id="sh01_rain_split_hook-fg" class="layer fg-layer sh01_rain_split_hook-cam">
+    <div class="fg-lamp-post"></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh01_rain_split_hook-fg", { x: 960 }, { x: -240, duration: 5.975, ease: "none" }, 0);
+    window.__timelines["sh01_rain_split_hook"] = tl;
+  </script>
+</template>

@@ -1,0 +1,129 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #78350f; }
+
+    .topdown-wood {
+      position: absolute; inset: -160px;
+      background:
+        repeating-linear-gradient(90deg, rgba(92,45,12,0.14) 0 4px, transparent 4px 135px),
+        radial-gradient(circle at 50% 48%, #d99b56 0%, #b87434 55%, #7c471b 100%);
+    }
+    .bamboo-mat {
+      position: absolute; left: 70px; top: 360px; width: 940px; height: 1080px; border-radius: 36px;
+      background: rgba(254,243,199,0.22); border: 6px dashed rgba(120,53,15,0.38);
+    }
+    .dining-warm {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #451a03 0%, #78350f 18%, #fef3c7 19%, #fde68a 64%, #92400e 65%, #78350f 100%);
+    }
+    .pendant-glow {
+      position: absolute; left: 190px; top: 140px; width: 700px; height: 520px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(254,240,138,0.46) 0%, rgba(254,240,138,0) 70%);
+    }
+    .round-table {
+      position: absolute; left: -60px; top: 1220px; width: 1200px; height: 740px; border-radius: 50% 50% 0 0;
+      background: linear-gradient(180deg, #d97706 0%, #b45309 38%, #78350f 100%);
+      border-top: 12px solid #92400e;
+    }
+    .illusion-dark {
+      position: absolute; inset: -160px;
+      background: radial-gradient(circle at 50% 45%, #1e293b 0%, #0f172a 75%, #020617 100%);
+    }
+
+    .sh07_small_bowl_full-cam { transform-origin: 540px 960px; }
+
+  </style>
+  <div id="root" data-composition-id="sh07_small_bowl_full" data-width="1080" data-height="1920">
+    <div id="sh07_small_bowl_full-far" class="layer"><div class="illusion-dark"></div></div>
+    <div id="sh07_small_bowl_full-floor" class="layer sh07_small_bowl_full-cam"></div>
+    <div id="sh07_small_bowl_full-mid" class="layer sh07_small_bowl_full-cam">
+      <video id="sh07_small_bowl_full-stage" class="clip stage-vid-full" muted src="assets/clips/sh07_small_bowl_full.webm" data-start="0" data-duration="4.984" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["sh07_small_bowl_full"] = tl;
+  </script>
+</template>

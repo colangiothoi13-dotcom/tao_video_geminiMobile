@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #c026d3; }
+      #root { position: relative; width: 100%; height: 100%; }
+      #root > div { position: absolute; inset: 0; }
+      #captions { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="52.378" data-width="1080" data-height="1920">
+      <div id="sh01_step_dent_ball_hook" data-composition-id="sh01_step_dent_ball_hook" data-composition-src="compositions/sh01_step_dent_ball_hook.html" data-start="0.000" data-duration="8.726" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh02_dip_hot_bowl_cu" data-composition-id="sh02_dip_hot_bowl_cu" data-composition-src="compositions/sh02_dip_hot_bowl_cu.html" data-start="8.726" data-duration="7.100" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh03_dent_pops_out_ecu" data-composition-id="sh03_dent_pops_out_ecu" data-composition-src="compositions/sh03_dent_pops_out_ecu.html" data-start="15.825" data-duration="8.675" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh04_air_expands_ecu" data-composition-id="sh04_air_expands_ecu" data-composition-src="compositions/sh04_air_expands_ecu.html" data-start="24.500" data-duration="9.520" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh05_no_crack_condition_ecu" data-composition-id="sh05_no_crack_condition_ecu" data-composition-src="compositions/sh05_no_crack_condition_ecu.html" data-start="34.020" data-duration="7.169" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh06_bounce_test_ms" data-composition-id="sh06_bounce_test_ms" data-composition-src="compositions/sh06_bounce_test_ms.html" data-start="41.189" data-duration="5.636" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh07_serve_rematch_end" data-composition-id="sh07_serve_rematch_end" data-composition-src="compositions/sh07_serve_rematch_end.html" data-start="46.825" data-duration="5.553" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="52.378" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="52.378" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

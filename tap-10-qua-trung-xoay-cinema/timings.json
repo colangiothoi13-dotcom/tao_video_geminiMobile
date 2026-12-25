@@ -1,0 +1,498 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.07x)",
+  "atempo": 1.07,
+  "total_duration": 51.504,
+  "total_frames_30fps": 1545,
+  "scenes": [
+    {
+      "id": "sh01_macro_two_eggs",
+      "start": 0.0,
+      "end": 2.6152,
+      "duration": 2.6152,
+      "clauses": [
+        {
+          "id": "sh01_macro_two_eggs_0",
+          "text": "Hai quả trứng giống hệt nhau, không cần đập vỏ,",
+          "subs": [
+            "Hai quả trứng giống hệt nhau,",
+            "không cần đập vỏ,"
+          ],
+          "start": 0.0,
+          "end": 2.6152,
+          "duration": 2.6152
+        }
+      ]
+    },
+    {
+      "id": "sh02_spin_hook_ots",
+      "start": 2.6152,
+      "end": 6.2927,
+      "duration": 3.6775,
+      "clauses": [
+        {
+          "id": "sh02_spin_hook_ots_0",
+          "text": "sao chỉ xoay một vòng đã biết ngay quả nào sống, quả nào chín?",
+          "subs": [
+            "sao chỉ xoay một vòng đã biết ngay",
+            "quả nào sống, quả nào chín?"
+          ],
+          "start": 2.6152,
+          "end": 6.2927,
+          "duration": 3.6775
+        }
+      ]
+    },
+    {
+      "id": "sh03_kitchen_mixup_ws",
+      "start": 6.2927,
+      "end": 12.2388,
+      "duration": 5.9461,
+      "clauses": [
+        {
+          "id": "sh03_kitchen_mixup_ws_0",
+          "text": "Tếu lỡ trộn lẫn trứng sống với trứng luộc trên bàn,",
+          "subs": [
+            "Tếu lỡ trộn lẫn trứng sống",
+            "với trứng luộc trên bàn,"
+          ],
+          "start": 6.2927,
+          "end": 9.1841,
+          "duration": 2.8914
+        },
+        {
+          "id": "sh03_kitchen_mixup_ws_1",
+          "text": "đứng bối rối sợ đập nhầm thì toang cả bàn ăn sáng!",
+          "subs": [
+            "đứng bối rối sợ đập nhầm",
+            "thì toang cả bàn ăn sáng!"
+          ],
+          "start": 9.1841,
+          "end": 12.0188,
+          "duration": 2.8347
+        }
+      ]
+    },
+    {
+      "id": "sh04_cosau_spins_ms",
+      "start": 12.2388,
+      "end": 14.8769,
+      "duration": 2.6381,
+      "clauses": [
+        {
+          "id": "sh04_cosau_spins_ms_0",
+          "text": "Cô Sáu xoay tròn cả hai quả trứng ngay trên mặt bàn,",
+          "subs": [
+            "Cô Sáu xoay tròn cả hai quả trứng",
+            "ngay trên mặt bàn,"
+          ],
+          "start": 12.2388,
+          "end": 14.8769,
+          "duration": 2.6381
+        }
+      ]
+    },
+    {
+      "id": "sh05_finger_stop_ecu",
+      "start": 14.8769,
+      "end": 18.1515,
+      "duration": 3.2745,
+      "clauses": [
+        {
+          "id": "sh05_finger_stop_ecu_0",
+          "text": "chạm nhẹ giữ đúng một giây rồi nhấc tay ra ngay.",
+          "subs": [
+            "chạm nhẹ giữ đúng một giây",
+            "rồi nhấc tay ra ngay."
+          ],
+          "start": 14.8769,
+          "end": 18.1515,
+          "duration": 3.2745
+        }
+      ]
+    },
+    {
+      "id": "sh06_left_dead_still",
+      "start": 18.1515,
+      "end": 21.2382,
+      "duration": 3.0867,
+      "clauses": [
+        {
+          "id": "sh06_left_dead_still_0",
+          "text": "Quả bên trái đứng im phăng phắc, còn quả bên phải",
+          "subs": [
+            "Quả bên trái đứng im phăng phắc,",
+            "còn quả bên phải"
+          ],
+          "start": 18.1515,
+          "end": 21.2382,
+          "duration": 3.0867
+        }
+      ]
+    },
+    {
+      "id": "sh07_right_wobble_spin",
+      "start": 21.2382,
+      "end": 24.2003,
+      "duration": 2.9621,
+      "clauses": [
+        {
+          "id": "sh07_right_wobble_spin_0",
+          "text": "vừa buông tay lại tự động lắc lư quay tiếp!",
+          "subs": [
+            "vừa buông tay lại tự động",
+            "lắc lư quay tiếp!"
+          ],
+          "start": 21.2382,
+          "end": 23.9803,
+          "duration": 2.7421
+        }
+      ]
+    },
+    {
+      "id": "sh08_inertia_macro",
+      "start": 24.2003,
+      "end": 26.8548,
+      "duration": 2.6545,
+      "clauses": [
+        {
+          "id": "sh08_inertia_macro_0",
+          "text": "Bí mật nằm ở quán tính bên trong vỏ trứng!",
+          "subs": [
+            "Bí mật nằm ở quán tính",
+            "bên trong vỏ trứng!"
+          ],
+          "start": 24.2003,
+          "end": 26.8548,
+          "duration": 2.6545
+        }
+      ]
+    },
+    {
+      "id": "sh09_xray_boiled",
+      "start": 26.8548,
+      "end": 30.258,
+      "duration": 3.4032,
+      "clauses": [
+        {
+          "id": "sh09_xray_boiled_0",
+          "text": "Trứng chín đông thành khối đặc, chạm tay là dừng hẳn ngay.",
+          "subs": [
+            "Trứng chín đông thành khối đặc,",
+            "chạm tay là dừng hẳn ngay."
+          ],
+          "start": 26.8548,
+          "end": 30.258,
+          "duration": 3.4032
+        }
+      ]
+    },
+    {
+      "id": "sh10_xray_raw_liquid",
+      "start": 30.258,
+      "end": 33.3201,
+      "duration": 3.0621,
+      "clauses": [
+        {
+          "id": "sh10_xray_raw_liquid_0",
+          "text": "Còn trứng sống bên trong vẫn là chất lỏng trơn trượt:",
+          "subs": [
+            "Còn trứng sống bên trong",
+            "vẫn là chất lỏng trơn trượt:"
+          ],
+          "start": 30.258,
+          "end": 33.3201,
+          "duration": 3.0621
+        }
+      ]
+    },
+    {
+      "id": "sh11_xray_raw_drag",
+      "start": 33.3201,
+      "end": 37.148,
+      "duration": 3.8279,
+      "clauses": [
+        {
+          "id": "sh11_xray_raw_drag_0",
+          "text": "vỏ dừng nhưng lõi lỏng vẫn quay, kéo cả vỏ xoay tiếp!",
+          "subs": [
+            "vỏ dừng nhưng lõi lỏng vẫn quay,",
+            "kéo cả vỏ xoay tiếp!"
+          ],
+          "start": 33.3201,
+          "end": 36.928,
+          "duration": 3.6079
+        }
+      ]
+    },
+    {
+      "id": "sh12_3step_demo_bar",
+      "start": 37.148,
+      "end": 41.3853,
+      "duration": 4.2373,
+      "clauses": [
+        {
+          "id": "sh12_3step_demo_bar_0",
+          "text": "Nhớ mẹo ba giây: xoay nhẹ, chạm một tích tắc rồi nhấc tay!",
+          "subs": [
+            "Nhớ mẹo ba giây: xoay nhẹ,",
+            "chạm một tích tắc rồi nhấc tay!"
+          ],
+          "start": 37.148,
+          "end": 41.3853,
+          "duration": 4.2373
+        }
+      ]
+    },
+    {
+      "id": "sh13_verdict_pair",
+      "start": 41.3853,
+      "end": 45.1465,
+      "duration": 3.7613,
+      "clauses": [
+        {
+          "id": "sh13_verdict_pair_0",
+          "text": "Đứng im là trứng chín, tự quay tiếp là trứng sống!",
+          "subs": [
+            "Đứng im là trứng chín,",
+            "tự quay tiếp là trứng sống!"
+          ],
+          "start": 41.3853,
+          "end": 45.1465,
+          "duration": 3.7613
+        }
+      ]
+    },
+    {
+      "id": "sh14_teu_cheer_breakfast",
+      "start": 45.1465,
+      "end": 48.7264,
+      "duration": 3.5799,
+      "clauses": [
+        {
+          "id": "sh14_teu_cheer_breakfast_0",
+          "text": "Tếu mừng rỡ khen nức nở, hết sợ đập nhầm nữa rồi.",
+          "subs": [
+            "Tếu mừng rỡ khen nức nở,",
+            "hết sợ đập nhầm nữa rồi."
+          ],
+          "start": 45.1465,
+          "end": 48.7264,
+          "duration": 3.5799
+        }
+      ]
+    },
+    {
+      "id": "sh15_cosau_warm_q",
+      "start": 48.7264,
+      "end": 51.504,
+      "duration": 2.7777,
+      "clauses": [
+        {
+          "id": "sh15_cosau_warm_q_0",
+          "text": "Bạn từng đập nhầm quả trứng sống nào trong bếp chưa?",
+          "subs": [
+            "Bạn từng đập nhầm quả trứng sống",
+            "nào trong bếp chưa?"
+          ],
+          "start": 48.7264,
+          "end": 51.054,
+          "duration": 2.3277
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_macro_two_eggs",
+      "text": "Hai quả trứng giống hệt nhau,",
+      "start": 0.0,
+      "end": 1.6487
+    },
+    {
+      "scene": "sh01_macro_two_eggs",
+      "text": "không cần đập vỏ,",
+      "start": 1.6487,
+      "end": 2.6152
+    },
+    {
+      "scene": "sh02_spin_hook_ots",
+      "text": "sao chỉ xoay một vòng đã biết ngay",
+      "start": 2.6152,
+      "end": 4.665
+    },
+    {
+      "scene": "sh02_spin_hook_ots",
+      "text": "quả nào sống, quả nào chín?",
+      "start": 4.665,
+      "end": 6.2927
+    },
+    {
+      "scene": "sh03_kitchen_mixup_ws",
+      "text": "Tếu lỡ trộn lẫn trứng sống",
+      "start": 6.2927,
+      "end": 7.7962
+    },
+    {
+      "scene": "sh03_kitchen_mixup_ws",
+      "text": "với trứng luộc trên bàn,",
+      "start": 7.7962,
+      "end": 9.1841
+    },
+    {
+      "scene": "sh03_kitchen_mixup_ws",
+      "text": "đứng bối rối sợ đập nhầm",
+      "start": 9.1841,
+      "end": 10.5725
+    },
+    {
+      "scene": "sh03_kitchen_mixup_ws",
+      "text": "thì toang cả bàn ăn sáng!",
+      "start": 10.5725,
+      "end": 12.0188
+    },
+    {
+      "scene": "sh04_cosau_spins_ms",
+      "text": "Cô Sáu xoay tròn cả hai quả trứng",
+      "start": 12.2388,
+      "end": 13.9458
+    },
+    {
+      "scene": "sh04_cosau_spins_ms",
+      "text": "ngay trên mặt bàn,",
+      "start": 13.9458,
+      "end": 14.8769
+    },
+    {
+      "scene": "sh05_finger_stop_ecu",
+      "text": "chạm nhẹ giữ đúng một giây",
+      "start": 14.8769,
+      "end": 16.6884
+    },
+    {
+      "scene": "sh05_finger_stop_ecu",
+      "text": "rồi nhấc tay ra ngay.",
+      "start": 16.6884,
+      "end": 18.1515
+    },
+    {
+      "scene": "sh06_left_dead_still",
+      "text": "Quả bên trái đứng im phăng phắc,",
+      "start": 18.1515,
+      "end": 20.2093
+    },
+    {
+      "scene": "sh06_left_dead_still",
+      "text": "còn quả bên phải",
+      "start": 20.2093,
+      "end": 21.2382
+    },
+    {
+      "scene": "sh07_right_wobble_spin",
+      "text": "vừa buông tay lại tự động",
+      "start": 21.2382,
+      "end": 22.8704
+    },
+    {
+      "scene": "sh07_right_wobble_spin",
+      "text": "lắc lư quay tiếp!",
+      "start": 22.8704,
+      "end": 23.9803
+    },
+    {
+      "scene": "sh08_inertia_macro",
+      "text": "Bí mật nằm ở quán tính",
+      "start": 24.2003,
+      "end": 25.6247
+    },
+    {
+      "scene": "sh08_inertia_macro",
+      "text": "bên trong vỏ trứng!",
+      "start": 25.6247,
+      "end": 26.8548
+    },
+    {
+      "scene": "sh09_xray_boiled",
+      "text": "Trứng chín đông thành khối đặc,",
+      "start": 26.8548,
+      "end": 28.7057
+    },
+    {
+      "scene": "sh09_xray_boiled",
+      "text": "chạm tay là dừng hẳn ngay.",
+      "start": 28.7057,
+      "end": 30.258
+    },
+    {
+      "scene": "sh10_xray_raw_liquid",
+      "text": "Còn trứng sống bên trong",
+      "start": 30.258,
+      "end": 31.6713
+    },
+    {
+      "scene": "sh10_xray_raw_liquid",
+      "text": "vẫn là chất lỏng trơn trượt:",
+      "start": 31.6713,
+      "end": 33.3201
+    },
+    {
+      "scene": "sh11_xray_raw_drag",
+      "text": "vỏ dừng nhưng lõi lỏng vẫn quay,",
+      "start": 33.3201,
+      "end": 35.5403
+    },
+    {
+      "scene": "sh11_xray_raw_drag",
+      "text": "kéo cả vỏ xoay tiếp!",
+      "start": 35.5403,
+      "end": 36.928
+    },
+    {
+      "scene": "sh12_3step_demo_bar",
+      "text": "Nhớ mẹo ba giây: xoay nhẹ,",
+      "start": 37.148,
+      "end": 39.0808
+    },
+    {
+      "scene": "sh12_3step_demo_bar",
+      "text": "chạm một tích tắc rồi nhấc tay!",
+      "start": 39.0808,
+      "end": 41.3853
+    },
+    {
+      "scene": "sh13_verdict_pair",
+      "text": "Đứng im là trứng chín,",
+      "start": 41.3853,
+      "end": 43.074
+    },
+    {
+      "scene": "sh13_verdict_pair",
+      "text": "tự quay tiếp là trứng sống!",
+      "start": 43.074,
+      "end": 45.1465
+    },
+    {
+      "scene": "sh14_teu_cheer_breakfast",
+      "text": "Tếu mừng rỡ khen nức nở,",
+      "start": 45.1465,
+      "end": 46.9365
+    },
+    {
+      "scene": "sh14_teu_cheer_breakfast",
+      "text": "hết sợ đập nhầm nữa rồi.",
+      "start": 46.9365,
+      "end": 48.7264
+    },
+    {
+      "scene": "sh15_cosau_warm_q",
+      "text": "Bạn từng đập nhầm quả trứng sống",
+      "start": 48.7264,
+      "end": 50.1869
+    },
+    {
+      "scene": "sh15_cosau_warm_q",
+      "text": "nào trong bếp chưa?",
+      "start": 50.1869,
+      "end": 51.054
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #7dd3fc; }
+
+    .patio-sky-morning {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #7dd3fc 0%, #bae6fd 34%, #fef3c7 62%, #fde68a 100%);
+    }
+    .patio-sky-afternoon {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #fdba74 0%, #fed7aa 38%, #fef3c7 68%, #fde68a 100%);
+    }
+    .sun-beam {
+      position: absolute; left: 480px; top: -60px; width: 680px; height: 1400px;
+      background: linear-gradient(155deg, rgba(255,251,235,0.42) 0%, rgba(255,251,235,0) 70%);
+      transform: rotate(-14deg); pointer-events: none;
+    }
+    .garden-fence {
+      position: absolute; left: -240px; top: 760px; width: 1560px; height: 520px;
+      background: repeating-linear-gradient(90deg, #d97706 0 74px, #b45309 74px 82px);
+      opacity: 0.42; border-top: 12px solid #92400e;
+    }
+    .garden-bush {
+      position: absolute; left: -180px; top: 650px; width: 1440px; height: 220px;
+      background: radial-gradient(circle at 18% 80%, #22c55e 0 110px, transparent 112px),
+                  radial-gradient(circle at 46% 75%, #16a34a 0 130px, transparent 132px),
+                  radial-gradient(circle at 78% 82%, #15803d 0 120px, transparent 122px);
+      opacity: 0.55;
+    }
+    .patio-tiles {
+      position: absolute; left: -240px; top: 1240px; width: 1560px; height: 780px;
+      background: linear-gradient(180deg, #d6b896 0%, #b8926a 100%);
+      border-top: 14px solid #785334;
+    }
+    .fg-leaf-l {
+      position: absolute; left: -55px; top: -30px; width: 230px; height: 420px;
+      border-radius: 0 0 180px 0;
+      background: radial-gradient(circle at 25% 25%, #166534 0%, #14532d 70%, transparent 72%);
+      opacity: 0.72; pointer-events: none;
+    }
+    .fg-leaf-r {
+      position: absolute; right: -60px; top: -20px; width: 220px; height: 390px;
+      border-radius: 0 0 0 180px;
+      background: radial-gradient(circle at 75% 25%, #15803d 0%, #14532d 70%, transparent 72%);
+      opacity: 0.65; pointer-events: none;
+    }
+
+    .sh06_water_climbs_ecu-cam { transform-origin: 540px 920px; }
+
+  </style>
+  <div id="root" data-composition-id="sh06_water_climbs_ecu" data-width="1080" data-height="1920">
+    <div id="sh06_water_climbs_ecu-far" class="layer">
+      <div class="patio-sky-morning"></div>
+      <div class="sun-beam"></div>
+      <div class="garden-bush"></div>
+      <div class="garden-fence"></div>
+    </div>
+    <div id="sh06_water_climbs_ecu-floor" class="layer sh06_water_climbs_ecu-cam"><div class="patio-tiles"></div></div>
+    <div id="sh06_water_climbs_ecu-mid" class="layer sh06_water_climbs_ecu-cam">
+      <video id="sh06_water_climbs_ecu-stage" class="clip stage-vid-full" muted src="assets/clips/sh06_water_climbs_ecu.webm" data-start="0" data-duration="5.096" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["sh06_water_climbs_ecu"] = tl;
+  </script>
+</template>

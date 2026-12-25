@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #78350f; }
+      #root { position: relative; width: 100%; height: 100%; }
+      #root > div { position: absolute; inset: 0; }
+      #captions { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="56.047" data-width="1080" data-height="1920">
+      <div id="sh01_plate_vs_bowl_hook" data-composition-id="sh01_plate_vs_bowl_hook" data-composition-src="compositions/sh01_plate_vs_bowl_hook.html" data-start="0.000" data-duration="6.690" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh02_dinner_table_ws" data-composition-id="sh02_dinner_table_ws" data-composition-src="compositions/sh02_dinner_table_ws.html" data-start="6.690" data-duration="5.147" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh03_scoop_to_bowl_cu" data-composition-id="sh03_scoop_to_bowl_cu" data-composition-src="compositions/sh03_scoop_to_bowl_cu.html" data-start="11.837" data-duration="8.671" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh04_teu_amazed_bowl" data-composition-id="sh04_teu_amazed_bowl" data-composition-src="compositions/sh04_teu_amazed_bowl.html" data-start="20.508" data-duration="6.380" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh05_overlap_proof_ecu" data-composition-id="sh05_overlap_proof_ecu" data-composition-src="compositions/sh05_overlap_proof_ecu.html" data-start="26.888" data-duration="6.518" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh06_big_plate_gap" data-composition-id="sh06_big_plate_gap" data-composition-src="compositions/sh06_big_plate_gap.html" data-start="33.406" data-duration="5.840" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh07_small_bowl_full" data-composition-id="sh07_small_bowl_full" data-composition-src="compositions/sh07_small_bowl_full.html" data-start="39.245" data-duration="4.984" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh08_teu_happy_full" data-composition-id="sh08_teu_happy_full" data-composition-src="compositions/sh08_teu_happy_full.html" data-start="44.230" data-duration="6.093" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh09_family_table_end" data-composition-id="sh09_family_table_end" data-composition-src="compositions/sh09_family_table_end.html" data-start="50.323" data-duration="5.724" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="56.047" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="56.047" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

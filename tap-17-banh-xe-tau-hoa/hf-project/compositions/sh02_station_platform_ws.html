@@ -1,0 +1,132 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #0284c7; }
+
+    .valley-sky {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #0284c7 0%, #7dd3fc 42%, #e0f2fe 74%, #bbf7d0 100%);
+    }
+    .valley-hills {
+      position: absolute; left: -200px; top: 760px; width: 1480px; height: 520px;
+      border-radius: 50% 50% 0 0;
+      background: linear-gradient(180deg, #22c55e 0%, #15803d 100%);
+    }
+    .gravel-bed {
+      position: absolute; left: -240px; top: 1220px; width: 1560px; height: 780px;
+      background: linear-gradient(180deg, #64748b 0%, #475569 52%, #334155 100%);
+      border-top: 14px solid #1e293b;
+    }
+    .rail-dark-bg {
+      position: absolute; inset: -160px;
+      background: radial-gradient(circle at 50% 44%, #1e293b 0%, #0f172a 72%, #020617 100%);
+    }
+    .fg-signal-post {
+      position: absolute; right: 22px; top: 220px; width: 42px; height: 1120px;
+      background: #1e293b; border: 5px solid #0f172a; border-radius: 12px;
+    }
+    .fg-signal-light {
+      position: absolute; right: 12px; top: 240px; width: 62px; height: 140px;
+      background: #0f172a; border-radius: 16px; border: 4px solid #475569;
+      box-shadow: 0 0 28px rgba(34,197,94,0.45);
+    }
+
+    .sh02_station_platform_ws-cam { transform-origin: 540px 1040px; }
+
+  </style>
+  <div id="root" data-composition-id="sh02_station_platform_ws" data-width="1080" data-height="1920">
+    <div id="sh02_station_platform_ws-far" class="layer"><div class="valley-sky"></div><div class="valley-hills"></div></div>
+    <div id="sh02_station_platform_ws-floor" class="layer sh02_station_platform_ws-cam"><div class="gravel-bed"></div></div>
+    <div id="sh02_station_platform_ws-mid" class="layer sh02_station_platform_ws-cam">
+      <video id="sh02_station_platform_ws-stage" class="clip stage-vid-full" muted src="assets/clips/sh02_station_platform_ws.webm" data-start="0" data-duration="5.301" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+    <div id="sh02_station_platform_ws-fg" class="layer fg-layer sh02_station_platform_ws-cam">
+    <div class="fg-signal-post"></div><div class="fg-signal-light"></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh02_station_platform_ws-far", { x: 24 }, { x: -24, duration: 5.301, ease: "none" }, 0);
+    window.__timelines["sh02_station_platform_ws"] = tl;
+  </script>
+</template>

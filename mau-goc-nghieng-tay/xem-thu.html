@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Góc nghiêng & cận tay · Hội Người Que</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#faf7ef;--ink:#142d32;--mint:#17675c;--line:#cdd7ce}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif}
+main{width:min(1230px,95%);margin:auto;padding:26px 0}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:4px solid var(--ink);padding:15px 0 22px}
+.tag{font-size:13px;font-weight:750;letter-spacing:.11em;text-transform:uppercase;color:var(--mint)}
+a{color:var(--mint);font-weight:650;text-decoration-thickness:1px;text-underline-offset:4px}
+section{display:grid;grid-template-columns:minmax(285px,1fr) minmax(0,2.15fr);gap:4%;align-items:center}
+h1{font-size:clamp(30px,3.2vw,44px);line-height:1.1;letter-spacing:-.045em;margin:0 0 20px}
+p{font-size:16px;margin:10px 0 18px;color:#3d5354}
+nav{margin-bottom:18px;display:grid;gap:6px}
+button,select{color:var(--ink);font:600 15px 'Segoe UI',Arial;cursor:pointer;border:1px solid #bbc9be;background:#fffdf9;padding:10px 14px;border-radius:9px}
+button:hover,select:hover{border-color:var(--mint);background:#eff5ee}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #df9240;outline-offset:3px}
+nav button{min-height:49px;display:flex;align-items:center;text-align:left;gap:14px}
+nav button i{color:var(--mint);font-variant-numeric:tabular-nums;font-style:normal;font-weight:750}
+nav button[aria-pressed=true],#play{background:var(--mint);color:white;border-color:var(--mint)}
+nav button[aria-pressed=true] i{color:#ffdc89}
+#hint{font-size:16px;min-height:80px;border-top:1px solid var(--line);margin:0;padding-top:13px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.stage{width:min(100%,max(484px,calc((100vh - 241px)*1.125)));margin:auto}
+figure{margin:0;min-width:0}
+figcaption{display:flex;align-items:baseline;justify-content:space-between;font-size:14px;gap:6px;margin:0 2px 8px;font-weight:700}
+output{font-size:13px;font-variant-numeric:tabular-nums;font-weight:500;color:#456361}
+video{display:block;width:100%;aspect-ratio:9/16;background:#102d32;border-radius:12px;cursor:pointer;box-shadow:0 1px 3px #1d3b3215;object-fit:contain}
+input{display:block;width:100%;margin:16px 0;accent-color:var(--mint)}
+.controls{display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap}
+.controls button,.controls select{padding:9px 11px;font-size:14px}
+#play{min-width:80px}footer{display:flex;justify-content:space-between;gap:14px;border-top:1px solid var(--line);margin:22px 0 0;padding:13px 0;color:#64716b;font-size:14px}
+#status{color:#973e1a;font-weight:600}#status:empty{display:none}
+@media(max-width:840px){section{grid-template-columns:1fr;gap:14px}main{max-width:610px;padding:14px 0}header{padding:8px 0 16px}header a{font-size:14px}.tag{font-size:11px}nav{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}nav button{flex:1 0 auto;gap:5px;padding:7px;font-size:13px;min-height:34px}
+h1{margin:0 0 10px}aside p:first-of-type{display:none}#hint{min-height:0;font-size:14px;padding-top:7px}footer{flex-wrap:wrap;font-size:13px}.pair{gap:6px}figcaption{font-size:12px}output{font-size:11px}.controls button,.controls select{padding:8px;font-size:12px}#play{min-width:60px}}
+</style></head>
+<body><main>
+<header><div class="tag">Hội Người Que &nbsp; / &nbsp; Tập 18–22</div><a href="goc-nhin-6-nhan-vat.png" target="_blank" rel="noopener">Xem 6 nhân vật ở 5 góc ↗</a></header>
+<section>
+<aside>
+<h1>Góc nghiêng<br>và cận bàn tay</h1>
+<p>Chọn một động tác để dừng ở điểm tiếp xúc. Bấm phát để xem chuyển động từ lúc nhân vật đưa tay tới.</p>
+<nav aria-label="Động tác"></nav>
+<div id="hint" aria-live="polite"></div>
+</aside>
+<div class="stage">
+<div class="pair">
+<figure><figcaption><span id="oldtitle">Bản gốc</span><output id="oldtime"></output></figcaption><video muted playsinline preload="metadata" id="old"></video></figure>
+<figure><figcaption>Bản dựng thử<output id="newtime"></output></figcaption><video playsinline preload="auto" id="demo" src="Goc-nghieng-va-can-tay-18-22.mp4"></video></figure>
+</div>
+<input type="range" id="seek" min="0" max="832" step="1" value="210" aria-label="Khung hình trong bản dựng thử">
+<div class="controls">
+<button id="prev" title="Phím mũi tên trái">−1 khung</button>
+<button id="play">Phát</button>
+<button id="next" title="Phím mũi tên phải">+1 khung</button>
+<button id="reset">Đầu cảnh</button>
+<select aria-label="Tốc độ" id="rate"><option value="1">1×</option><option value=".5">0,5×</option><option value=".25">0,25×</option></select>
+</div>
+<p id="status" role="status"></p>
+</div>
+</section>
+<footer><span>Âm thanh từ bản dựng thử. Dùng phím ← và → để xem từng khung khi tạm dừng.</span><a href="Goc-nghieng-va-can-tay-18-22.mp4">Mở riêng MP4 ↗</a></footer>
+</main>
+<script>
+const cuts=[
+  [0,10.8,202,'mo-nap-lo-mut','Vặn nắp lọ','Tay dưới giữ thân lọ. Nhìn chấm đỏ trên nắp di chuyển cùng những ngón tay đang xoay.'],
+  [309,55.9,420,'quyen-sach-bi-mat','Lật trang','Ngón cái và ngón trỏ kẹp mép giấy. Trang giấy cong lên rồi lật sang trái, để lộ hình bát nước dùng.'],
+  [483,16.4,569,'hang-cho-sieu-thi','Rút phiếu','Một tay giữ cả xấp. Tay kia rút phiếu 10% để nhìn tờ kế tiếp.'],
+  [612,33.1,663,'tieng-vang-phong-trong','Trải thảm','Máy hạ theo hai bàn tay. Cuộn thảm xoay và nhỏ dần khi phần trải trên sàn dài ra.'],
+  [692,20.4,737,'cua-so-xe-buyt','Đẩy kính','Ngón trỏ chạm và nâng gọng kính. Máy lùi về góc nghiêng khi Kính quay đầu chỉ ra cửa sổ.']
+];
+const el=id=>document.getElementById(id),now=el('demo'),old=el('old'),rate=el('rate'),slider=el('seek')
+let active=-1,pending=true,target=0,ready=false,anim=0
+const stamp=t=>Math.floor(t/60)+':'+(t%60).toFixed(2).padStart(5,'0').replace('.',',')
+const sourceFor=i=>'../videoDauRa/tap-'+(i+18)+'-'+cuts[i][3]+'.mp4'
+const frame=()=>Math.max(0,Math.min(832,Math.floor(now.currentTime*30+.002)))
+const tabs=cuts.map((row,i)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<i>'+(18+i)+'</i>'+row[4]
+ b.onclick=()=>{freeze(row[2]);pending=true}
+ document.querySelector('nav').appendChild(b)
+ return b
+})
+function update(force=false){
+ const n=frame(),i=cuts.reduce((k,a,j)=>n>=a[0]?j:k,0)
+ const [start,at]=cuts[i]
+ target=at+(n-start+.22)/30
+ if(i!==active){
+  active=i;ready=false;old.pause();el('status').textContent=''
+  el('hint').textContent=cuts[i][5]
+  el('oldtitle').textContent='Gốc · Tập '+(18+i)
+  tabs.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)))
+  old.src=sourceFor(i)
+ }
+ slider.value=String(n);el('oldtime').textContent=stamp(target);el('newtime').textContent=stamp(n/30)
+ if(ready&&(force||Math.abs(old.currentTime-target)>.11))old.currentTime=target
+}
+function freeze(n){
+ now.pause();pending=false
+ now.currentTime=(Math.max(0,Math.min(832,n))+.22)/30
+ update(true)
+}
+function tick(){update();if(!now.paused)anim=requestAnimationFrame(tick)}
+function toggle(){
+ if(!now.paused){now.pause();return}
+ if(pending||frame()===832)freeze(frame()===832?0:cuts[Math.max(active,0)][0])
+ pending=false
+ now.play().catch(()=>el('status').textContent='Hãy mở riêng MP4 bằng liên kết bên dưới.')
+}
+old.onloadedmetadata=()=>{
+ ready=true;old.muted=true;old.playbackRate=+rate.value;old.currentTime=target
+ if(!now.paused)old.play().catch(()=>{})
+}
+old.onerror=()=>{el('status').textContent='Không tìm thấy bản gốc trong thư mục videoDauRa. Bạn vẫn có thể xem bản dựng thử.'}
+now.onerror=()=>{el('status').textContent='Hãy mở trang ngay trong thư mục chứa video mẫu.'}
+now.onplay=()=>{el('play').textContent='Tạm dừng';if(ready)old.play().catch(()=>{});cancelAnimationFrame(anim);tick()}
+now.onpause=()=>{old.pause();cancelAnimationFrame(anim);el('play').textContent='Phát';update(true)}
+now.onseeked=()=>update(true)
+now.onclick=old.onclick=el('play').onclick=toggle
+el('prev').onclick=()=>freeze(frame()-1)
+el('next').onclick=()=>freeze(frame()+1)
+el('reset').onclick=()=>freeze(cuts[Math.max(active,0)][0])
+slider.oninput=()=>freeze(+slider.value)
+rate.onchange=()=>{now.playbackRate=old.playbackRate=+rate.value}
+window.addEventListener('keydown',ev=>{
+ if(ev.target.matches('input,select'))return
+ if(['ArrowLeft','ArrowRight'].includes(ev.key)){
+  ev.preventDefault();freeze(frame()+(ev.key==='ArrowRight'?1:-1))
+ }
+})
+if(now.readyState>0)tabs[0].click()
+else now.onloadedmetadata=()=>tabs[0].click()
+</script>
+</body></html>

@@ -1,0 +1,129 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #0f172a; }
+
+    .rain-dusk-bg {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #0f172a 0%, #1e293b 52%, #334155 100%);
+    }
+    .warm-awning-top {
+      position: absolute; left: -80px; top: 0; width: 1240px; height: 220px;
+      background: repeating-linear-gradient(90deg, #b45309 0 92px, #fef3c7 92px 184px);
+      border-bottom: 16px solid #78350f;
+      box-shadow: 0 20px 44px rgba(0,0,0,0.45);
+    }
+    .awning-glow {
+      position: absolute; left: 220px; top: 210px; width: 640px; height: 520px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(254,240,138,0.28) 0%, rgba(254,240,138,0) 70%);
+    }
+    .wet-street-floor {
+      position: absolute; left: -240px; top: 1320px; width: 1560px; height: 700px;
+      background: linear-gradient(180deg, #334155 0%, #1e293b 55%, #0f172a 100%);
+      border-top: 10px solid #64748b;
+    }
+    .model-dark-bg {
+      position: absolute; inset: -160px;
+      background: radial-gradient(circle at 50% 45%, #1e293b 0%, #0f172a 72%, #020617 100%);
+    }
+
+    .sh01_tep_enters_awning_hook-cam { transform-origin: 540px 1040px; }
+
+  </style>
+  <div id="root" data-composition-id="sh01_tep_enters_awning_hook" data-width="1080" data-height="1920">
+    <div id="sh01_tep_enters_awning_hook-far" class="layer">
+      <div class="rain-dusk-bg"></div>
+      <div class="warm-awning-top"></div>
+      <div class="awning-glow"></div>
+    </div>
+    <div id="sh01_tep_enters_awning_hook-floor" class="layer sh01_tep_enters_awning_hook-cam"><div class="wet-street-floor"></div></div>
+    <div id="sh01_tep_enters_awning_hook-mid" class="layer sh01_tep_enters_awning_hook-cam">
+      <video id="sh01_tep_enters_awning_hook-stage" class="clip stage-vid-full" muted src="assets/clips/sh01_tep_enters_awning_hook.webm" data-start="0" data-duration="7.815" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh01_tep_enters_awning_hook-mid", { scale: 1.0 }, { scale: 1.05, duration: 7.815, ease: "power2.out" }, 0);
+    window.__timelines["sh01_tep_enters_awning_hook"] = tl;
+  </script>
+</template>

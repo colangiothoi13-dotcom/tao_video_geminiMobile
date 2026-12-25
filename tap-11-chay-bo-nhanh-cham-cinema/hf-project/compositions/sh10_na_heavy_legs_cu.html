@@ -1,0 +1,178 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #bae6fd; }
+
+    .sky-dawn {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #60b8f7 0%, #bae6fd 32%, #fde68a 66%, #fdba74 100%);
+    }
+    .dawn-sun {
+      position: absolute; right: 110px; top: 195px; width: 180px; height: 180px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fef9c3 0%, #fde047 52%, rgba(251,146,60,0) 78%);
+      box-shadow: 0 0 80px rgba(253,224,71,0.75);
+    }
+    .hills-far {
+      position: absolute; left: -240px; top: 820px; width: 1680px; height: 260px;
+      background: linear-gradient(180deg, #65a30d 0%, #4d7c0f 100%);
+      border-radius: 42% 48% 0 0 / 60% 50% 0 0;
+      border-top: 6px solid #3f6212;
+    }
+    .lake-strip {
+      position: absolute; left: -240px; top: 960px; width: 1680px; height: 280px;
+      background: linear-gradient(180deg, #38bdf8 0%, #0ea5e9 55%, #0284c7 100%);
+      border-top: 6px solid #7dd3fc;
+    }
+    .lake-ripple {
+      position: absolute; height: 10px; border-radius: 999px;
+      background: rgba(255,248,200,0.68);
+    }
+    .track-rubber {
+      position: absolute; left: -320px; top: 1190px; width: 1900px; height: 920px;
+      background: linear-gradient(180deg, #dc584c 0%, #c84337 42%, #9e2f26 100%);
+      border-top: 12px solid #ffffff;
+    }
+    .track-white-line {
+      position: absolute; left: 0; width: 100%; height: 10px;
+      background: rgba(255,255,255,0.82);
+    }
+    .track-topdown {
+      position: absolute; inset: -160px;
+      background: repeating-linear-gradient(90deg, #b83b30 0 260px, #ffffff 260px 274px, #c9473b 274px 534px);
+    }
+    .fg-bollard {
+      position: absolute; bottom: -20px; width: 64px; height: 320px;
+      background: linear-gradient(90deg, #0f172a 0%, #334155 55%, #0f172a 100%);
+      border-radius: 14px 14px 0 0; border: 5px solid #020617;
+    }
+    .fg-willow {
+      position: absolute; top: -60px; right: -40px; width: 320px; height: 480px;
+      background: radial-gradient(ellipse at 70% 25%, #3f6212 0%, rgba(54,83,20,0.45) 55%, rgba(0,0,0,0) 76%);
+      opacity: 0.72;
+    }
+    .dawn-light {
+      position: absolute; inset: -160px;
+      background: linear-gradient(132deg, rgba(254,240,138,0.34) 0%, rgba(251,191,36,0.10) 45%, rgba(255,255,255,0) 72%);
+    }
+    .sky-question {
+      padding: 12px 30px; border-radius: 999px;
+      background: rgba(255, 250, 232, 0.96); color: #1c1917;
+      border: 5px solid #1c1917; font-size: 32px; font-weight: 800;
+      box-shadow: 0 8px 0 rgba(28,25,23,0.85);
+    }
+
+    .sh10_na_heavy_legs_cu-cam { transform-origin: 540px 1020px; }
+
+  </style>
+  <div id="root" data-composition-id="sh10_na_heavy_legs_cu" data-width="1080" data-height="1920">
+    <div id="sh10_na_heavy_legs_cu-far" class="layer">
+      <div class="sky-dawn"></div>
+      <div class="dawn-sun"></div>
+      <div class="hills-far"></div>
+      <div class="lake-strip">
+        <div class="lake-ripple" style="left:160px; top:52px; width:210px;"></div>
+        <div class="lake-ripple" style="left:580px; top:96px; width:280px;"></div>
+        <div class="lake-ripple" style="left:820px; top:140px; width:190px;"></div>
+      </div>
+    </div>
+    <div id="sh10_na_heavy_legs_cu-floor" class="layer sh10_na_heavy_legs_cu-cam">
+      <div class="track-rubber">
+        <div class="track-white-line" style="top:190px;"></div>
+        <div class="track-white-line" style="top:420px;"></div>
+      </div>
+    </div>
+    <div id="sh10_na_heavy_legs_cu-mid" class="layer sh10_na_heavy_legs_cu-cam">
+      <video id="sh10_na_heavy_legs_cu-stage" class="clip stage-vid-full" muted src="assets/clips/sh10_na_heavy_legs_cu.webm" data-start="0" data-duration="3.560" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+    <div id="sh10_na_heavy_legs_cu-light" class="layer light-layer">
+    <div class="dawn-light"></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#sh10_na_heavy_legs_cu-mid", { scale: 1.0 }, { scale: 1.06, duration: 3.560, ease: "power1.inOut" }, 0);
+    window.__timelines["sh10_na_heavy_legs_cu"] = tl;
+  </script>
+</template>

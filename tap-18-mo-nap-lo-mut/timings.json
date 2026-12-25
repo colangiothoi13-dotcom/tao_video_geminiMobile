@@ -1,0 +1,324 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 47.7626,
+  "total_frames_30fps": 1433,
+  "scenes": [
+    {
+      "id": "sh01_tep_strain_hook",
+      "start": 0.0,
+      "end": 4.1338,
+      "duration": 4.1338,
+      "clauses": [
+        {
+          "id": "sh01_tep_strain_hook_0",
+          "text": "Bánh mì nướng sắp nguội rồi mà nắp lọ mứt dâu cứ trơ ra như đổ keo!",
+          "subs": [
+            "Bánh mì nướng sắp nguội rồi",
+            "mà nắp lọ mứt dâu cứ trơ ra như đổ keo!"
+          ],
+          "start": 0.0,
+          "end": 4.1338,
+          "duration": 4.1338
+        }
+      ]
+    },
+    {
+      "id": "sh02_teu_brag_fail",
+      "start": 4.1338,
+      "end": 10.895,
+      "duration": 6.7611,
+      "clauses": [
+        {
+          "id": "sh02_teu_brag_fail_0",
+          "text": "Tép gồng đỏ cả mặt không xong. Tếu xắn tay định trổ tài, vặn tới rung cả vai mà nắp vẫn đứng im re.",
+          "subs": [
+            "Tép gồng đỏ cả mặt không xong.",
+            "Tếu xắn tay định trổ tài, vặn tới rung cả vai",
+            "mà nắp vẫn đứng im re."
+          ],
+          "start": 4.1338,
+          "end": 10.675,
+          "duration": 6.5411
+        }
+      ]
+    },
+    {
+      "id": "sh03_cosau_warm_bowl",
+      "start": 10.895,
+      "end": 16.4557,
+      "duration": 5.5608,
+      "clauses": [
+        {
+          "id": "sh03_cosau_warm_bowl_0",
+          "text": "Cô Sáu bước lại, chẳng thèm gồng sức. Cô chỉ đặt phần nắp sắt vào bát nước ấm chừng vài giây.",
+          "subs": [
+            "Cô Sáu bước lại, chẳng thèm gồng sức.",
+            "Cô chỉ đặt phần nắp sắt vào bát nước ấm",
+            "chừng vài giây."
+          ],
+          "start": 10.895,
+          "end": 16.4557,
+          "duration": 5.5608
+        }
+      ]
+    },
+    {
+      "id": "sh04_pop_open_ecu",
+      "start": 16.4557,
+      "end": 21.1831,
+      "duration": 4.7274,
+      "clauses": [
+        {
+          "id": "sh04_pop_open_ecu_0",
+          "text": "Nhấc lên, xoay nhẹ một cái: tách! Nắp lọ bật ra êm ru trước hai cặp mắt tròn xoe.",
+          "subs": [
+            "Nhấc lên, xoay nhẹ một cái: tách!",
+            "Nắp lọ bật ra êm ru",
+            "trước hai cặp mắt tròn xoe."
+          ],
+          "start": 16.4557,
+          "end": 20.9631,
+          "duration": 4.5074
+        }
+      ]
+    },
+    {
+      "id": "sh05_metal_glass_ecu",
+      "start": 21.1831,
+      "end": 27.9462,
+      "duration": 6.763,
+      "clauses": [
+        {
+          "id": "sh05_metal_glass_ecu_0",
+          "text": "Chẳng có phép màu nào cả. Nắp bằng kim loại gặp ấm sẽ giãn nở nhanh hơn cổ lọ thủy tinh, tự nới rộng vòng kẹp ra một chút.",
+          "subs": [
+            "Chẳng có phép màu nào cả.",
+            "Nắp bằng kim loại gặp ấm sẽ giãn nở nhanh hơn",
+            "cổ lọ thủy tinh, tự nới rộng vòng kẹp ra một chút."
+          ],
+          "start": 21.1831,
+          "end": 27.9462,
+          "duration": 6.763
+        }
+      ]
+    },
+    {
+      "id": "sh06_sugar_melt_ecu",
+      "start": 27.9462,
+      "end": 35.9421,
+      "duration": 7.996,
+      "clauses": [
+        {
+          "id": "sh06_sugar_melt_ecu_0",
+          "text": "Hơi ấm còn làm mềm lớp đường mứt dính khô ở mép ren. Chỉ cần dùng nước ấm vừa tay thôi, đừng dội nước sôi kẻo sốc nhiệt vỡ lọ thủy tinh lạnh nhé!",
+          "subs": [
+            "Hơi ấm còn làm mềm lớp đường mứt dính khô ở mép ren.",
+            "Chỉ cần dùng nước ấm vừa tay thôi,",
+            "đừng dội nước sôi kẻo sốc nhiệt vỡ lọ thủy tinh lạnh nhé!"
+          ],
+          "start": 27.9462,
+          "end": 35.7221,
+          "duration": 7.776
+        }
+      ]
+    },
+    {
+      "id": "sh07_jam_spread_ms",
+      "start": 35.9421,
+      "end": 40.1036,
+      "duration": 4.1615,
+      "clauses": [
+        {
+          "id": "sh07_jam_spread_ms_0",
+          "text": "Cô Sáu thản nhiên phết một lớp mứt dâu đỏ mọng lên lát bánh mì giòn rụm,",
+          "subs": [
+            "Cô Sáu thản nhiên phết một lớp mứt dâu đỏ mọng",
+            "lên lát bánh mì giòn rụm,"
+          ],
+          "start": 35.9421,
+          "end": 40.1036,
+          "duration": 4.1615
+        }
+      ]
+    },
+    {
+      "id": "sh08_hands_shake_cu",
+      "start": 40.1036,
+      "end": 44.4626,
+      "duration": 4.3589,
+      "clauses": [
+        {
+          "id": "sh08_hands_shake_cu_0",
+          "text": "còn Tép với Tếu thì ngồi đờ ra nhìn đôi tay vẫn đang run lẩy bẩy.",
+          "subs": [
+            "còn Tép với Tếu thì ngồi đờ ra",
+            "nhìn đôi tay vẫn đang run lẩy bẩy."
+          ],
+          "start": 40.1036,
+          "end": 44.4626,
+          "duration": 4.3589
+        }
+      ]
+    },
+    {
+      "id": "sh09_kitchen_callback_end",
+      "start": 44.4626,
+      "end": 47.7626,
+      "duration": 3.3001,
+      "clauses": [
+        {
+          "id": "sh09_kitchen_callback_end_0",
+          "text": "Đôi khi mạnh tay mấy cũng thua một bát nước ấm!",
+          "subs": [
+            "Đôi khi mạnh tay mấy",
+            "cũng thua một bát nước ấm!"
+          ],
+          "start": 44.4626,
+          "end": 47.3126,
+          "duration": 2.8501
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_tep_strain_hook",
+      "text": "Bánh mì nướng sắp nguội rồi",
+      "start": 0.0,
+      "end": 1.6911
+    },
+    {
+      "scene": "sh01_tep_strain_hook",
+      "text": "mà nắp lọ mứt dâu cứ trơ ra như đổ keo!",
+      "start": 1.6911,
+      "end": 4.1338
+    },
+    {
+      "scene": "sh02_teu_brag_fail",
+      "text": "Tép gồng đỏ cả mặt không xong.",
+      "start": 4.1338,
+      "end": 6.1569
+    },
+    {
+      "scene": "sh02_teu_brag_fail",
+      "text": "Tếu xắn tay định trổ tài, vặn tới rung cả vai",
+      "start": 6.1569,
+      "end": 9.1914
+    },
+    {
+      "scene": "sh02_teu_brag_fail",
+      "text": "mà nắp vẫn đứng im re.",
+      "start": 9.1914,
+      "end": 10.675
+    },
+    {
+      "scene": "sh03_cosau_warm_bowl",
+      "text": "Cô Sáu bước lại, chẳng thèm gồng sức.",
+      "start": 10.895,
+      "end": 13.1559
+    },
+    {
+      "scene": "sh03_cosau_warm_bowl",
+      "text": "Cô chỉ đặt phần nắp sắt vào bát nước ấm",
+      "start": 13.1559,
+      "end": 15.5391
+    },
+    {
+      "scene": "sh03_cosau_warm_bowl",
+      "text": "chừng vài giây.",
+      "start": 15.5391,
+      "end": 16.4557
+    },
+    {
+      "scene": "sh04_pop_open_ecu",
+      "text": "Nhấc lên, xoay nhẹ một cái: tách!",
+      "start": 16.4557,
+      "end": 18.3386
+    },
+    {
+      "scene": "sh04_pop_open_ecu",
+      "text": "Nắp lọ bật ra êm ru",
+      "start": 18.3386,
+      "end": 19.4226
+    },
+    {
+      "scene": "sh04_pop_open_ecu",
+      "text": "trước hai cặp mắt tròn xoe.",
+      "start": 19.4226,
+      "end": 20.9631
+    },
+    {
+      "scene": "sh05_metal_glass_ecu",
+      "text": "Chẳng có phép màu nào cả.",
+      "start": 21.1831,
+      "end": 22.5921
+    },
+    {
+      "scene": "sh05_metal_glass_ecu",
+      "text": "Nắp bằng kim loại gặp ấm sẽ giãn nở nhanh hơn",
+      "start": 22.5921,
+      "end": 25.1282
+    },
+    {
+      "scene": "sh05_metal_glass_ecu",
+      "text": "cổ lọ thủy tinh, tự nới rộng vòng kẹp ra một chút.",
+      "start": 25.1282,
+      "end": 27.9462
+    },
+    {
+      "scene": "sh06_sugar_melt_ecu",
+      "text": "Hơi ấm còn làm mềm lớp đường mứt dính khô ở mép ren.",
+      "start": 27.9462,
+      "end": 30.7738
+    },
+    {
+      "scene": "sh06_sugar_melt_ecu",
+      "text": "Chỉ cần dùng nước ấm vừa tay thôi,",
+      "start": 30.7738,
+      "end": 32.6226
+    },
+    {
+      "scene": "sh06_sugar_melt_ecu",
+      "text": "đừng dội nước sôi kẻo sốc nhiệt vỡ lọ thủy tinh lạnh nhé!",
+      "start": 32.6226,
+      "end": 35.7221
+    },
+    {
+      "scene": "sh07_jam_spread_ms",
+      "text": "Cô Sáu thản nhiên phết một lớp mứt dâu đỏ mọng",
+      "start": 35.9421,
+      "end": 38.6383
+    },
+    {
+      "scene": "sh07_jam_spread_ms",
+      "text": "lên lát bánh mì giòn rụm,",
+      "start": 38.6383,
+      "end": 40.1036
+    },
+    {
+      "scene": "sh08_hands_shake_cu",
+      "text": "còn Tép với Tếu thì ngồi đờ ra",
+      "start": 40.1036,
+      "end": 42.1469
+    },
+    {
+      "scene": "sh08_hands_shake_cu",
+      "text": "nhìn đôi tay vẫn đang run lẩy bẩy.",
+      "start": 42.1469,
+      "end": 44.4626
+    },
+    {
+      "scene": "sh09_kitchen_callback_end",
+      "text": "Đôi khi mạnh tay mấy",
+      "start": 44.4626,
+      "end": 45.7017
+    },
+    {
+      "scene": "sh09_kitchen_callback_end",
+      "text": "cũng thua một bát nước ấm!",
+      "start": 45.7017,
+      "end": 47.3126
+    }
+  ]
+}

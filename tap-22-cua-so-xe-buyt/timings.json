@@ -1,0 +1,407 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 65.5295,
+  "total_frames_30fps": 1966,
+  "scenes": [
+    {
+      "id": "sh01_teu_panic_bus_hook",
+      "start": 0.0,
+      "end": 7.0861,
+      "duration": 7.0861,
+      "clauses": [
+        {
+          "id": "sh01_teu_panic_bus_hook_0",
+          "text": "Á! Kính ơi, xe mình đang trôi lùi kìa! Tếu bỗng bám chặt thành ghế, mặt tái mét giữa chuyến xe buýt đang dừng đèn đỏ.",
+          "subs": [
+            "Á! Kính ơi, xe mình đang trôi lùi kìa!",
+            "Tếu bỗng bám chặt thành ghế, mặt tái mét",
+            "giữa chuyến xe buýt đang dừng đèn đỏ."
+          ],
+          "start": 0.0,
+          "end": 7.0861,
+          "duration": 7.0861
+        }
+      ]
+    },
+    {
+      "id": "sh02_chutu_calm_water",
+      "start": 7.0861,
+      "end": 13.659,
+      "duration": 6.5728,
+      "clauses": [
+        {
+          "id": "sh02_chutu_calm_water_0",
+          "text": "Ấy thế mà Chú Tư ngồi ngay hàng ghế trước vẫn thản nhiên nhấp ngụm nước, đến cả mấy chiếc tay nắm treo cũng chẳng hề đung đưa.",
+          "subs": [
+            "Ấy thế mà Chú Tư ngồi ngay hàng ghế trước vẫn thản nhiên",
+            "nhấp ngụm nước, đến cả mấy chiếc tay nắm treo",
+            "cũng chẳng hề đung đưa."
+          ],
+          "start": 7.0861,
+          "end": 13.439,
+          "duration": 6.3528
+        }
+      ]
+    },
+    {
+      "id": "sh03_window_red_bus_pov",
+      "start": 13.659,
+      "end": 20.506,
+      "duration": 6.847,
+      "clauses": [
+        {
+          "id": "sh03_window_red_bus_pov_0",
+          "text": "Nhìn qua cửa sổ sát chỗ Tếu ngồi, thân chiếc xe buýt màu đỏ đỗ bên cạnh đang từ từ trôi về phía trước, phủ kín gần hết tầm mắt.",
+          "subs": [
+            "Nhìn qua cửa sổ sát chỗ Tếu ngồi, thân chiếc xe buýt màu đỏ",
+            "đỗ bên cạnh đang từ từ trôi về phía trước,",
+            "phủ kín gần hết tầm mắt."
+          ],
+          "start": 13.659,
+          "end": 20.506,
+          "duration": 6.847
+        }
+      ]
+    },
+    {
+      "id": "sh04_kinh_points_tree",
+      "start": 20.506,
+      "end": 25.0451,
+      "duration": 4.5392,
+      "clauses": [
+        {
+          "id": "sh04_kinh_points_tree_0",
+          "text": "Kính bình tĩnh đẩy gọng kính, chỉ sang hàng cây và cột đèn đỏ ngay bên kia lề đường.",
+          "subs": [
+            "Kính bình tĩnh đẩy gọng kính,",
+            "chỉ sang hàng cây và cột đèn đỏ ngay bên kia lề đường."
+          ],
+          "start": 20.506,
+          "end": 25.0451,
+          "duration": 4.5392
+        }
+      ]
+    },
+    {
+      "id": "sh05_static_landmarks_ws",
+      "start": 25.0451,
+      "end": 29.0663,
+      "duration": 4.0212,
+      "clauses": [
+        {
+          "id": "sh05_static_landmarks_ws_0",
+          "text": "Cột đèn đứng im phăng phắc. Vạch dừng xe cũng chẳng nhúc nhích lấy một xăng-ti-mét!",
+          "subs": [
+            "Cột đèn đứng im phăng phắc.",
+            "Vạch dừng xe cũng chẳng nhúc nhích lấy một xăng-ti-mét!"
+          ],
+          "start": 25.0451,
+          "end": 28.8463,
+          "duration": 3.8012
+        }
+      ]
+    },
+    {
+      "id": "sh06_vection_illusion_ecu",
+      "start": 29.0663,
+      "end": 35.2688,
+      "duration": 6.2025,
+      "clauses": [
+        {
+          "id": "sh06_vection_illusion_ecu_0",
+          "text": "Hóa ra Tếu vừa dính ảo giác tự chuyển động của não bộ. Khi một vật lớn chiếm gần trọn khung nhìn bắt đầu lăn bánh chậm,",
+          "subs": [
+            "Hóa ra Tếu vừa dính ảo giác tự chuyển động của não bộ.",
+            "Khi một vật lớn chiếm gần trọn khung nhìn",
+            "bắt đầu lăn bánh chậm,"
+          ],
+          "start": 29.0663,
+          "end": 35.2688,
+          "duration": 6.2025
+        }
+      ]
+    },
+    {
+      "id": "sh07_brain_flip_ecu",
+      "start": 35.2688,
+      "end": 41.106,
+      "duration": 5.8372,
+      "clauses": [
+        {
+          "id": "sh07_brain_flip_ecu_0",
+          "text": "não ta thường mặc định khung cảnh to đùng ngoài cửa sổ là thứ đứng yên, nên lập tức suy ngược rằng chính xe mình đang tụt lùi!",
+          "subs": [
+            "não ta thường mặc định khung cảnh to đùng ngoài cửa sổ",
+            "là thứ đứng yên, nên lập tức suy ngược rằng",
+            "chính xe mình đang tụt lùi!"
+          ],
+          "start": 35.2688,
+          "end": 41.106,
+          "duration": 5.8372
+        }
+      ]
+    },
+    {
+      "id": "sh08_ear_vs_eye_cu",
+      "start": 41.106,
+      "end": 46.4315,
+      "duration": 5.3255,
+      "clauses": [
+        {
+          "id": "sh08_ear_vs_eye_cu_0",
+          "text": "Dù hệ giữ thăng bằng trong tai chẳng cảm thấy chút rung lắc hay gia tốc nào, não vẫn tạm thời tin vào đôi mắt trước.",
+          "subs": [
+            "Dù hệ giữ thăng bằng trong tai chẳng cảm thấy",
+            "chút rung lắc hay gia tốc nào,",
+            "não vẫn tạm thời tin vào đôi mắt trước."
+          ],
+          "start": 41.106,
+          "end": 46.2115,
+          "duration": 5.1055
+        }
+      ]
+    },
+    {
+      "id": "sh09_red_bus_leaves",
+      "start": 46.4315,
+      "end": 53.4527,
+      "duration": 7.0212,
+      "clauses": [
+        {
+          "id": "sh09_red_bus_leaves_0",
+          "text": "Chỉ cần nhìn sang một vật cố định như cột đèn hay mặt đường, hoặc chờ chiếc xe đỏ bên cạnh chạy khuất đi, cảm giác trôi lùi liền biến mất ngay tức khắc.",
+          "subs": [
+            "Chỉ cần nhìn sang một vật cố định như cột đèn hay mặt đường,",
+            "hoặc chờ chiếc xe đỏ bên cạnh chạy khuất đi,",
+            "cảm giác trôi lùi liền biến mất ngay tức khắc."
+          ],
+          "start": 46.4315,
+          "end": 53.4527,
+          "duration": 7.0212
+        }
+      ]
+    },
+    {
+      "id": "sh10_teu_stretch_cover",
+      "start": 53.4527,
+      "end": 60.0166,
+      "duration": 6.5639,
+      "clauses": [
+        {
+          "id": "sh10_teu_stretch_cover_0",
+          "text": "Thấy vỉa hè đứng yên rành rành, Tếu đỏ mặt lặng lẽ buông thành ghế, vờ giơ hai tay lên vươn vai như đang tập thể dục.",
+          "subs": [
+            "Thấy vỉa hè đứng yên rành rành, Tếu đỏ mặt lặng lẽ buông thành ghế,",
+            "vờ giơ hai tay lên vươn vai như đang tập thể dục."
+          ],
+          "start": 53.4527,
+          "end": 60.0166,
+          "duration": 6.5639
+        }
+      ]
+    },
+    {
+      "id": "sh11_bus_laugh_end",
+      "start": 60.0166,
+      "end": 65.5295,
+      "duration": 5.5129,
+      "clauses": [
+        {
+          "id": "sh11_bus_laugh_end_0",
+          "text": "Kính và Chú Tư nhìn nhau bật cười: chuyến xe chưa kịp lăn bánh mà Tếu đã hết hồn một phen nhớ đời!",
+          "subs": [
+            "Kính và Chú Tư nhìn nhau bật cười:",
+            "chuyến xe chưa kịp lăn bánh mà Tếu đã hết hồn",
+            "một phen nhớ đời!"
+          ],
+          "start": 60.0166,
+          "end": 65.0795,
+          "duration": 5.0629
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_teu_panic_bus_hook",
+      "text": "Á! Kính ơi, xe mình đang trôi lùi kìa!",
+      "start": 0.0,
+      "end": 2.3415
+    },
+    {
+      "scene": "sh01_teu_panic_bus_hook",
+      "text": "Tếu bỗng bám chặt thành ghế, mặt tái mét",
+      "start": 2.3415,
+      "end": 4.8063
+    },
+    {
+      "scene": "sh01_teu_panic_bus_hook",
+      "text": "giữa chuyến xe buýt đang dừng đèn đỏ.",
+      "start": 4.8063,
+      "end": 7.0861
+    },
+    {
+      "scene": "sh02_chutu_calm_water",
+      "text": "Ấy thế mà Chú Tư ngồi ngay hàng ghế trước vẫn thản nhiên",
+      "start": 7.0861,
+      "end": 9.9552
+    },
+    {
+      "scene": "sh02_chutu_calm_water",
+      "text": "nhấp ngụm nước, đến cả mấy chiếc tay nắm treo",
+      "start": 9.9552,
+      "end": 12.2606
+    },
+    {
+      "scene": "sh02_chutu_calm_water",
+      "text": "cũng chẳng hề đung đưa.",
+      "start": 12.2606,
+      "end": 13.439
+    },
+    {
+      "scene": "sh03_window_red_bus_pov",
+      "text": "Nhìn qua cửa sổ sát chỗ Tếu ngồi, thân chiếc xe buýt màu đỏ",
+      "start": 13.659,
+      "end": 16.8907
+    },
+    {
+      "scene": "sh03_window_red_bus_pov",
+      "text": "đỗ bên cạnh đang từ từ trôi về phía trước,",
+      "start": 16.8907,
+      "end": 19.1913
+    },
+    {
+      "scene": "sh03_window_red_bus_pov",
+      "text": "phủ kín gần hết tầm mắt.",
+      "start": 19.1913,
+      "end": 20.506
+    },
+    {
+      "scene": "sh04_kinh_points_tree",
+      "text": "Kính bình tĩnh đẩy gọng kính,",
+      "start": 20.506,
+      "end": 22.0919
+    },
+    {
+      "scene": "sh04_kinh_points_tree",
+      "text": "chỉ sang hàng cây và cột đèn đỏ ngay bên kia lề đường.",
+      "start": 22.0919,
+      "end": 25.0451
+    },
+    {
+      "scene": "sh05_static_landmarks_ws",
+      "text": "Cột đèn đứng im phăng phắc.",
+      "start": 25.0451,
+      "end": 26.2967
+    },
+    {
+      "scene": "sh05_static_landmarks_ws",
+      "text": "Vạch dừng xe cũng chẳng nhúc nhích lấy một xăng-ti-mét!",
+      "start": 26.2967,
+      "end": 28.8463
+    },
+    {
+      "scene": "sh06_vection_illusion_ecu",
+      "text": "Hóa ra Tếu vừa dính ảo giác tự chuyển động của não bộ.",
+      "start": 29.0663,
+      "end": 31.929
+    },
+    {
+      "scene": "sh06_vection_illusion_ecu",
+      "text": "Khi một vật lớn chiếm gần trọn khung nhìn",
+      "start": 31.929,
+      "end": 34.1025
+    },
+    {
+      "scene": "sh06_vection_illusion_ecu",
+      "text": "bắt đầu lăn bánh chậm,",
+      "start": 34.1025,
+      "end": 35.2688
+    },
+    {
+      "scene": "sh07_brain_flip_ecu",
+      "text": "não ta thường mặc định khung cảnh to đùng ngoài cửa sổ",
+      "start": 35.2688,
+      "end": 37.8108
+    },
+    {
+      "scene": "sh07_brain_flip_ecu",
+      "text": "là thứ đứng yên, nên lập tức suy ngược rằng",
+      "start": 37.8108,
+      "end": 39.835
+    },
+    {
+      "scene": "sh07_brain_flip_ecu",
+      "text": "chính xe mình đang tụt lùi!",
+      "start": 39.835,
+      "end": 41.106
+    },
+    {
+      "scene": "sh08_ear_vs_eye_cu",
+      "text": "Dù hệ giữ thăng bằng trong tai chẳng cảm thấy",
+      "start": 41.106,
+      "end": 43.1213
+    },
+    {
+      "scene": "sh08_ear_vs_eye_cu",
+      "text": "chút rung lắc hay gia tốc nào,",
+      "start": 43.1213,
+      "end": 44.4649
+    },
+    {
+      "scene": "sh08_ear_vs_eye_cu",
+      "text": "não vẫn tạm thời tin vào đôi mắt trước.",
+      "start": 44.4649,
+      "end": 46.2115
+    },
+    {
+      "scene": "sh09_red_bus_leaves",
+      "text": "Chỉ cần nhìn sang một vật cố định như cột đèn hay mặt đường,",
+      "start": 46.4315,
+      "end": 49.24
+    },
+    {
+      "scene": "sh09_red_bus_leaves",
+      "text": "hoặc chờ chiếc xe đỏ bên cạnh chạy khuất đi,",
+      "start": 49.24,
+      "end": 51.2995
+    },
+    {
+      "scene": "sh09_red_bus_leaves",
+      "text": "cảm giác trôi lùi liền biến mất ngay tức khắc.",
+      "start": 51.2995,
+      "end": 53.4527
+    },
+    {
+      "scene": "sh10_teu_stretch_cover",
+      "text": "Thấy vỉa hè đứng yên rành rành, Tếu đỏ mặt lặng lẽ buông thành ghế,",
+      "start": 53.4527,
+      "end": 57.2439
+    },
+    {
+      "scene": "sh10_teu_stretch_cover",
+      "text": "vờ giơ hai tay lên vươn vai như đang tập thể dục.",
+      "start": 57.2439,
+      "end": 60.0166
+    },
+    {
+      "scene": "sh11_bus_laugh_end",
+      "text": "Kính và Chú Tư nhìn nhau bật cười:",
+      "start": 60.0166,
+      "end": 61.8097
+    },
+    {
+      "scene": "sh11_bus_laugh_end",
+      "text": "chuyến xe chưa kịp lăn bánh mà Tếu đã hết hồn",
+      "start": 61.8097,
+      "end": 64.1829
+    },
+    {
+      "scene": "sh11_bus_laugh_end",
+      "text": "một phen nhớ đời!",
+      "start": 64.1829,
+      "end": 65.0795
+    }
+  ]
+}

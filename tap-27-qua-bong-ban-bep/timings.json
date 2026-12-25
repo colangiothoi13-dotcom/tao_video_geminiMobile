@@ -1,0 +1,262 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 52.3783,
+  "total_frames_30fps": 1571,
+  "scenes": [
+    {
+      "id": "sh01_step_dent_ball_hook",
+      "start": 0.0,
+      "end": 8.7256,
+      "duration": 8.7256,
+      "clauses": [
+        {
+          "id": "sh01_step_dent_ball_hook_0",
+          "text": "Đang séc quyết định ngoài sân chiều, Tếu lùi bước cứu bóng thì giẫm bẹp luôn quả bóng bàn duy nhất. Nhìn vết lõm sâu hoắm, cả hai tưởng tối nay nghỉ chơi sớm.",
+          "subs": [
+            "Đang séc quyết định ngoài sân chiều,",
+            "Tếu lùi bước cứu bóng thì giẫm bẹp luôn quả bóng bàn duy nhất.",
+            "Nhìn vết lõm sâu hoắm, cả hai tưởng tối nay nghỉ chơi sớm."
+          ],
+          "start": 0.0,
+          "end": 8.5056,
+          "duration": 8.5056
+        }
+      ]
+    },
+    {
+      "id": "sh02_dip_hot_bowl_cu",
+      "start": 8.7256,
+      "end": 15.8251,
+      "duration": 7.0996,
+      "clauses": [
+        {
+          "id": "sh02_dip_hot_bowl_cu_0",
+          "text": "Thay vì bỏ đi, Tép chạy lấy một bát nước nóng vừa bốc khói nhẹ rồi dùng tay nhấn khẽ quả bóng ngập hẳn xuống mặt nước.",
+          "subs": [
+            "Thay vì bỏ đi, Tép chạy lấy một bát nước nóng vừa bốc khói nhẹ",
+            "rồi dùng tay nhấn khẽ quả bóng ngập hẳn xuống mặt nước."
+          ],
+          "start": 8.7256,
+          "end": 15.8251,
+          "duration": 7.0996
+        }
+      ]
+    },
+    {
+      "id": "sh03_dent_pops_out_ecu",
+      "start": 15.8251,
+      "end": 24.5,
+      "duration": 8.6749,
+      "clauses": [
+        {
+          "id": "sh03_dent_pops_out_ecu_0",
+          "text": "Chỉ vài giây sau, mặt nhựa chỗ bị lõm khẽ phập phồng rồi bật ra cái bụp, quả bóng tròn căng y như lúc chưa bị giẫm!",
+          "subs": [
+            "Chỉ vài giây sau, mặt nhựa chỗ bị lõm khẽ phập phồng",
+            "rồi bật ra cái bụp,",
+            "quả bóng tròn căng y như lúc chưa bị giẫm!"
+          ],
+          "start": 15.8251,
+          "end": 24.28,
+          "duration": 8.4549
+        }
+      ]
+    },
+    {
+      "id": "sh04_air_expands_ecu",
+      "start": 24.5,
+      "end": 34.0196,
+      "duration": 9.5196,
+      "clauses": [
+        {
+          "id": "sh04_air_expands_ecu_0",
+          "text": "Đâu có ai thổi vào đâu: bên trong quả bóng kín luôn có sẵn không khí. Gặp nước nóng, các hạt khí chạy nhanh hơn, giãn nở và đẩy lực ra khắp thành bóng khiến chỗ lõm bật ngược ra ngoài.",
+          "subs": [
+            "Đâu có ai thổi vào đâu:",
+            "bên trong quả bóng kín luôn có sẵn không khí.",
+            "Gặp nước nóng, các hạt khí chạy nhanh hơn,",
+            "giãn nở và đẩy lực ra khắp thành bóng khiến chỗ lõm bật ngược ra ngoài."
+          ],
+          "start": 24.5,
+          "end": 34.0196,
+          "duration": 9.5196
+        }
+      ]
+    },
+    {
+      "id": "sh05_no_crack_condition_ecu",
+      "start": 34.0196,
+      "end": 41.1889,
+      "duration": 7.1693,
+      "clauses": [
+        {
+          "id": "sh05_no_crack_condition_ecu_0",
+          "text": "Mẹo này chỉ ăn thua khi quả bóng còn nguyên vẹn, chưa nứt thủng để khí khỏi xì ra, và dùng nước nóng vừa phải để vỏ nhựa không bị mềm biến dạng.",
+          "subs": [
+            "Mẹo này chỉ ăn thua khi quả bóng còn nguyên vẹn,",
+            "chưa nứt thủng để khí khỏi xì ra,",
+            "và dùng nước nóng vừa phải để vỏ nhựa không bị mềm biến dạng."
+          ],
+          "start": 34.0196,
+          "end": 40.9689,
+          "duration": 6.9493
+        }
+      ]
+    },
+    {
+      "id": "sh06_bounce_test_ms",
+      "start": 41.1889,
+      "end": 46.8249,
+      "duration": 5.636,
+      "clauses": [
+        {
+          "id": "sh06_bounce_test_ms_0",
+          "text": "Tếu bán tín bán nghi thả thử quả bóng xuống mặt bàn xanh: tiếng nảy tách tách giòn tan vang lên đều đặn.",
+          "subs": [
+            "Tếu bán tín bán nghi thả thử quả bóng xuống mặt bàn xanh:",
+            "tiếng nảy tách tách giòn tan vang lên đều đặn."
+          ],
+          "start": 41.1889,
+          "end": 46.8249,
+          "duration": 5.636
+        }
+      ]
+    },
+    {
+      "id": "sh07_serve_rematch_end",
+      "start": 46.8249,
+      "end": 52.3783,
+      "duration": 5.5534,
+      "clauses": [
+        {
+          "id": "sh07_serve_rematch_end_0",
+          "text": "Cả hai đập tay cười khoái chí rồi tung bóng đánh tiếp ngay séc đấu đang dang dở dưới ráng chiều.",
+          "subs": [
+            "Cả hai đập tay cười khoái chí",
+            "rồi tung bóng đánh tiếp ngay séc đấu đang dang dở dưới ráng chiều."
+          ],
+          "start": 46.8249,
+          "end": 51.9283,
+          "duration": 5.1034
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_step_dent_ball_hook",
+      "text": "Đang séc quyết định ngoài sân chiều,",
+      "start": 0.0,
+      "end": 1.9628
+    },
+    {
+      "scene": "sh01_step_dent_ball_hook",
+      "text": "Tếu lùi bước cứu bóng thì giẫm bẹp luôn quả bóng bàn duy nhất.",
+      "start": 1.9628,
+      "end": 5.3432
+    },
+    {
+      "scene": "sh01_step_dent_ball_hook",
+      "text": "Nhìn vết lõm sâu hoắm, cả hai tưởng tối nay nghỉ chơi sớm.",
+      "start": 5.3432,
+      "end": 8.5056
+    },
+    {
+      "scene": "sh02_dip_hot_bowl_cu",
+      "text": "Thay vì bỏ đi, Tép chạy lấy một bát nước nóng vừa bốc khói nhẹ",
+      "start": 8.7256,
+      "end": 12.4877
+    },
+    {
+      "scene": "sh02_dip_hot_bowl_cu",
+      "text": "rồi dùng tay nhấn khẽ quả bóng ngập hẳn xuống mặt nước.",
+      "start": 12.4877,
+      "end": 15.8251
+    },
+    {
+      "scene": "sh03_dent_pops_out_ecu",
+      "text": "Chỉ vài giây sau, mặt nhựa chỗ bị lõm khẽ phập phồng",
+      "start": 15.8251,
+      "end": 19.7159
+    },
+    {
+      "scene": "sh03_dent_pops_out_ecu",
+      "text": "rồi bật ra cái bụp,",
+      "start": 19.7159,
+      "end": 21.1375
+    },
+    {
+      "scene": "sh03_dent_pops_out_ecu",
+      "text": "quả bóng tròn căng y như lúc chưa bị giẫm!",
+      "start": 21.1375,
+      "end": 24.28
+    },
+    {
+      "scene": "sh04_air_expands_ecu",
+      "text": "Đâu có ai thổi vào đâu:",
+      "start": 24.5,
+      "end": 25.7096
+    },
+    {
+      "scene": "sh04_air_expands_ecu",
+      "text": "bên trong quả bóng kín luôn có sẵn không khí.",
+      "start": 25.7096,
+      "end": 28.0764
+    },
+    {
+      "scene": "sh04_air_expands_ecu",
+      "text": "Gặp nước nóng, các hạt khí chạy nhanh hơn,",
+      "start": 28.0764,
+      "end": 30.2854
+    },
+    {
+      "scene": "sh04_air_expands_ecu",
+      "text": "giãn nở và đẩy lực ra khắp thành bóng khiến chỗ lõm bật ngược ra ngoài.",
+      "start": 30.2854,
+      "end": 34.0196
+    },
+    {
+      "scene": "sh05_no_crack_condition_ecu",
+      "text": "Mẹo này chỉ ăn thua khi quả bóng còn nguyên vẹn,",
+      "start": 34.0196,
+      "end": 36.3686
+    },
+    {
+      "scene": "sh05_no_crack_condition_ecu",
+      "text": "chưa nứt thủng để khí khỏi xì ra,",
+      "start": 36.3686,
+      "end": 37.9836
+    },
+    {
+      "scene": "sh05_no_crack_condition_ecu",
+      "text": "và dùng nước nóng vừa phải để vỏ nhựa không bị mềm biến dạng.",
+      "start": 37.9836,
+      "end": 40.9689
+    },
+    {
+      "scene": "sh06_bounce_test_ms",
+      "text": "Tếu bán tín bán nghi thả thử quả bóng xuống mặt bàn xanh:",
+      "start": 41.1889,
+      "end": 44.3078
+    },
+    {
+      "scene": "sh06_bounce_test_ms",
+      "text": "tiếng nảy tách tách giòn tan vang lên đều đặn.",
+      "start": 44.3078,
+      "end": 46.8249
+    },
+    {
+      "scene": "sh07_serve_rematch_end",
+      "text": "Cả hai đập tay cười khoái chí",
+      "start": 46.8249,
+      "end": 48.3828
+    },
+    {
+      "scene": "sh07_serve_rematch_end",
+      "text": "rồi tung bóng đánh tiếp ngay séc đấu đang dang dở dưới ráng chiều.",
+      "start": 48.3828,
+      "end": 51.9283
+    }
+  ]
+}

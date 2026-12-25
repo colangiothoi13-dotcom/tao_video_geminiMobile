@@ -1,0 +1,152 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #93c5fd; }
+
+    .sky-hot {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #38bdf8 0%, #93c5fd 42%, #fef3c7 78%, #fde68a 100%);
+    }
+    .sun-hot {
+      position: absolute; right: 90px; top: 155px; width: 170px; height: 170px;
+      border-radius: 50%; background: #fde047; border: 8px solid #fef9c3;
+      box-shadow: 0 0 80px rgba(250,204,21,0.72);
+    }
+    .awning-patio {
+      position: absolute; left: -240px; top: -10px; width: 1560px; height: 155px;
+      background: repeating-linear-gradient(90deg, #0284c7 0 78px, #ffffff 78px 156px);
+      border-bottom: 10px solid #0f172a;
+    }
+    .fence-summer {
+      position: absolute; left: -240px; top: 960px; width: 1560px; height: 340px;
+      background: repeating-linear-gradient(90deg, #fffdf8 0 64px, #e2d8c5 64px 70px);
+      border-top: 8px solid #c2b297;
+    }
+    .patio-floor {
+      position: absolute; left: -260px; top: 1200px; width: 1620px; height: 920px;
+      background: linear-gradient(180deg, #f3d7b1 0%, #dfb888 52%, #c99762 100%);
+      border-top: 10px solid #a07346;
+    }
+    .xray-ice-bg {
+      position: absolute; inset: -160px;
+      background: radial-gradient(circle at 50% 45%, #0c4a6e 0%, #082f49 58%, #021829 100%);
+    }
+    .summer-ray {
+      position: absolute; inset: -160px;
+      background: linear-gradient(132deg, rgba(254,240,138,0.34) 0%, rgba(255,255,255,0) 62%);
+    }
+    .fg-umbrella-edge {
+      position: absolute; left: -120px; top: -80px; width: 320px; height: 320px;
+      border-radius: 50%; background: rgba(2,132,199,0.35); border: 10px solid rgba(12,74,110,0.45);
+    }
+    .sky-question {
+      padding: 12px 30px; border-radius: 999px;
+      background: rgba(255, 250, 232, 0.96); color: #1c1917;
+      border: 5px solid #1c1917; font-size: 32px; font-weight: 800;
+      box-shadow: 0 8px 0 rgba(28,25,23,0.85);
+    }
+
+    .sh02_frost_can_reveal-cam { transform-origin: 540px 980px; }
+
+  </style>
+  <div id="root" data-composition-id="sh02_frost_can_reveal" data-width="1080" data-height="1920">
+    <div id="sh02_frost_can_reveal-far" class="layer">
+      <div class="sky-hot"></div>
+      <div class="sun-hot"></div>
+      <div class="awning-patio"></div>
+      <div class="fence-summer"></div>
+    </div>
+    <div id="sh02_frost_can_reveal-floor" class="layer sh02_frost_can_reveal-cam"><div class="patio-floor"></div></div>
+    <div id="sh02_frost_can_reveal-mid" class="layer sh02_frost_can_reveal-cam">
+      <video id="sh02_frost_can_reveal-stage" class="clip stage-vid-full" muted src="assets/clips/sh02_frost_can_reveal.webm" data-start="0" data-duration="3.963" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+    <div id="sh02_frost_can_reveal-light" class="layer light-layer">
+    <div class="summer-ray"></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh02_frost_can_reveal-mid", { scale: 1.06 }, { scale: 1.0, duration: 3.963, ease: "power2.out" }, 0);
+    window.__timelines["sh02_frost_can_reveal"] = tl;
+  </script>
+</template>

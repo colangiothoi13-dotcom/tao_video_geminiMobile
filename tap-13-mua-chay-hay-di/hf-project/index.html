@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0f172a; }
+      #root { position: relative; width: 100%; height: 100%; }
+      #root > div { position: absolute; inset: 0; }
+      #captions { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="52.408" data-width="1080" data-height="1920">
+      <div id="sh01_rain_split_hook" data-composition-id="sh01_rain_split_hook" data-composition-src="compositions/sh01_rain_split_hook.html" data-start="0.000" data-duration="5.975" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh02_face_splash_cu" data-composition-id="sh02_face_splash_cu" data-composition-src="compositions/sh02_face_splash_cu.html" data-start="5.975" data-duration="2.275" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh03_tep_sprint_track" data-composition-id="sh03_tep_sprint_track" data-composition-src="compositions/sh03_tep_sprint_track.html" data-start="8.250" data-duration="3.583" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh04_na_stroll_ms" data-composition-id="sh04_na_stroll_ms" data-composition-src="compositions/sh04_na_stroll_ms.html" data-start="11.833" data-duration="3.377" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh05_awning_compare_ots" data-composition-id="sh05_awning_compare_ots" data-composition-src="compositions/sh05_awning_compare_ots.html" data-start="15.210" data-duration="4.528" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh06_front_rain_diagram" data-composition-id="sh06_front_rain_diagram" data-composition-src="compositions/sh06_front_rain_diagram.html" data-start="19.738" data-duration="5.989" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh07_top_rain_timer" data-composition-id="sh07_top_rain_timer" data-composition-src="compositions/sh07_top_rain_timer.html" data-start="25.727" data-duration="5.763" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh08_walk_soaked_cu" data-composition-id="sh08_walk_soaked_cu" data-composition-src="compositions/sh08_walk_soaked_cu.html" data-start="31.490" data-duration="4.839" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh09_run_tip_action" data-composition-id="sh09_run_tip_action" data-composition-src="compositions/sh09_run_tip_action.html" data-start="36.329" data-duration="6.208" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh10_cosau_towels" data-composition-id="sh10_cosau_towels" data-composition-src="compositions/sh10_cosau_towels.html" data-start="42.537" data-duration="2.546" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh11_na_laughs_cu" data-composition-id="sh11_na_laughs_cu" data-composition-src="compositions/sh11_na_laughs_cu.html" data-start="45.083" data-duration="3.164" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh12_rain_question_end" data-composition-id="sh12_rain_question_end" data-composition-src="compositions/sh12_rain_question_end.html" data-start="48.247" data-duration="4.162" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="52.408" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="52.408" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

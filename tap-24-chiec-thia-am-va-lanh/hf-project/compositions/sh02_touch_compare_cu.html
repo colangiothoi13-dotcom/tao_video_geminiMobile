@@ -1,0 +1,128 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #dbeafe; }
+
+    .kitchen-bg {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #dbeafe 0%, #eff6ff 42%, #fef3c7 100%);
+    }
+    .kitchen-win {
+      position: absolute; left: 54px; top: 220px; width: 320px; height: 470px;
+      background: linear-gradient(180deg, #93c5fd 0%, #e0f2fe 100%);
+      border: 14px solid #78350f; border-radius: 16px; opacity: 0.72;
+    }
+    .kitchen-tile {
+      position: absolute; left: -240px; top: 760px; width: 1560px; height: 520px;
+      background: repeating-linear-gradient(90deg, rgba(148,163,184,0.16) 0 92px, rgba(148,163,184,0.3) 92px 96px);
+    }
+    .kitchen-floor {
+      position: absolute; left: -240px; top: 1240px; width: 1560px; height: 780px;
+      background: linear-gradient(180deg, #d97706 0%, #92400e 100%);
+      border-top: 16px solid #78350f;
+    }
+    .sci-bg {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+    }
+
+    .sh02_touch_compare_cu-cam { transform-origin: 540px 920px; }
+
+  </style>
+  <div id="root" data-composition-id="sh02_touch_compare_cu" data-width="1080" data-height="1920">
+    <div id="sh02_touch_compare_cu-far" class="layer">
+      <div class="kitchen-bg"></div>
+      <div class="kitchen-win"></div>
+      <div class="kitchen-tile"></div>
+    </div>
+    <div id="sh02_touch_compare_cu-floor" class="layer sh02_touch_compare_cu-cam"><div class="kitchen-floor"></div></div>
+    <div id="sh02_touch_compare_cu-mid" class="layer sh02_touch_compare_cu-cam">
+      <video id="sh02_touch_compare_cu-stage" class="clip stage-vid-full" muted src="assets/clips/sh02_touch_compare_cu.webm" data-start="0" data-duration="5.336" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["sh02_touch_compare_cu"] = tl;
+  </script>
+</template>

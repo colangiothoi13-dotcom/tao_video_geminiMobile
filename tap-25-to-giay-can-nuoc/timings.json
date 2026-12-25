@@ -1,0 +1,300 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.04x)",
+  "atempo": 1.039,
+  "total_duration": 52.0185,
+  "total_frames_30fps": 1561,
+  "scenes": [
+    {
+      "id": "sh01_sink_bet_hook",
+      "start": 0.0,
+      "end": 9.7641,
+      "duration": 9.7641,
+      "clauses": [
+        {
+          "id": "sh01_sink_bet_hook_0",
+          "text": "Đứng ngay bên bồn rửa, Kính rót nước đầy sát miệng cốc rồi đặt tờ bìa mỏng lên trên. Tếu giật mình ôm chặt áo trắng lùi lại vì tưởng sắp ăn trọn cả cốc nước.",
+          "subs": [
+            "Đứng ngay bên bồn rửa, Kính rót nước đầy sát miệng cốc",
+            "rồi đặt tờ bìa mỏng lên trên.",
+            "Tếu giật mình ôm chặt áo trắng lùi lại",
+            "vì tưởng sắp ăn trọn cả cốc nước."
+          ],
+          "start": 0.0,
+          "end": 9.5441,
+          "duration": 9.5441
+        }
+      ]
+    },
+    {
+      "id": "sh02_press_flip_cu",
+      "start": 9.7641,
+      "end": 15.7483,
+      "duration": 5.9842,
+      "clauses": [
+        {
+          "id": "sh02_press_flip_cu_0",
+          "text": "Kính ấn chặt tờ bìa, nhanh tay úp ngược cả chiếc cốc xuống, rồi từ từ rút bàn tay dưới ra.",
+          "subs": [
+            "Kính ấn chặt tờ bìa,",
+            "nhanh tay úp ngược cả chiếc cốc xuống,",
+            "rồi từ từ rút bàn tay dưới ra."
+          ],
+          "start": 9.7641,
+          "end": 15.7483,
+          "duration": 5.9842
+        }
+      ]
+    },
+    {
+      "id": "sh03_teu_shocked_ms",
+      "start": 15.7483,
+      "end": 21.9795,
+      "duration": 6.2312,
+      "clauses": [
+        {
+          "id": "sh03_teu_shocked_ms_0",
+          "text": "Chẳng hề có một giọt nào rơi xuống! Tếu há hốc cúi sát xuống ngó xem có giấu keo dán hay không.",
+          "subs": [
+            "Chẳng hề có một giọt nào rơi xuống!",
+            "Tếu há hốc cúi sát xuống",
+            "ngó xem có giấu keo dán hay không."
+          ],
+          "start": 15.7483,
+          "end": 21.7595,
+          "duration": 6.0112
+        }
+      ]
+    },
+    {
+      "id": "sh04_air_pressure_up_ecu",
+      "start": 21.9795,
+      "end": 28.7192,
+      "duration": 6.7397,
+      "clauses": [
+        {
+          "id": "sh04_air_pressure_up_ecu_0",
+          "text": "Chẳng có phép thuật nào cả: chính không khí xung quanh đang đẩy từ dưới lên mặt tờ bìa mạnh hơn sức nặng của cột nước bên trong cốc.",
+          "subs": [
+            "Chẳng có phép thuật nào cả:",
+            "chính không khí xung quanh đang đẩy từ dưới lên mặt tờ bìa",
+            "mạnh hơn sức nặng của cột nước bên trong cốc."
+          ],
+          "start": 21.9795,
+          "end": 28.7192,
+          "duration": 6.7397
+        }
+      ]
+    },
+    {
+      "id": "sh05_wet_rim_seal_ecu",
+      "start": 28.7192,
+      "end": 34.6566,
+      "duration": 5.9374,
+      "clauses": [
+        {
+          "id": "sh05_wet_rim_seal_ecu_0",
+          "text": "Mẹo này thành công khi cốc nước đầy gần kín và viền nước giữ chặt tờ bìa để không khí chưa thể lọt vào.",
+          "subs": [
+            "Mẹo này thành công khi cốc nước đầy gần kín",
+            "và viền nước giữ chặt tờ bìa",
+            "để không khí chưa thể lọt vào."
+          ],
+          "start": 28.7192,
+          "end": 34.4366,
+          "duration": 5.7174
+        }
+      ]
+    },
+    {
+      "id": "sh06_teu_pokes_corner_cu",
+      "start": 34.6566,
+      "end": 40.0656,
+      "duration": 5.409,
+      "clauses": [
+        {
+          "id": "sh06_teu_pokes_corner_cu_0",
+          "text": "Ngứa tay muốn kiểm tra, Tếu rón rén lấy ngón trỏ chọc nhẹ vào góc tờ bìa.",
+          "subs": [
+            "Ngứa tay muốn kiểm tra,",
+            "Tếu rón rén lấy ngón trỏ chọc nhẹ vào góc tờ bìa."
+          ],
+          "start": 34.6566,
+          "end": 40.0656,
+          "duration": 5.409
+        }
+      ]
+    },
+    {
+      "id": "sh07_splash_into_sink_ms",
+      "start": 40.0656,
+      "end": 45.3601,
+      "duration": 5.2945,
+      "clauses": [
+        {
+          "id": "sh07_splash_into_sink_ms_0",
+          "text": "Không khí lập tức ùa vào, tờ bìa bung ra và cả cốc nước đổ ào xuống bồn rửa!",
+          "subs": [
+            "Không khí lập tức ùa vào,",
+            "tờ bìa bung ra và cả cốc nước đổ ào xuống bồn rửa!"
+          ],
+          "start": 40.0656,
+          "end": 45.3601,
+          "duration": 5.2945
+        }
+      ]
+    },
+    {
+      "id": "sh08_towel_laugh_end",
+      "start": 45.3601,
+      "end": 52.0185,
+      "duration": 6.6584,
+      "clauses": [
+        {
+          "id": "sh08_towel_laugh_end_0",
+          "text": "Tếu phì cười rũ ống tay áo lấm tấm nước, còn Kính điềm nhiên rút chiếc khăn sạch đưa cho ông bạn.",
+          "subs": [
+            "Tếu phì cười rũ ống tay áo lấm tấm nước,",
+            "còn Kính điềm nhiên rút chiếc khăn sạch đưa cho ông bạn."
+          ],
+          "start": 45.3601,
+          "end": 51.5685,
+          "duration": 6.2084
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_sink_bet_hook",
+      "text": "Đứng ngay bên bồn rửa, Kính rót nước đầy sát miệng cốc",
+      "start": 0.0,
+      "end": 3.3466
+    },
+    {
+      "scene": "sh01_sink_bet_hook",
+      "text": "rồi đặt tờ bìa mỏng lên trên.",
+      "start": 3.3466,
+      "end": 5.1439
+    },
+    {
+      "scene": "sh01_sink_bet_hook",
+      "text": "Tếu giật mình ôm chặt áo trắng lùi lại",
+      "start": 5.1439,
+      "end": 7.499
+    },
+    {
+      "scene": "sh01_sink_bet_hook",
+      "text": "vì tưởng sắp ăn trọn cả cốc nước.",
+      "start": 7.499,
+      "end": 9.5441
+    },
+    {
+      "scene": "sh02_press_flip_cu",
+      "text": "Kính ấn chặt tờ bìa,",
+      "start": 9.7641,
+      "end": 11.1242
+    },
+    {
+      "scene": "sh02_press_flip_cu",
+      "text": "nhanh tay úp ngược cả chiếc cốc xuống,",
+      "start": 11.1242,
+      "end": 13.7083
+    },
+    {
+      "scene": "sh02_press_flip_cu",
+      "text": "rồi từ từ rút bàn tay dưới ra.",
+      "start": 13.7083,
+      "end": 15.7483
+    },
+    {
+      "scene": "sh03_teu_shocked_ms",
+      "text": "Chẳng hề có một giọt nào rơi xuống!",
+      "start": 15.7483,
+      "end": 18.0106
+    },
+    {
+      "scene": "sh03_teu_shocked_ms",
+      "text": "Tếu há hốc cúi sát xuống",
+      "start": 18.0106,
+      "end": 19.5619
+    },
+    {
+      "scene": "sh03_teu_shocked_ms",
+      "text": "ngó xem có giấu keo dán hay không.",
+      "start": 19.5619,
+      "end": 21.7595
+    },
+    {
+      "scene": "sh04_air_pressure_up_ecu",
+      "text": "Chẳng có phép thuật nào cả:",
+      "start": 21.9795,
+      "end": 23.3793
+    },
+    {
+      "scene": "sh04_air_pressure_up_ecu",
+      "text": "chính không khí xung quanh đang đẩy từ dưới lên mặt tờ bìa",
+      "start": 23.3793,
+      "end": 26.3862
+    },
+    {
+      "scene": "sh04_air_pressure_up_ecu",
+      "text": "mạnh hơn sức nặng của cột nước bên trong cốc.",
+      "start": 26.3862,
+      "end": 28.7192
+    },
+    {
+      "scene": "sh05_wet_rim_seal_ecu",
+      "text": "Mẹo này thành công khi cốc nước đầy gần kín",
+      "start": 28.7192,
+      "end": 31.1534
+    },
+    {
+      "scene": "sh05_wet_rim_seal_ecu",
+      "text": "và viền nước giữ chặt tờ bìa",
+      "start": 31.1534,
+      "end": 32.7384
+    },
+    {
+      "scene": "sh05_wet_rim_seal_ecu",
+      "text": "để không khí chưa thể lọt vào.",
+      "start": 32.7384,
+      "end": 34.4366
+    },
+    {
+      "scene": "sh06_teu_pokes_corner_cu",
+      "text": "Ngứa tay muốn kiểm tra,",
+      "start": 34.6566,
+      "end": 36.3845
+    },
+    {
+      "scene": "sh06_teu_pokes_corner_cu",
+      "text": "Tếu rón rén lấy ngón trỏ chọc nhẹ vào góc tờ bìa.",
+      "start": 36.3845,
+      "end": 40.0656
+    },
+    {
+      "scene": "sh07_splash_into_sink_ms",
+      "text": "Không khí lập tức ùa vào,",
+      "start": 40.0656,
+      "end": 41.8304
+    },
+    {
+      "scene": "sh07_splash_into_sink_ms",
+      "text": "tờ bìa bung ra và cả cốc nước đổ ào xuống bồn rửa!",
+      "start": 41.8304,
+      "end": 45.3601
+    },
+    {
+      "scene": "sh08_towel_laugh_end",
+      "text": "Tếu phì cười rũ ống tay áo lấm tấm nước,",
+      "start": 45.3601,
+      "end": 47.9469
+    },
+    {
+      "scene": "sh08_towel_laugh_end",
+      "text": "còn Kính điềm nhiên rút chiếc khăn sạch đưa cho ông bạn.",
+      "start": 47.9469,
+      "end": 51.5685
+    }
+  ]
+}

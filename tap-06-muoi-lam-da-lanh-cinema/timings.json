@@ -1,0 +1,498 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 54.408,
+  "total_frames_30fps": 1632,
+  "scenes": [
+    {
+      "id": "sh01_bucket_salt_ecu",
+      "start": 0.0,
+      "end": 2.3145,
+      "duration": 2.3145,
+      "clauses": [
+        {
+          "id": "sh01_bucket_salt_ecu_0",
+          "text": "Đổ muối vào xô đá tưởng làm đá tan hết,",
+          "subs": [
+            "Đổ muối vào xô đá",
+            "tưởng làm đá tan hết,"
+          ],
+          "start": 0.0,
+          "end": 2.3145,
+          "duration": 2.3145
+        }
+      ]
+    },
+    {
+      "id": "sh02_frost_can_reveal",
+      "start": 2.3145,
+      "end": 6.2772,
+      "duration": 3.9627,
+      "clauses": [
+        {
+          "id": "sh02_frost_can_reveal_0",
+          "text": "ai ngờ lon nước ngọt đóng lạnh buốt sau hai phút. Sao vô lý vậy?",
+          "subs": [
+            "ai ngờ lon nước ngọt đóng lạnh buốt",
+            "sau hai phút. Sao vô lý vậy?"
+          ],
+          "start": 2.3145,
+          "end": 6.2772,
+          "duration": 3.9627
+        }
+      ]
+    },
+    {
+      "id": "sh03_tep_hot_run_track",
+      "start": 6.2772,
+      "end": 12.2807,
+      "duration": 6.0035,
+      "clauses": [
+        {
+          "id": "sh03_tep_hot_run_track_0",
+          "text": "Trưa nắng chang chang, Tép chạy vù tới quầy nước của Chú Tư,",
+          "subs": [
+            "Trưa nắng chang chang,",
+            "Tép chạy vù tới quầy nước của Chú Tư,"
+          ],
+          "start": 6.2772,
+          "end": 9.5203,
+          "duration": 3.2431
+        },
+        {
+          "id": "sh03_tep_hot_run_track_1",
+          "text": "cầm lon nước ấm xìu mà chờ tủ lạnh thì quá lâu.",
+          "subs": [
+            "cầm lon nước ấm xìu",
+            "mà chờ tủ lạnh thì quá lâu."
+          ],
+          "start": 9.5203,
+          "end": 12.0607,
+          "duration": 2.5404
+        }
+      ]
+    },
+    {
+      "id": "sh04_chutu_drops_salt",
+      "start": 12.2807,
+      "end": 16.4297,
+      "duration": 4.1489,
+      "clauses": [
+        {
+          "id": "sh04_chutu_drops_salt_0",
+          "text": "Chú Tư thả lon vào xô nước đá, rồi rắc thẳng hai thìa muối trắng vào.",
+          "subs": [
+            "Chú Tư thả lon vào xô nước đá,",
+            "rồi rắc thẳng hai thìa muối trắng vào."
+          ],
+          "start": 12.2807,
+          "end": 16.4297,
+          "duration": 4.1489
+        }
+      ]
+    },
+    {
+      "id": "sh05_tep_shock_cu",
+      "start": 16.4297,
+      "end": 19.6409,
+      "duration": 3.2113,
+      "clauses": [
+        {
+          "id": "sh05_tep_shock_cu_0",
+          "text": "Tép tròn mắt tưởng chú làm hỏng mất xô đá rồi!",
+          "subs": [
+            "Tép tròn mắt tưởng chú",
+            "làm hỏng mất xô đá rồi!"
+          ],
+          "start": 16.4297,
+          "end": 19.6409,
+          "duration": 3.2113
+        }
+      ]
+    },
+    {
+      "id": "sh06_two_min_lift",
+      "start": 19.6409,
+      "end": 21.2979,
+      "duration": 1.657,
+      "clauses": [
+        {
+          "id": "sh06_two_min_lift_0",
+          "text": "Nhưng chỉ hai phút sau, Chú Tư nhấc lon lên,",
+          "subs": [
+            "Nhưng chỉ hai phút sau,",
+            "Chú Tư nhấc lon lên,"
+          ],
+          "start": 19.6409,
+          "end": 21.2979,
+          "duration": 1.657
+        }
+      ]
+    },
+    {
+      "id": "sh07_frost_hand_ecu",
+      "start": 21.2979,
+      "end": 25.8593,
+      "duration": 4.5614,
+      "clauses": [
+        {
+          "id": "sh07_frost_hand_ecu_0",
+          "text": "vỏ lon phủ đầy sương trắng, lạnh buốt cả bàn tay!",
+          "subs": [
+            "vỏ lon phủ đầy sương trắng,",
+            "lạnh buốt cả bàn tay!"
+          ],
+          "start": 21.2979,
+          "end": 25.6393,
+          "duration": 4.3414
+        }
+      ]
+    },
+    {
+      "id": "sh08_ice_zero_xray",
+      "start": 25.8593,
+      "end": 30.3645,
+      "duration": 4.5051,
+      "clauses": [
+        {
+          "id": "sh08_ice_zero_xray_0",
+          "text": "Bí mật nằm ở điểm đóng băng. Đá thường chỉ lạnh khoảng không độ,",
+          "subs": [
+            "Bí mật nằm ở điểm đóng băng.",
+            "Đá thường chỉ lạnh khoảng không độ,"
+          ],
+          "start": 25.8593,
+          "end": 30.3645,
+          "duration": 4.5051
+        }
+      ]
+    },
+    {
+      "id": "sh09_salt_melts_xray",
+      "start": 30.3645,
+      "end": 34.3416,
+      "duration": 3.9771,
+      "clauses": [
+        {
+          "id": "sh09_salt_melts_xray_0",
+          "text": "nhưng muối ép đá tan chảy ngay cả khi trời cực lạnh.",
+          "subs": [
+            "nhưng muối ép đá tan chảy",
+            "ngay cả khi trời cực lạnh."
+          ],
+          "start": 30.3645,
+          "end": 34.3416,
+          "duration": 3.9771
+        }
+      ]
+    },
+    {
+      "id": "sh10_heat_suck_xray",
+      "start": 34.3416,
+      "end": 37.4775,
+      "duration": 3.1359,
+      "clauses": [
+        {
+          "id": "sh10_heat_suck_xray_0",
+          "text": "Muốn tan ra, đá phải hút mạnh nhiệt xung quanh,",
+          "subs": [
+            "Muốn tan ra,",
+            "đá phải hút mạnh nhiệt xung quanh,"
+          ],
+          "start": 34.3416,
+          "end": 37.4775,
+          "duration": 3.1359
+        }
+      ]
+    },
+    {
+      "id": "sh11_minus10_thermo",
+      "start": 37.4775,
+      "end": 41.1242,
+      "duration": 3.6467,
+      "clauses": [
+        {
+          "id": "sh11_minus10_thermo_0",
+          "text": "kéo nhiệt độ tụt xuống âm mười độ và làm lạnh lon siêu nhanh!",
+          "subs": [
+            "kéo nhiệt độ tụt xuống âm mười độ",
+            "và làm lạnh lon siêu nhanh!"
+          ],
+          "start": 37.4775,
+          "end": 40.9042,
+          "duration": 3.4267
+        }
+      ]
+    },
+    {
+      "id": "sh12_picnic_tip_ws",
+      "start": 41.1242,
+      "end": 43.7313,
+      "duration": 2.6071,
+      "clauses": [
+        {
+          "id": "sh12_picnic_tip_ws_0",
+          "text": "Lần sau muốn ướp lạnh nước cấp tốc khi đi dã ngoại,",
+          "subs": [
+            "Lần sau muốn ướp lạnh nước cấp tốc",
+            "khi đi dã ngoại,"
+          ],
+          "start": 41.1242,
+          "end": 43.7313,
+          "duration": 2.6071
+        }
+      ]
+    },
+    {
+      "id": "sh13_formula_pour",
+      "start": 43.7313,
+      "end": 47.21,
+      "duration": 3.4787,
+      "clauses": [
+        {
+          "id": "sh13_formula_pour_0",
+          "text": "cứ đổ nước đá rồi rắc thêm hai thìa muối là lạnh ngay!",
+          "subs": [
+            "cứ đổ nước đá rồi rắc thêm hai thìa muối",
+            "là lạnh ngay!"
+          ],
+          "start": 43.7313,
+          "end": 47.21,
+          "duration": 3.4787
+        }
+      ]
+    },
+    {
+      "id": "sh14_chutu_laugh_sip",
+      "start": 47.21,
+      "end": 51.783,
+      "duration": 4.5731,
+      "clauses": [
+        {
+          "id": "sh14_chutu_laugh_sip_0",
+          "text": "Tép uống một ngụm sảng khoái, vai Chú Tư rung lên bật cười khà khà.",
+          "subs": [
+            "Tép uống một ngụm sảng khoái,",
+            "vai Chú Tư rung lên bật cười khà khà."
+          ],
+          "start": 47.21,
+          "end": 51.783,
+          "duration": 4.5731
+        }
+      ]
+    },
+    {
+      "id": "sh15_summer_wave_end",
+      "start": 51.783,
+      "end": 54.408,
+      "duration": 2.625,
+      "clauses": [
+        {
+          "id": "sh15_summer_wave_end_0",
+          "text": "Bạn đã bao giờ thử mẹo ướp muối này chưa?",
+          "subs": [
+            "Bạn đã bao giờ thử",
+            "mẹo ướp muối này chưa?"
+          ],
+          "start": 51.783,
+          "end": 53.958,
+          "duration": 2.175
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_bucket_salt_ecu",
+      "text": "Đổ muối vào xô đá",
+      "start": 0.0,
+      "end": 1.0354
+    },
+    {
+      "scene": "sh01_bucket_salt_ecu",
+      "text": "tưởng làm đá tan hết,",
+      "start": 1.0354,
+      "end": 2.3145
+    },
+    {
+      "scene": "sh02_frost_can_reveal",
+      "text": "ai ngờ lon nước ngọt đóng lạnh buốt",
+      "start": 2.3145,
+      "end": 4.516
+    },
+    {
+      "scene": "sh02_frost_can_reveal",
+      "text": "sau hai phút. Sao vô lý vậy?",
+      "start": 4.516,
+      "end": 6.2772
+    },
+    {
+      "scene": "sh03_tep_hot_run_track",
+      "text": "Trưa nắng chang chang,",
+      "start": 6.2772,
+      "end": 7.4865
+    },
+    {
+      "scene": "sh03_tep_hot_run_track",
+      "text": "Tép chạy vù tới quầy nước của Chú Tư,",
+      "start": 7.4865,
+      "end": 9.5203
+    },
+    {
+      "scene": "sh03_tep_hot_run_track",
+      "text": "cầm lon nước ấm xìu",
+      "start": 9.5203,
+      "end": 10.5696
+    },
+    {
+      "scene": "sh03_tep_hot_run_track",
+      "text": "mà chờ tủ lạnh thì quá lâu.",
+      "start": 10.5696,
+      "end": 12.0607
+    },
+    {
+      "scene": "sh04_chutu_drops_salt",
+      "text": "Chú Tư thả lon vào xô nước đá,",
+      "start": 12.2807,
+      "end": 14.1112
+    },
+    {
+      "scene": "sh04_chutu_drops_salt",
+      "text": "rồi rắc thẳng hai thìa muối trắng vào.",
+      "start": 14.1112,
+      "end": 16.4297
+    },
+    {
+      "scene": "sh05_tep_shock_cu",
+      "text": "Tép tròn mắt tưởng chú",
+      "start": 16.4297,
+      "end": 17.9996
+    },
+    {
+      "scene": "sh05_tep_shock_cu",
+      "text": "làm hỏng mất xô đá rồi!",
+      "start": 17.9996,
+      "end": 19.6409
+    },
+    {
+      "scene": "sh06_two_min_lift",
+      "text": "Nhưng chỉ hai phút sau,",
+      "start": 19.6409,
+      "end": 20.5272
+    },
+    {
+      "scene": "sh06_two_min_lift",
+      "text": "Chú Tư nhấc lon lên,",
+      "start": 20.5272,
+      "end": 21.2979
+    },
+    {
+      "scene": "sh07_frost_hand_ecu",
+      "text": "vỏ lon phủ đầy sương trắng,",
+      "start": 21.2979,
+      "end": 23.74
+    },
+    {
+      "scene": "sh07_frost_hand_ecu",
+      "text": "lạnh buốt cả bàn tay!",
+      "start": 23.74,
+      "end": 25.6393
+    },
+    {
+      "scene": "sh08_ice_zero_xray",
+      "text": "Bí mật nằm ở điểm đóng băng.",
+      "start": 25.8593,
+      "end": 27.8616
+    },
+    {
+      "scene": "sh08_ice_zero_xray",
+      "text": "Đá thường chỉ lạnh khoảng không độ,",
+      "start": 27.8616,
+      "end": 30.3645
+    },
+    {
+      "scene": "sh09_salt_melts_xray",
+      "text": "nhưng muối ép đá tan chảy",
+      "start": 30.3645,
+      "end": 32.314
+    },
+    {
+      "scene": "sh09_salt_melts_xray",
+      "text": "ngay cả khi trời cực lạnh.",
+      "start": 32.314,
+      "end": 34.3416
+    },
+    {
+      "scene": "sh10_heat_suck_xray",
+      "text": "Muốn tan ra,",
+      "start": 34.3416,
+      "end": 35.1596
+    },
+    {
+      "scene": "sh10_heat_suck_xray",
+      "text": "đá phải hút mạnh nhiệt xung quanh,",
+      "start": 35.1596,
+      "end": 37.4775
+    },
+    {
+      "scene": "sh11_minus10_thermo",
+      "text": "kéo nhiệt độ tụt xuống âm mười độ",
+      "start": 37.4775,
+      "end": 39.3622
+    },
+    {
+      "scene": "sh11_minus10_thermo",
+      "text": "và làm lạnh lon siêu nhanh!",
+      "start": 39.3622,
+      "end": 40.9042
+    },
+    {
+      "scene": "sh12_picnic_tip_ws",
+      "text": "Lần sau muốn ướp lạnh nước cấp tốc",
+      "start": 41.1242,
+      "end": 42.897
+    },
+    {
+      "scene": "sh12_picnic_tip_ws",
+      "text": "khi đi dã ngoại,",
+      "start": 42.897,
+      "end": 43.7313
+    },
+    {
+      "scene": "sh13_formula_pour",
+      "text": "cứ đổ nước đá rồi rắc thêm hai thìa muối",
+      "start": 43.7313,
+      "end": 46.3567
+    },
+    {
+      "scene": "sh13_formula_pour",
+      "text": "là lạnh ngay!",
+      "start": 46.3567,
+      "end": 47.21
+    },
+    {
+      "scene": "sh14_chutu_laugh_sip",
+      "text": "Tép uống một ngụm sảng khoái,",
+      "start": 47.21,
+      "end": 49.2194
+    },
+    {
+      "scene": "sh14_chutu_laugh_sip",
+      "text": "vai Chú Tư rung lên bật cười khà khà.",
+      "start": 49.2194,
+      "end": 51.783
+    },
+    {
+      "scene": "sh15_summer_wave_end",
+      "text": "Bạn đã bao giờ thử",
+      "start": 51.783,
+      "end": 52.7618
+    },
+    {
+      "scene": "sh15_summer_wave_end",
+      "text": "mẹo ướp muối này chưa?",
+      "start": 52.7618,
+      "end": 53.958
+    }
+  ]
+}

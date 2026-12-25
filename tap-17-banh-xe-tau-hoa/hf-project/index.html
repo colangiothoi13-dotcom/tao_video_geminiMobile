@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0284c7; }
+      #root { position: relative; width: 100%; height: 100%; }
+      #root > div { position: absolute; inset: 0; }
+      #captions { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="53.781" data-width="1080" data-height="1920">
+      <div id="sh01_train_curve_hook" data-composition-id="sh01_train_curve_hook" data-composition-src="compositions/sh01_train_curve_hook.html" data-start="0.000" data-duration="6.066" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh02_station_platform_ws" data-composition-id="sh02_station_platform_ws" data-composition-src="compositions/sh02_station_platform_ws.html" data-start="6.066" data-duration="5.301" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh03_two_cups_tape_cu" data-composition-id="sh03_two_cups_tape_cu" data-composition-src="compositions/sh03_two_cups_tape_cu.html" data-start="11.367" data-duration="6.862" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh04_cups_curve_self" data-composition-id="sh04_cups_curve_self" data-composition-src="compositions/sh04_cups_curve_self.html" data-start="18.229" data-duration="4.925" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh05_conical_wheel_reveal" data-composition-id="sh05_conical_wheel_reveal" data-composition-src="compositions/sh05_conical_wheel_reveal.html" data-start="23.154" data-duration="5.147" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh06_curve_shift_ecu" data-composition-id="sh06_curve_shift_ecu" data-composition-src="compositions/sh06_curve_shift_ecu.html" data-start="28.301" data-duration="7.679" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh07_flange_safety_ecu" data-composition-id="sh07_flange_safety_ecu" data-composition-src="compositions/sh07_flange_safety_ecu.html" data-start="35.980" data-duration="6.017" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh08_tep_amazed_cu" data-composition-id="sh08_tep_amazed_cu" data-composition-src="compositions/sh08_tep_amazed_cu.html" data-start="41.997" data-duration="5.942" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh09_station_wave_end" data-composition-id="sh09_station_wave_end" data-composition-src="compositions/sh09_station_wave_end.html" data-start="47.939" data-duration="5.842" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="53.781" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="53.781" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

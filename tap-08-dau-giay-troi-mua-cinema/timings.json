@@ -1,0 +1,499 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.12x)",
+  "atempo": 1.117,
+  "total_duration": 52.0265,
+  "total_frames_30fps": 1561,
+  "scenes": [
+    {
+      "id": "sh01_rain_cookie_macro",
+      "start": 0.0,
+      "end": 3.388,
+      "duration": 3.388,
+      "clauses": [
+        {
+          "id": "sh01_rain_cookie_macro_0",
+          "text": "Ngoài trời mưa như trút nước, hộp bánh trên tủ bỗng trống trơn.",
+          "subs": [
+            "Ngoài trời mưa như trút nước,",
+            "hộp bánh trên tủ bỗng trống trơn."
+          ],
+          "start": 0.0,
+          "end": 3.388,
+          "duration": 3.388
+        }
+      ]
+    },
+    {
+      "id": "sh02_na_shoe_glance",
+      "start": 3.388,
+      "end": 6.6757,
+      "duration": 3.2877,
+      "clauses": [
+        {
+          "id": "sh02_na_shoe_glance_0",
+          "text": "Chỉ liếc nhìn đôi giày, Na vạch mặt thủ phạm trong ba giây!",
+          "subs": [
+            "Chỉ liếc nhìn đôi giày,",
+            "Na vạch mặt thủ phạm trong ba giây!"
+          ],
+          "start": 3.388,
+          "end": 6.6757,
+          "duration": 3.2877
+        }
+      ]
+    },
+    {
+      "id": "sh03_chutu_walk_dry",
+      "start": 6.6757,
+      "end": 8.5658,
+      "duration": 1.8901,
+      "clauses": [
+        {
+          "id": "sh03_chutu_walk_dry_0",
+          "text": "Chú Tư bình tĩnh bước ra khai nãy giờ ngồi xem bóng đá,",
+          "subs": [
+            "Chú Tư bình tĩnh bước ra khai",
+            "nãy giờ ngồi xem bóng đá,"
+          ],
+          "start": 6.6757,
+          "end": 8.5658,
+          "duration": 1.8901
+        }
+      ]
+    },
+    {
+      "id": "sh04_chutu_shoes_low",
+      "start": 8.5658,
+      "end": 11.7288,
+      "duration": 3.163,
+      "clauses": [
+        {
+          "id": "sh04_chutu_shoes_low_0",
+          "text": "không hề bước ra khỏi cửa nửa bước.",
+          "subs": [
+            "không hề bước ra khỏi cửa",
+            "nửa bước."
+          ],
+          "start": 8.5658,
+          "end": 11.5088,
+          "duration": 2.943
+        }
+      ]
+    },
+    {
+      "id": "sh05_teu_plead_ms",
+      "start": 11.7288,
+      "end": 14.6409,
+      "duration": 2.9122,
+      "clauses": [
+        {
+          "id": "sh05_teu_plead_ms_0",
+          "text": "Tếu vội thề chắc nịch mình chỉ ở trong phòng ngủ,",
+          "subs": [
+            "Tếu vội thề chắc nịch",
+            "mình chỉ ở trong phòng ngủ,"
+          ],
+          "start": 11.7288,
+          "end": 14.6409,
+          "duration": 2.9122
+        }
+      ]
+    },
+    {
+      "id": "sh06_rain_window_cu",
+      "start": 14.6409,
+      "end": 17.5934,
+      "duration": 2.9525,
+      "clauses": [
+        {
+          "id": "sh06_rain_window_cu_0",
+          "text": "trời mưa to thế kia sao dám chạy ra ngoài!",
+          "subs": [
+            "trời mưa to thế kia",
+            "sao dám chạy ra ngoài!"
+          ],
+          "start": 14.6409,
+          "end": 17.5934,
+          "duration": 2.9525
+        }
+      ]
+    },
+    {
+      "id": "sh07_floor_pov_clue",
+      "start": 17.5934,
+      "end": 21.5984,
+      "duration": 4.005,
+      "clauses": [
+        {
+          "id": "sh07_floor_pov_clue_0",
+          "text": "Bạn có ba giây nhìn kỹ xuống sàn: ai đang nói dối?",
+          "subs": [
+            "Bạn có ba giây nhìn kỹ xuống sàn:",
+            "ai đang nói dối?"
+          ],
+          "start": 17.5934,
+          "end": 21.5984,
+          "duration": 4.005
+        }
+      ]
+    },
+    {
+      "id": "sh08_countdown_321",
+      "start": 21.5984,
+      "end": 24.9756,
+      "duration": 3.3772,
+      "clauses": [
+        {
+          "id": "sh08_countdown_321_0",
+          "text": "Ba, hai, một!",
+          "subs": [
+            "Ba, hai, một!"
+          ],
+          "start": 21.5984,
+          "end": 24.7556,
+          "duration": 3.1572
+        }
+      ]
+    },
+    {
+      "id": "sh09_chutu_clean_reveal",
+      "start": 24.9756,
+      "end": 28.1058,
+      "duration": 3.1302,
+      "clauses": [
+        {
+          "id": "sh09_chutu_clean_reveal_0",
+          "text": "Chính là Tếu! Giày Chú Tư khô cong sạch bóng,",
+          "subs": [
+            "Chính là Tếu!",
+            "Giày Chú Tư khô cong sạch bóng,"
+          ],
+          "start": 24.9756,
+          "end": 28.1058,
+          "duration": 3.1302
+        }
+      ]
+    },
+    {
+      "id": "sh10_teu_mud_ecu",
+      "start": 28.1058,
+      "end": 31.1088,
+      "duration": 3.003,
+      "clauses": [
+        {
+          "id": "sh10_teu_mud_ecu_0",
+          "text": "còn giày Tếu ướt sũng nước mưa và dính đầy bùn đất!",
+          "subs": [
+            "còn giày Tếu ướt sũng nước mưa",
+            "và dính đầy bùn đất!"
+          ],
+          "start": 28.1058,
+          "end": 31.1088,
+          "duration": 3.003
+        }
+      ]
+    },
+    {
+      "id": "sh11_door_trail_ws",
+      "start": 31.1088,
+      "end": 34.1324,
+      "duration": 3.0236,
+      "clauses": [
+        {
+          "id": "sh11_door_trail_ws_0",
+          "text": "Hóa ra Tếu vừa chạy ngoài mưa vào giấu hộp bánh,",
+          "subs": [
+            "Hóa ra Tếu vừa chạy ngoài mưa vào",
+            "giấu hộp bánh,"
+          ],
+          "start": 31.1088,
+          "end": 34.1324,
+          "duration": 3.0236
+        }
+      ]
+    },
+    {
+      "id": "sh12_umbrella_rack_cu",
+      "start": 34.1324,
+      "end": 37.6562,
+      "duration": 3.5238,
+      "clauses": [
+        {
+          "id": "sh12_umbrella_rack_cu_0",
+          "text": "vội cất ô nhưng quên lau sạch vệt nước dưới đế giày!",
+          "subs": [
+            "vội cất ô nhưng quên lau sạch",
+            "vệt nước dưới đế giày!"
+          ],
+          "start": 34.1324,
+          "end": 37.4362,
+          "duration": 3.3038
+        }
+      ]
+    },
+    {
+      "id": "sh13_teu_busted_scratch",
+      "start": 37.6562,
+      "end": 41.3919,
+      "duration": 3.7357,
+      "clauses": [
+        {
+          "id": "sh13_teu_busted_scratch_0",
+          "text": "Tếu cúi nhìn vũng nước dưới chân, giật mình gãi đầu cười trừ.",
+          "subs": [
+            "Tếu cúi nhìn vũng nước dưới chân,",
+            "giật mình gãi đầu cười trừ."
+          ],
+          "start": 37.6562,
+          "end": 41.3919,
+          "duration": 3.7357
+        }
+      ]
+    },
+    {
+      "id": "sh14_teu_returns_box",
+      "start": 41.3919,
+      "end": 44.9065,
+      "duration": 3.5146,
+      "clauses": [
+        {
+          "id": "sh14_teu_returns_box_0",
+          "text": "Hết đường chối cãi, Tếu đành mang trả hộp bánh lên tủ.",
+          "subs": [
+            "Hết đường chối cãi,",
+            "Tếu đành mang trả hộp bánh lên tủ."
+          ],
+          "start": 41.3919,
+          "end": 44.9065,
+          "duration": 3.5146
+        }
+      ]
+    },
+    {
+      "id": "sh15_na_smirk_cu",
+      "start": 44.9065,
+      "end": 48.251,
+      "duration": 3.3445,
+      "clauses": [
+        {
+          "id": "sh15_na_smirk_cu_0",
+          "text": "Na chống hông cười nửa miệng đầy đắc thắng.",
+          "subs": [
+            "Na chống hông cười nửa miệng",
+            "đầy đắc thắng."
+          ],
+          "start": 44.9065,
+          "end": 48.251,
+          "duration": 3.3445
+        }
+      ]
+    },
+    {
+      "id": "sh16_sunbreak_end",
+      "start": 48.251,
+      "end": 52.0265,
+      "duration": 3.7754,
+      "clauses": [
+        {
+          "id": "sh16_sunbreak_end_0",
+          "text": "Bạn có nhìn ra vệt nước trước khi hết ba giây không?",
+          "subs": [
+            "Bạn có nhìn ra vệt nước",
+            "trước khi hết ba giây không?"
+          ],
+          "start": 48.251,
+          "end": 51.5765,
+          "duration": 3.3254
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_rain_cookie_macro",
+      "text": "Ngoài trời mưa như trút nước,",
+      "start": 0.0,
+      "end": 1.5847
+    },
+    {
+      "scene": "sh01_rain_cookie_macro",
+      "text": "hộp bánh trên tủ bỗng trống trơn.",
+      "start": 1.5847,
+      "end": 3.388
+    },
+    {
+      "scene": "sh02_na_shoe_glance",
+      "text": "Chỉ liếc nhìn đôi giày,",
+      "start": 3.388,
+      "end": 4.6917
+    },
+    {
+      "scene": "sh02_na_shoe_glance",
+      "text": "Na vạch mặt thủ phạm trong ba giây!",
+      "start": 4.6917,
+      "end": 6.6757
+    },
+    {
+      "scene": "sh03_chutu_walk_dry",
+      "text": "Chú Tư bình tĩnh bước ra khai",
+      "start": 6.6757,
+      "end": 7.6907
+    },
+    {
+      "scene": "sh03_chutu_walk_dry",
+      "text": "nãy giờ ngồi xem bóng đá,",
+      "start": 7.6907,
+      "end": 8.5658
+    },
+    {
+      "scene": "sh04_chutu_shoes_low",
+      "text": "không hề bước ra khỏi cửa",
+      "start": 8.5658,
+      "end": 10.7297
+    },
+    {
+      "scene": "sh04_chutu_shoes_low",
+      "text": "nửa bước.",
+      "start": 10.7297,
+      "end": 11.5088
+    },
+    {
+      "scene": "sh05_teu_plead_ms",
+      "text": "Tếu vội thề chắc nịch",
+      "start": 11.7288,
+      "end": 13.0028
+    },
+    {
+      "scene": "sh05_teu_plead_ms",
+      "text": "mình chỉ ở trong phòng ngủ,",
+      "start": 13.0028,
+      "end": 14.6409
+    },
+    {
+      "scene": "sh06_rain_window_cu",
+      "text": "trời mưa to thế kia",
+      "start": 14.6409,
+      "end": 16.0091
+    },
+    {
+      "scene": "sh06_rain_window_cu",
+      "text": "sao dám chạy ra ngoài!",
+      "start": 16.0091,
+      "end": 17.5934
+    },
+    {
+      "scene": "sh07_floor_pov_clue",
+      "text": "Bạn có ba giây nhìn kỹ xuống sàn:",
+      "start": 17.5934,
+      "end": 20.2906
+    },
+    {
+      "scene": "sh07_floor_pov_clue",
+      "text": "ai đang nói dối?",
+      "start": 20.2906,
+      "end": 21.5984
+    },
+    {
+      "scene": "sh08_countdown_321",
+      "text": "Ba, hai, một!",
+      "start": 21.5984,
+      "end": 24.7556
+    },
+    {
+      "scene": "sh09_chutu_clean_reveal",
+      "text": "Chính là Tếu!",
+      "start": 24.9756,
+      "end": 25.9004
+    },
+    {
+      "scene": "sh09_chutu_clean_reveal",
+      "text": "Giày Chú Tư khô cong sạch bóng,",
+      "start": 25.9004,
+      "end": 28.1058
+    },
+    {
+      "scene": "sh10_teu_mud_ecu",
+      "text": "còn giày Tếu ướt sũng nước mưa",
+      "start": 28.1058,
+      "end": 29.9076
+    },
+    {
+      "scene": "sh10_teu_mud_ecu",
+      "text": "và dính đầy bùn đất!",
+      "start": 29.9076,
+      "end": 31.1088
+    },
+    {
+      "scene": "sh11_door_trail_ws",
+      "text": "Hóa ra Tếu vừa chạy ngoài mưa vào",
+      "start": 31.1088,
+      "end": 33.2318
+    },
+    {
+      "scene": "sh11_door_trail_ws",
+      "text": "giấu hộp bánh,",
+      "start": 33.2318,
+      "end": 34.1324
+    },
+    {
+      "scene": "sh12_umbrella_rack_cu",
+      "text": "vội cất ô nhưng quên lau sạch",
+      "start": 34.1324,
+      "end": 36.0111
+    },
+    {
+      "scene": "sh12_umbrella_rack_cu",
+      "text": "vệt nước dưới đế giày!",
+      "start": 36.0111,
+      "end": 37.4362
+    },
+    {
+      "scene": "sh13_teu_busted_scratch",
+      "text": "Tếu cúi nhìn vũng nước dưới chân,",
+      "start": 37.6562,
+      "end": 39.7109
+    },
+    {
+      "scene": "sh13_teu_busted_scratch",
+      "text": "giật mình gãi đầu cười trừ.",
+      "start": 39.7109,
+      "end": 41.3919
+    },
+    {
+      "scene": "sh14_teu_returns_box",
+      "text": "Hết đường chối cãi,",
+      "start": 41.3919,
+      "end": 42.6519
+    },
+    {
+      "scene": "sh14_teu_returns_box",
+      "text": "Tếu đành mang trả hộp bánh lên tủ.",
+      "start": 42.6519,
+      "end": 44.9065
+    },
+    {
+      "scene": "sh15_na_smirk_cu",
+      "text": "Na chống hông cười nửa miệng",
+      "start": 44.9065,
+      "end": 47.1362
+    },
+    {
+      "scene": "sh15_na_smirk_cu",
+      "text": "đầy đắc thắng.",
+      "start": 47.1362,
+      "end": 48.251
+    },
+    {
+      "scene": "sh16_sunbreak_end",
+      "text": "Bạn có nhìn ra vệt nước",
+      "start": 48.251,
+      "end": 49.7508
+    },
+    {
+      "scene": "sh16_sunbreak_end",
+      "text": "trước khi hết ba giây không?",
+      "start": 49.7508,
+      "end": 51.5765
+    }
+  ]
+}

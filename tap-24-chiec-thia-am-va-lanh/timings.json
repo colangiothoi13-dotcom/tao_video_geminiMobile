@@ -1,0 +1,276 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 50.6639,
+  "total_frames_30fps": 1520,
+  "scenes": [
+    {
+      "id": "sh01_cold_spoon_yelp_hook",
+      "start": 0.0,
+      "end": 11.2305,
+      "duration": 11.2305,
+      "clauses": [
+        {
+          "id": "sh01_cold_spoon_yelp_hook_0",
+          "text": "Sáng mùa đông se lạnh, Tép vừa cầm chiếc thìa inox lên đã giật bắn mình kêu lạnh buốt, rồi vội đặt xuống. Thế mà chiếc thìa gỗ nằm ngay bên cạnh, cậu cầm lên lại thấy êm ru ấm áp.",
+          "subs": [
+            "Sáng mùa đông se lạnh, Tép vừa cầm chiếc thìa inox lên",
+            "đã giật bắn mình kêu lạnh buốt, rồi vội đặt xuống.",
+            "Thế mà chiếc thìa gỗ nằm ngay bên cạnh,",
+            "cậu cầm lên lại thấy êm ru ấm áp."
+          ],
+          "start": 0.0,
+          "end": 11.0105,
+          "duration": 11.0105
+        }
+      ]
+    },
+    {
+      "id": "sh02_touch_compare_cu",
+      "start": 11.2305,
+      "end": 16.5663,
+      "duration": 5.3358,
+      "clauses": [
+        {
+          "id": "sh02_touch_compare_cu_0",
+          "text": "Không tin lắm, Tép chạm thử từng ngón tay lên mặt inox bóng loáng rồi lướt sang thân thìa gỗ.",
+          "subs": [
+            "Không tin lắm, Tép chạm thử từng ngón tay",
+            "lên mặt inox bóng loáng rồi lướt sang thân thìa gỗ."
+          ],
+          "start": 11.2305,
+          "end": 16.5663,
+          "duration": 5.3358
+        }
+      ]
+    },
+    {
+      "id": "sh03_thermometer_proof_ms",
+      "start": 16.5663,
+      "end": 23.3699,
+      "duration": 6.8036,
+      "clauses": [
+        {
+          "id": "sh03_thermometer_proof_ms_0",
+          "text": "Cô Sáu mỉm cười đưa nhiệt kế chạm lần lượt vào cả hai: lạ thật, cả inox lẫn gỗ đều hiện đúng hai mươi hai độ!",
+          "subs": [
+            "Cô Sáu mỉm cười đưa nhiệt kế chạm lần lượt vào cả hai:",
+            "lạ thật, cả inox lẫn gỗ",
+            "đều hiện đúng hai mươi hai độ!"
+          ],
+          "start": 16.5663,
+          "end": 23.1499,
+          "duration": 6.5836
+        }
+      ]
+    },
+    {
+      "id": "sh04_heat_flow_metal_ecu",
+      "start": 23.3699,
+      "end": 33.7136,
+      "duration": 10.3437,
+      "clauses": [
+        {
+          "id": "sh04_heat_flow_metal_ecu_0",
+          "text": "Bí mật nằm ở tốc độ dẫn nhiệt. Tay mình ấm khoảng ba mươi bảy độ; khi chạm vào inox, kim loại rút nhiệt từ đầu ngón tay cực nhanh nên da mất ấm tức thì và báo lạnh buốt.",
+          "subs": [
+            "Bí mật nằm ở tốc độ dẫn nhiệt.",
+            "Tay mình ấm khoảng ba mươi bảy độ; khi chạm vào inox,",
+            "kim loại rút nhiệt từ đầu ngón tay cực nhanh",
+            "nên da mất ấm tức thì và báo lạnh buốt."
+          ],
+          "start": 23.3699,
+          "end": 33.7136,
+          "duration": 10.3437
+        }
+      ]
+    },
+    {
+      "id": "sh05_heat_flow_wood_ecu",
+      "start": 33.7136,
+      "end": 40.3053,
+      "duration": 6.5917,
+      "clauses": [
+        {
+          "id": "sh05_heat_flow_wood_ecu_0",
+          "text": "Còn gỗ dẫn nhiệt rất chậm, nên nhiệt ở đầu ngón tay gần như được giữ nguyên tại chỗ, khiến ta tưởng thìa gỗ ấm hơn.",
+          "subs": [
+            "Còn gỗ dẫn nhiệt rất chậm,",
+            "nên nhiệt ở đầu ngón tay gần như được giữ nguyên tại chỗ,",
+            "khiến ta tưởng thìa gỗ ấm hơn."
+          ],
+          "start": 33.7136,
+          "end": 40.3053,
+          "duration": 6.5917
+        }
+      ]
+    },
+    {
+      "id": "sh06_same_temp_condition_ms",
+      "start": 40.3053,
+      "end": 44.8029,
+      "duration": 4.4977,
+      "clauses": [
+        {
+          "id": "sh06_same_temp_condition_ms_0",
+          "text": "Tất nhiên, điều này đúng khi cả hai chiếc thìa đều ở nhiệt độ phòng mát hơn bàn tay.",
+          "subs": [
+            "Tất nhiên, điều này đúng khi cả hai chiếc thìa",
+            "đều ở nhiệt độ phòng mát hơn bàn tay."
+          ],
+          "start": 40.3053,
+          "end": 44.5829,
+          "duration": 4.2777
+        }
+      ]
+    },
+    {
+      "id": "sh07_porridge_stir_end",
+      "start": 44.8029,
+      "end": 50.6639,
+      "duration": 5.8609,
+      "clauses": [
+        {
+          "id": "sh07_porridge_stir_end_0",
+          "text": "Hiểu rồi, Tép vui vẻ chọn thìa gỗ khuấy bát cháo nóng, còn Cô Sáu bật cười lắc đầu nhẹ.",
+          "subs": [
+            "Hiểu rồi, Tép vui vẻ chọn thìa gỗ",
+            "khuấy bát cháo nóng,",
+            "còn Cô Sáu bật cười lắc đầu nhẹ."
+          ],
+          "start": 44.8029,
+          "end": 50.2139,
+          "duration": 5.4109
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_cold_spoon_yelp_hook",
+      "text": "Sáng mùa đông se lạnh, Tép vừa cầm chiếc thìa inox lên",
+      "start": 0.0,
+      "end": 3.3782
+    },
+    {
+      "scene": "sh01_cold_spoon_yelp_hook",
+      "text": "đã giật bắn mình kêu lạnh buốt, rồi vội đặt xuống.",
+      "start": 3.3782,
+      "end": 6.5062
+    },
+    {
+      "scene": "sh01_cold_spoon_yelp_hook",
+      "text": "Thế mà chiếc thìa gỗ nằm ngay bên cạnh,",
+      "start": 6.5062,
+      "end": 8.9461
+    },
+    {
+      "scene": "sh01_cold_spoon_yelp_hook",
+      "text": "cậu cầm lên lại thấy êm ru ấm áp.",
+      "start": 8.9461,
+      "end": 11.0105
+    },
+    {
+      "scene": "sh02_touch_compare_cu",
+      "text": "Không tin lắm, Tép chạm thử từng ngón tay",
+      "start": 11.2305,
+      "end": 13.6084
+    },
+    {
+      "scene": "sh02_touch_compare_cu",
+      "text": "lên mặt inox bóng loáng rồi lướt sang thân thìa gỗ.",
+      "start": 13.6084,
+      "end": 16.5663
+    },
+    {
+      "scene": "sh03_thermometer_proof_ms",
+      "text": "Cô Sáu mỉm cười đưa nhiệt kế chạm lần lượt vào cả hai:",
+      "start": 16.5663,
+      "end": 19.8889
+    },
+    {
+      "scene": "sh03_thermometer_proof_ms",
+      "text": "lạ thật, cả inox lẫn gỗ",
+      "start": 19.8889,
+      "end": 21.3041
+    },
+    {
+      "scene": "sh03_thermometer_proof_ms",
+      "text": "đều hiện đúng hai mươi hai độ!",
+      "start": 21.3041,
+      "end": 23.1499
+    },
+    {
+      "scene": "sh04_heat_flow_metal_ecu",
+      "text": "Bí mật nằm ở tốc độ dẫn nhiệt.",
+      "start": 23.3699,
+      "end": 25.2393
+    },
+    {
+      "scene": "sh04_heat_flow_metal_ecu",
+      "text": "Tay mình ấm khoảng ba mươi bảy độ; khi chạm vào inox,",
+      "start": 25.2393,
+      "end": 28.5418
+    },
+    {
+      "scene": "sh04_heat_flow_metal_ecu",
+      "text": "kim loại rút nhiệt từ đầu ngón tay cực nhanh",
+      "start": 28.5418,
+      "end": 31.2835
+    },
+    {
+      "scene": "sh04_heat_flow_metal_ecu",
+      "text": "nên da mất ấm tức thì và báo lạnh buốt.",
+      "start": 31.2835,
+      "end": 33.7136
+    },
+    {
+      "scene": "sh05_heat_flow_wood_ecu",
+      "text": "Còn gỗ dẫn nhiệt rất chậm,",
+      "start": 33.7136,
+      "end": 35.2303
+    },
+    {
+      "scene": "sh05_heat_flow_wood_ecu",
+      "text": "nên nhiệt ở đầu ngón tay gần như được giữ nguyên tại chỗ,",
+      "start": 35.2303,
+      "end": 38.5553
+    },
+    {
+      "scene": "sh05_heat_flow_wood_ecu",
+      "text": "khiến ta tưởng thìa gỗ ấm hơn.",
+      "start": 38.5553,
+      "end": 40.3053
+    },
+    {
+      "scene": "sh06_same_temp_condition_ms",
+      "text": "Tất nhiên, điều này đúng khi cả hai chiếc thìa",
+      "start": 40.3053,
+      "end": 42.676
+    },
+    {
+      "scene": "sh06_same_temp_condition_ms",
+      "text": "đều ở nhiệt độ phòng mát hơn bàn tay.",
+      "start": 42.676,
+      "end": 44.5829
+    },
+    {
+      "scene": "sh07_porridge_stir_end",
+      "text": "Hiểu rồi, Tép vui vẻ chọn thìa gỗ",
+      "start": 44.8029,
+      "end": 46.9037
+    },
+    {
+      "scene": "sh07_porridge_stir_end",
+      "text": "khuấy bát cháo nóng,",
+      "start": 46.9037,
+      "end": 48.1768
+    },
+    {
+      "scene": "sh07_porridge_stir_end",
+      "text": "còn Cô Sáu bật cười lắc đầu nhẹ.",
+      "start": 48.1768,
+      "end": 50.2139
+    }
+  ]
+}

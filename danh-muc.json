@@ -1,0 +1,1642 @@
+[
+  {
+    "order": 1,
+    "id": "dung",
+    "name": "Đứng",
+    "frames": 90,
+    "group": 0,
+    "beat": "Trọng tâm dồn sang một chân, vai nhô nhẹ theo hơi thở.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 2,
+    "id": "ngoi",
+    "name": "Ngồi xuống ghế",
+    "frames": 96,
+    "group": 0,
+    "beat": "Dò ghế, hạ hông, đặt tay lên đùi rồi đứng lên.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 3,
+    "id": "nam",
+    "name": "Nằm nghỉ",
+    "frames": 96,
+    "group": 0,
+    "beat": "Nằm nghiêng, gác tay và co chân thư giãn.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 4,
+    "id": "quy",
+    "name": "Quỳ gối",
+    "frames": 90,
+    "group": 0,
+    "beat": "Hạ một gối, ổn định rồi đạp chân đứng dậy.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 5,
+    "id": "xom",
+    "name": "Ngồi xổm",
+    "frames": 78,
+    "group": 0,
+    "beat": "Hông lùi, gối mở và tay đưa ra giữ thăng bằng.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 6,
+    "id": "vuon",
+    "name": "Vươn vai",
+    "frames": 96,
+    "group": 0,
+    "beat": "Đan nhịp thở với hai tay vươn cao và thả lỏng.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 7,
+    "id": "cui",
+    "name": "Cúi người",
+    "frames": 84,
+    "group": 0,
+    "beat": "Mắt đi trước, gập từ hông rồi ngẩng lên.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 8,
+    "id": "xoay",
+    "name": "Xoay người",
+    "frames": 96,
+    "group": 0,
+    "beat": "Đổi hướng nhìn, thu vai xa và xoay gót theo.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 9,
+    "id": "kieng",
+    "name": "Kiễng chân",
+    "frames": 72,
+    "group": 0,
+    "beat": "Nâng gót, giữ mũi chân chạm sàn.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 10,
+    "id": "di",
+    "name": "Đi bộ",
+    "frames": 60,
+    "group": 0,
+    "beat": "Tay và chân đối bên, bàn chân trụ lùi theo mặt đất.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 11,
+    "id": "chay",
+    "name": "Chạy bộ",
+    "frames": 48,
+    "group": 0,
+    "beat": "Hai chu kỳ chạy, chân sau gấp lên và có pha bay.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 12,
+    "id": "rut",
+    "name": "Chạy nước rút",
+    "frames": 36,
+    "group": 0,
+    "beat": "Thân đổ trước, khuỷu đánh mạnh và sải dài.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 13,
+    "id": "loco",
+    "name": "Nhảy lò cò",
+    "frames": 54,
+    "group": 0,
+    "beat": "Một chân giữ co, chân kia nén rồi bật hai lần.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 14,
+    "id": "nhay",
+    "name": "Bật nhảy",
+    "frames": 60,
+    "group": 0,
+    "beat": "Hạ hông lấy đà, bật, co chân rồi chùng gối tiếp đất.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 15,
+    "id": "thang",
+    "name": "Leo cầu thang",
+    "frames": 72,
+    "group": 0,
+    "beat": "Bước lên từng bậc và duỗi chân đẩy thân lên.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 16,
+    "id": "leo",
+    "name": "Leo núi",
+    "frames": 96,
+    "group": 0,
+    "beat": "Tìm mấu bám, kéo thân và đổi chân đạp.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 17,
+    "id": "bo",
+    "name": "Bò",
+    "frames": 72,
+    "group": 0,
+    "beat": "Trọng lượng chuyển giữa bàn tay và đầu gối đối bên.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 18,
+    "id": "truon",
+    "name": "Trườn",
+    "frames": 84,
+    "group": 0,
+    "beat": "Khuỷu kéo, thân sát mặt đất và gối co luân phiên.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 19,
+    "id": "boi",
+    "name": "Bơi sải",
+    "frames": 60,
+    "group": 0,
+    "beat": "Vươn tay, quạt nước, nghiêng mặt lấy hơi.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 20,
+    "id": "xedap",
+    "name": "Đi xe đạp",
+    "frames": 60,
+    "group": 0,
+    "beat": "Tay giữ ghi đông, hai bàn chân bám hai bàn đạp đối nhau.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 21,
+    "id": "xemay",
+    "name": "Lái xe máy",
+    "frames": 84,
+    "group": 0,
+    "beat": "Bám tay lái, nhún qua gờ và nghiêng người nhẹ.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 22,
+    "id": "oto",
+    "name": "Lái ô tô",
+    "frames": 96,
+    "group": 0,
+    "beat": "Hai tay bám vô lăng và đánh lái qua khúc cua.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 23,
+    "id": "tau",
+    "name": "Đi tàu",
+    "frames": 108,
+    "group": 0,
+    "beat": "Ngồi cạnh cửa sổ, nhìn cảnh vật trôi qua.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 24,
+    "id": "bus",
+    "name": "Đi xe buýt",
+    "frames": 90,
+    "group": 0,
+    "beat": "Tay vịn quai, thân đu đưa khi xe hãm.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 25,
+    "id": "cheo",
+    "name": "Chèo thuyền",
+    "frames": 78,
+    "group": 0,
+    "beat": "Cắm mái chèo, ngả lưng kéo rồi nhấc mái lên.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 26,
+    "id": "van",
+    "name": "Lướt ván",
+    "frames": 90,
+    "group": 0,
+    "beat": "Hạ gối, nghiêng ván đón sóng và dang tay cân bằng.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 27,
+    "id": "patin",
+    "name": "Trượt patin",
+    "frames": 60,
+    "group": 0,
+    "beat": "Luân phiên đẩy chân ra ngoài trên bánh lăn.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 28,
+    "id": "bang",
+    "name": "Trượt băng",
+    "frames": 90,
+    "group": 0,
+    "beat": "Lướt một chân, nhấc chân sau và mở tay.",
+    "pair": false,
+    "category": "Di chuyển"
+  },
+  {
+    "order": 29,
+    "id": "nau",
+    "name": "Nấu nướng",
+    "frames": 90,
+    "group": 1,
+    "beat": "Giữ nồi, đảo muỗng theo vòng và nhấc thử.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 30,
+    "id": "gap",
+    "name": "Gắp thức ăn",
+    "frames": 84,
+    "group": 1,
+    "beat": "Khép đũa vào miếng thức ăn, đưa lên miệng rồi mở đũa.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 31,
+    "id": "xuc",
+    "name": "Xúc ăn",
+    "frames": 90,
+    "group": 1,
+    "beat": "Muỗng vào bát, nhấc lên và chạm môi khi miệng mở.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 32,
+    "id": "nhai",
+    "name": "Nhai",
+    "frames": 60,
+    "group": 1,
+    "beat": "Hàm và hai má thay nhau phồng nhẹ.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 33,
+    "id": "nuot",
+    "name": "Nuốt",
+    "frames": 60,
+    "group": 1,
+    "beat": "Khép môi, nâng cằm và hạ cổ theo nhịp nuốt.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 34,
+    "id": "uong",
+    "name": "Uống nước",
+    "frames": 90,
+    "group": 1,
+    "beat": "Tay đưa ly lên sát môi, nghiêng ly rồi hạ xuống.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 35,
+    "id": "nem",
+    "name": "Nếm thử",
+    "frames": 90,
+    "group": 1,
+    "beat": "Chạm đầu thìa vào môi, ngừng rồi nhướng mày.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 36,
+    "id": "rang",
+    "name": "Đánh răng",
+    "frames": 72,
+    "group": 1,
+    "beat": "Bàn chải cọ ngang trên hàm răng, bọt lăn tăn.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 37,
+    "id": "ruamat",
+    "name": "Rửa mặt",
+    "frames": 84,
+    "group": 1,
+    "beat": "Chụm tay lấy nước, vỗ lên má và lau xuống.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 38,
+    "id": "tam",
+    "name": "Tắm",
+    "frames": 84,
+    "group": 1,
+    "beat": "Đứng kín sau vách tắm, đưa tay hứng nước.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 39,
+    "id": "goi",
+    "name": "Gội đầu",
+    "frames": 72,
+    "group": 1,
+    "beat": "Xoa hai bên tóc, bọt nổi lên theo vòng tay.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 40,
+    "id": "vesinh",
+    "name": "Đi vệ sinh",
+    "frames": 96,
+    "group": 1,
+    "beat": "Đi vào buồng riêng, cửa khép lại rồi mở ra khi xong.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 41,
+    "id": "mong",
+    "name": "Cắt móng tay",
+    "frames": 72,
+    "group": 1,
+    "beat": "Đưa kềm về đầu tay, bấm từng nhịp nhỏ.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 42,
+    "id": "toc",
+    "name": "Chải tóc",
+    "frames": 84,
+    "group": 1,
+    "beat": "Lược đi từ đỉnh đầu xuống thái dương.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 43,
+    "id": "phan",
+    "name": "Trang điểm",
+    "frames": 84,
+    "group": 1,
+    "beat": "Soi gương, chấm phấn lên má rồi nhìn lại.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 44,
+    "id": "thay",
+    "name": "Thay quần áo",
+    "frames": 108,
+    "group": 1,
+    "beat": "Giơ áo khoác lên, xỏ tay sau bình phong và trở ra.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 45,
+    "id": "ngu",
+    "name": "Ngủ",
+    "frames": 120,
+    "group": 1,
+    "beat": "Nhắm mắt, đầu tựa gối và chăn nhô theo hơi thở.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 46,
+    "id": "trua",
+    "name": "Ngủ trưa",
+    "frames": 108,
+    "group": 1,
+    "beat": "Gục đầu trên tay cạnh bàn trong ánh nắng.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 47,
+    "id": "chop",
+    "name": "Chợp mắt",
+    "frames": 90,
+    "group": 1,
+    "beat": "Mí khép dần, đầu gật xuống rồi tỉnh lại.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 48,
+    "id": "ngap",
+    "name": "Ngáp",
+    "frames": 90,
+    "group": 1,
+    "beat": "Hít vào, che miệng khi hàm mở rồi thở ra.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 49,
+    "id": "thosau",
+    "name": "Thở sâu",
+    "frames": 120,
+    "group": 1,
+    "beat": "Tay trên bụng và lồng ngực, vai nâng rồi hạ chậm.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 50,
+    "id": "thien",
+    "name": "Ngồi thiền",
+    "frames": 120,
+    "group": 1,
+    "beat": "Ngồi xếp chân, tay đặt trên gối và nhắm mắt.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 51,
+    "id": "nhat",
+    "name": "Nhặt vật",
+    "frames": 96,
+    "group": 1,
+    "beat": "Nhìn xuống, hạ hông và đưa vật từ sàn lên ngang bụng.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 52,
+    "id": "dat",
+    "name": "Đặt ly xuống",
+    "frames": 84,
+    "group": 1,
+    "beat": "Hạ đáy ly tới mặt bàn, buông tay rồi rút về.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 53,
+    "id": "tuoi",
+    "name": "Tưới cây",
+    "frames": 96,
+    "group": 1,
+    "beat": "Nghiêng bình, dòng nước từ vòi rơi vào chậu.",
+    "pair": false,
+    "category": "Sinh hoạt"
+  },
+  {
+    "order": 54,
+    "id": "ta",
+    "name": "Đẩy tạ",
+    "frames": 90,
+    "group": 2,
+    "beat": "Hai tay đẩy thanh tạ từ ngang ngực lên trên rồi hạ.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 55,
+    "id": "hitdat",
+    "name": "Hít đất",
+    "frames": 72,
+    "group": 2,
+    "beat": "Chống hai bàn tay, gập khuỷu và giữ lưng thẳng.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 56,
+    "id": "kexao",
+    "name": "Kéo xà",
+    "frames": 90,
+    "group": 2,
+    "beat": "Tay cố định trên thanh xà, co khuỷu kéo cằm lên.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 57,
+    "id": "yoga",
+    "name": "Yoga",
+    "frames": 108,
+    "group": 2,
+    "beat": "Co một chân tựa vào chân trụ và chắp tay giữ thăng bằng.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 58,
+    "id": "aerobic",
+    "name": "Tập aerobic",
+    "frames": 60,
+    "group": 2,
+    "beat": "Bước tách chân, tay nâng theo nhịp rồi thu về.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 59,
+    "id": "marathon",
+    "name": "Chạy marathon",
+    "frames": 60,
+    "group": 2,
+    "beat": "Giữ sải bền đều, đeo số thi đấu trên áo.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 60,
+    "id": "duongdai",
+    "name": "Đạp xe đường dài",
+    "frames": 48,
+    "group": 2,
+    "beat": "Cúi thấp hơn, đạp nhanh và nhìn về phía trước.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 61,
+    "id": "boxing",
+    "name": "Boxing",
+    "frames": 54,
+    "group": 2,
+    "beat": "Thủ hai tay, đấm thẳng đổi bên rồi rút về.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 62,
+    "id": "vo",
+    "name": "Võ thuật",
+    "frames": 72,
+    "group": 2,
+    "beat": "Chuyển trụ, co gối rồi đá ngang và thu chân.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 63,
+    "id": "cung",
+    "name": "Bắn cung",
+    "frames": 96,
+    "group": 2,
+    "beat": "Giữ cung, kéo dây rồi thả mũi tên về bia.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 64,
+    "id": "sung",
+    "name": "Bắn súng thể thao",
+    "frames": 84,
+    "group": 2,
+    "beat": "Nhắm bia trong sân tập, có một nhịp giật và hạ tay.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 65,
+    "id": "lao",
+    "name": "Ném lao",
+    "frames": 90,
+    "group": 2,
+    "beat": "Ngả người lấy đà, ném và để tay đi theo đà.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 66,
+    "id": "bongda",
+    "name": "Bóng đá",
+    "frames": 72,
+    "group": 2,
+    "beat": "Chân trụ đứng cạnh bóng, chân còn lại sút theo cung.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 67,
+    "id": "bongro",
+    "name": "Bóng rổ",
+    "frames": 60,
+    "group": 2,
+    "beat": "Bàn tay đẩy bóng xuống, bóng nảy và trở lại tay.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 68,
+    "id": "chuyen",
+    "name": "Bóng chuyền",
+    "frames": 84,
+    "group": 2,
+    "beat": "Chùng gối đón bóng rồi bật lên chuyền bằng hai tay.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 69,
+    "id": "caulong",
+    "name": "Cầu lông",
+    "frames": 72,
+    "group": 2,
+    "beat": "Nhìn cầu, đưa vợt lên cao và đánh trả.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 70,
+    "id": "tennis",
+    "name": "Tennis",
+    "frames": 78,
+    "group": 2,
+    "beat": "Xoay vai chuẩn bị, đánh thuận tay và vung qua người.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 71,
+    "id": "ban",
+    "name": "Bóng bàn",
+    "frames": 60,
+    "group": 2,
+    "beat": "Gập gối sát bàn, vợt đánh sau nhịp bóng nảy.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 72,
+    "id": "chaygay",
+    "name": "Bóng chày",
+    "frames": 84,
+    "group": 2,
+    "beat": "Hai tay giữ gậy, xoay hông và đánh trúng bóng tới.",
+    "pair": false,
+    "category": "Thể thao"
+  },
+  {
+    "order": 73,
+    "id": "tiepsuc",
+    "name": "Bơi tiếp sức",
+    "frames": 108,
+    "group": 2,
+    "beat": "Người bơi chạm thành hồ, đồng đội lao xuống nước.",
+    "pair": true,
+    "category": "Thể thao"
+  },
+  {
+    "order": 74,
+    "id": "keoco",
+    "name": "Kéo co",
+    "frames": 90,
+    "group": 2,
+    "beat": "Hai người cùng bám một sợi dây và thay nhau kéo.",
+    "pair": true,
+    "category": "Thể thao"
+  },
+  {
+    "order": 75,
+    "id": "doc",
+    "name": "Đọc sách",
+    "frames": 108,
+    "group": 3,
+    "beat": "Mắt quét trang, tay lật sang trang tiếp.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 76,
+    "id": "viet",
+    "name": "Viết",
+    "frames": 90,
+    "group": 3,
+    "beat": "Giữ tờ giấy và đưa ngòi bút theo từng dòng.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 77,
+    "id": "go",
+    "name": "Gõ phím",
+    "frames": 60,
+    "group": 3,
+    "beat": "Hai cổ tay luân phiên hạ trên bàn phím.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 78,
+    "id": "tinh",
+    "name": "Tính toán",
+    "frames": 96,
+    "group": 3,
+    "beat": "Nhìn máy tính, bấm số và gật đầu khi có kết quả.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 79,
+    "id": "nghi",
+    "name": "Suy nghĩ",
+    "frames": 96,
+    "group": 3,
+    "beat": "Chống cằm, liếc lên và sáng mắt khi nghĩ ra.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 80,
+    "id": "code",
+    "name": "Lập trình",
+    "frames": 84,
+    "group": 3,
+    "beat": "Gõ mã, dừng xem màn hình rồi nhấn chạy.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 81,
+    "id": "thietke",
+    "name": "Thiết kế",
+    "frames": 90,
+    "group": 3,
+    "beat": "Dùng bút cảm ứng kéo các điểm trên bản vẽ.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 82,
+    "id": "phantich",
+    "name": "Phân tích",
+    "frames": 96,
+    "group": 3,
+    "beat": "Lần theo biểu đồ và dừng ở chỗ thay đổi.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 83,
+    "id": "nghiencuu",
+    "name": "Nghiên cứu",
+    "frames": 96,
+    "group": 3,
+    "beat": "Cúi về kính hiển vi, chỉnh núm và quan sát.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 84,
+    "id": "giang",
+    "name": "Nghe giảng",
+    "frames": 96,
+    "group": 3,
+    "beat": "Ngẩng nhìn bảng, gật nhẹ rồi theo dõi tiếp.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 85,
+    "id": "ghichep",
+    "name": "Ghi chép",
+    "frames": 105,
+    "group": 3,
+    "beat": "Nhìn lên nghe, cúi xuống ghi, gạch chân ý chính.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 86,
+    "id": "trinhbay",
+    "name": "Thuyết trình",
+    "frames": 108,
+    "group": 3,
+    "beat": "Chỉ lên bảng rồi mở tay giải thích cho người nghe.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 87,
+    "id": "hop",
+    "name": "Họp hành",
+    "frames": 108,
+    "group": 3,
+    "beat": "Hai người ngồi cùng bàn, thay phiên nói và lắng nghe.",
+    "pair": true,
+    "category": "Làm việc"
+  },
+  {
+    "order": 88,
+    "id": "damphan",
+    "name": "Đàm phán",
+    "frames": 120,
+    "group": 3,
+    "beat": "Đẩy đề nghị sang đối diện và chờ cái gật đầu.",
+    "pair": true,
+    "category": "Làm việc"
+  },
+  {
+    "order": 89,
+    "id": "cay",
+    "name": "Cày đất",
+    "frames": 90,
+    "group": 3,
+    "beat": "Tì sức lên cán cày và đẩy qua luống đất.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 90,
+    "id": "caylua",
+    "name": "Cấy lúa",
+    "frames": 90,
+    "group": 3,
+    "beat": "Giữ bó mạ, cúi xuống cắm từng nhánh xuống ruộng.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 91,
+    "id": "trong",
+    "name": "Trồng cây",
+    "frames": 96,
+    "group": 3,
+    "beat": "Đặt cây con vào hố, vun đất và ngẩng lên.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 92,
+    "id": "nuoi",
+    "name": "Chăn nuôi",
+    "frames": 90,
+    "group": 3,
+    "beat": "Rắc hạt từ giỏ, gà theo mổ thức ăn.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 93,
+    "id": "vua",
+    "name": "Trộn vữa",
+    "frames": 90,
+    "group": 3,
+    "beat": "Ấn xẻng vào máng và lật vữa về phía mình.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 94,
+    "id": "gach",
+    "name": "Xây gạch",
+    "frames": 96,
+    "group": 3,
+    "beat": "Nhấc viên gạch bằng hai tay, đặt lên hàng và chỉnh thẳng.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 95,
+    "id": "han",
+    "name": "Hàn xì",
+    "frames": 84,
+    "group": 3,
+    "beat": "Hạ mặt nạ, đưa mỏ hàn dọc mép kim loại.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 96,
+    "id": "sua",
+    "name": "Sửa máy móc",
+    "frames": 84,
+    "group": 3,
+    "beat": "Gài cờ lê vào ốc, xoay và đổi góc cầm.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 97,
+    "id": "vac",
+    "name": "Mang vác",
+    "frames": 72,
+    "group": 3,
+    "beat": "Ôm thùng sát thân và bước ngắn để giữ cân bằng.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 98,
+    "id": "goigoi",
+    "name": "Đóng gói",
+    "frames": 96,
+    "group": 3,
+    "beat": "Gập hai nắp thùng rồi kéo băng dán qua giữa.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 99,
+    "id": "quet",
+    "name": "Quét nhà",
+    "frames": 78,
+    "group": 3,
+    "beat": "Cầm cán chổi hai tay và gom bụi thành đống.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 100,
+    "id": "lau",
+    "name": "Lau nhà",
+    "frames": 90,
+    "group": 3,
+    "beat": "Đẩy cây lau ra xa rồi kéo về sát chân.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 101,
+    "id": "bat",
+    "name": "Rửa bát",
+    "frames": 84,
+    "group": 3,
+    "beat": "Giữ bát, xoa miếng rửa theo vòng và nghiêng bát.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 102,
+    "id": "giat",
+    "name": "Giặt giũ",
+    "frames": 84,
+    "group": 3,
+    "beat": "Vò áo trong chậu, kéo lên và vắt nước.",
+    "pair": false,
+    "category": "Làm việc"
+  },
+  {
+    "order": 103,
+    "id": "noi",
+    "name": "Nói chuyện",
+    "frames": 90,
+    "group": 4,
+    "beat": "Nhép miệng từng cụm ngắn, tay mở theo từ nhấn.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 104,
+    "id": "tham",
+    "name": "Thì thầm",
+    "frames": 90,
+    "group": 4,
+    "beat": "Nghiêng tới, khum tay bên miệng và nói nhỏ.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 105,
+    "id": "het",
+    "name": "Hét lên",
+    "frames": 66,
+    "group": 4,
+    "beat": "Nén người hít vào, đưa tay lên miệng và bật tiếng.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 106,
+    "id": "nghe",
+    "name": "Lắng nghe",
+    "frames": 96,
+    "group": 4,
+    "beat": "Nghiêng tai, đưa tay lên hứng và gật nhẹ.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 107,
+    "id": "cuoi",
+    "name": "Cười",
+    "frames": 72,
+    "group": 4,
+    "beat": "Mắt cong, miệng mở và hai vai rung lệch nhịp.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 108,
+    "id": "khoc",
+    "name": "Khóc",
+    "frames": 90,
+    "group": 4,
+    "beat": "Mày xệ, nước mắt rơi rồi tay lau má.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 109,
+    "id": "nhiu",
+    "name": "Nhíu mày",
+    "frames": 72,
+    "group": 4,
+    "beat": "Liếc chéo, hạ hai đầu mày và mím môi.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 110,
+    "id": "vay",
+    "name": "Vẫy tay",
+    "frames": 72,
+    "group": 4,
+    "beat": "Nâng khuỷu, cổ tay lắc thành cung rồi hạ.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 111,
+    "id": "battay",
+    "name": "Bắt tay",
+    "frames": 96,
+    "group": 4,
+    "beat": "Hai bàn tay gặp đúng một điểm, lắc đồng bộ rồi buông.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 112,
+    "id": "om",
+    "name": "Ôm",
+    "frames": 108,
+    "group": 4,
+    "beat": "Tiến lại, nghiêng đầu tránh nhau rồi vòng tay qua vai.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 113,
+    "id": "hon",
+    "name": "Hôn má",
+    "frames": 96,
+    "group": 4,
+    "beat": "Ghép má, chu môi, nghiêng đầu rồi lùi lại mỉm cười.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 114,
+    "id": "gat",
+    "name": "Gật đầu",
+    "frames": 60,
+    "group": 4,
+    "beat": "Cằm hạ hai lần, lần thứ hai nhẹ hơn.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 115,
+    "id": "lac",
+    "name": "Lắc đầu",
+    "frames": 66,
+    "group": 4,
+    "beat": "Mắt chuyển trước, đầu xoay từ bên này sang bên kia.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 116,
+    "id": "ketban",
+    "name": "Kết bạn",
+    "frames": 90,
+    "group": 4,
+    "beat": "Chào nhau rồi chạm tay trên cao.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 117,
+    "id": "hen",
+    "name": "Hẹn hò",
+    "frames": 108,
+    "group": 4,
+    "beat": "Chìa bông hoa, người nhận nhìn hoa rồi mỉm cười.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 118,
+    "id": "chamsoc",
+    "name": "Chăm sóc người thân",
+    "frames": 108,
+    "group": 4,
+    "beat": "Đỡ người mệt trên ghế và chườm khăn lên trán.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 119,
+    "id": "chambe",
+    "name": "Chăm con",
+    "frames": 108,
+    "group": 4,
+    "beat": "Bế em bé quấn khăn, nâng đỡ và đung đưa.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 120,
+    "id": "thamhoi",
+    "name": "Thăm hỏi",
+    "frames": 96,
+    "group": 4,
+    "beat": "Ghé thăm, trao giỏ quà và cúi chào.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 121,
+    "id": "mua",
+    "name": "Mua sắm",
+    "frames": 96,
+    "group": 4,
+    "beat": "Xem món hàng trên kệ rồi cho vào giỏ.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 122,
+    "id": "banhang",
+    "name": "Trao đổi mua bán",
+    "frames": 108,
+    "group": 4,
+    "beat": "Hai người chuyển hàng và tiền qua quầy.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 123,
+    "id": "giup",
+    "name": "Giúp đỡ",
+    "frames": 108,
+    "group": 4,
+    "beat": "Nắm tay người đang ngồi và kéo họ đứng dậy.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 124,
+    "id": "cai",
+    "name": "Tranh luận",
+    "frames": 108,
+    "group": 4,
+    "beat": "Hai người thay phiên nêu ý, nhíu mày và ra hiệu.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 125,
+    "id": "hoa",
+    "name": "Giảng hòa",
+    "frames": 120,
+    "group": 4,
+    "beat": "Hạ vai, cúi đầu xin lỗi rồi siết tay nhau.",
+    "pair": true,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 126,
+    "id": "chi",
+    "name": "Chỉ tay",
+    "frames": 72,
+    "group": 4,
+    "beat": "Mắt khóa vào vật, đưa tay về cùng hướng rồi rút lại.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 127,
+    "id": "liec",
+    "name": "Liếc mắt",
+    "frames": 60,
+    "group": 4,
+    "beat": "Mắt liếc trước, đầu theo sau và khóe miệng đổi sau cùng.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 128,
+    "id": "nhun",
+    "name": "Nhún vai",
+    "frames": 72,
+    "group": 4,
+    "beat": "Ngửa tay, nhấc vai và nhướng một mày.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 129,
+    "id": "kinh",
+    "name": "Chỉnh kính",
+    "frames": 72,
+    "group": 4,
+    "beat": "Đưa tay lên thái dương, chỉnh gọng rồi hạ xuống.",
+    "pair": false,
+    "category": "Giao tiếp"
+  },
+  {
+    "order": 130,
+    "id": "hat",
+    "name": "Hát",
+    "frames": 96,
+    "group": 5,
+    "beat": "Đưa mic sát môi, mở miệng theo nốt và lấy hơi.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 131,
+    "id": "mua-dieu",
+    "name": "Nhảy múa",
+    "frames": 90,
+    "group": 5,
+    "beat": "Lắc hông, bước chéo và đổi tay theo nhịp.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 132,
+    "id": "dan",
+    "name": "Chơi đàn guitar",
+    "frames": 72,
+    "group": 5,
+    "beat": "Tay giữ cần đàn, tay kia quạt dây.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 133,
+    "id": "piano",
+    "name": "Chơi đàn piano",
+    "frames": 84,
+    "group": 5,
+    "beat": "Hai tay chuyển qua các phím và nhấn từng hợp âm.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 134,
+    "id": "trongnhac",
+    "name": "Đánh trống",
+    "frames": 60,
+    "group": 5,
+    "beat": "Hai dùi thay nhau chạm mặt trống rồi bật lại.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 135,
+    "id": "sao",
+    "name": "Thổi sáo",
+    "frames": 90,
+    "group": 5,
+    "beat": "Giữ sáo ngang môi, thay vị trí tay và lấy hơi.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 136,
+    "id": "ve",
+    "name": "Vẽ tranh",
+    "frames": 108,
+    "group": 5,
+    "beat": "Đưa cọ từ bảng màu tới giá vẽ, kéo thành nét.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 137,
+    "id": "khac",
+    "name": "Điêu khắc",
+    "frames": 90,
+    "group": 5,
+    "beat": "Giữ đục, gõ búa và làm mảnh đá văng ra.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 138,
+    "id": "anh",
+    "name": "Chụp ảnh",
+    "frames": 90,
+    "group": 5,
+    "beat": "Đưa máy lên, ngắm, chớp sáng và xem lại.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 139,
+    "id": "phim",
+    "name": "Quay phim",
+    "frames": 96,
+    "group": 5,
+    "beat": "Vận hành máy quay trên chân máy và lia theo cảnh.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 140,
+    "id": "dien",
+    "name": "Diễn xuất",
+    "frames": 108,
+    "group": 5,
+    "beat": "Chuyển nét từ ngạc nhiên sang buồn rồi cúi chào.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 141,
+    "id": "gom",
+    "name": "Làm gốm",
+    "frames": 108,
+    "group": 5,
+    "beat": "Hai tay ôm đất trên bàn xoay và vuốt bình lên.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 142,
+    "id": "len",
+    "name": "Đan len",
+    "frames": 78,
+    "group": 5,
+    "beat": "Hai que đan bắt chéo, móc sợi và kéo vòng.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 143,
+    "id": "giay",
+    "name": "Gấp giấy",
+    "frames": 108,
+    "group": 5,
+    "beat": "Gập cạnh, miết nếp rồi nhấc máy bay giấy.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 144,
+    "id": "xem",
+    "name": "Xem phim",
+    "frames": 108,
+    "group": 5,
+    "beat": "Ngồi xem màn hình, bốc bỏng ngô rồi giật mình.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 145,
+    "id": "nhac",
+    "name": "Nghe nhạc",
+    "frames": 90,
+    "group": 5,
+    "beat": "Đeo tai nghe, nhắm mắt và gật theo nhịp.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 146,
+    "id": "truyen",
+    "name": "Đọc truyện",
+    "frames": 108,
+    "group": 5,
+    "beat": "Lật trang truyện, tròn mắt rồi bật cười.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 147,
+    "id": "pc",
+    "name": "Chơi game PC",
+    "frames": 72,
+    "group": 5,
+    "beat": "Bấm phím và rê chuột theo hình di chuyển.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 148,
+    "id": "mobile",
+    "name": "Chơi game điện thoại",
+    "frames": 72,
+    "group": 5,
+    "beat": "Cầm máy ngang, bấm hai bên và nghiêng máy.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 149,
+    "id": "co",
+    "name": "Chơi board game",
+    "frames": 108,
+    "group": 5,
+    "beat": "Chọn quân, nhấc lên rồi đặt sang ô đối diện.",
+    "pair": true,
+    "category": "Giải trí"
+  },
+  {
+    "order": 150,
+    "id": "dulich",
+    "name": "Đi du lịch",
+    "frames": 90,
+    "group": 5,
+    "beat": "Kéo vali, nhìn quanh rồi bước tiếp.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 151,
+    "id": "trai",
+    "name": "Cắm trại",
+    "frames": 96,
+    "group": 5,
+    "beat": "Quỳ cạnh lều, đóng cọc và kéo dây căng.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 152,
+    "id": "cau",
+    "name": "Câu cá",
+    "frames": 120,
+    "group": 5,
+    "beat": "Giữ cần, phao giật và kéo cá khỏi nước.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 153,
+    "id": "mang",
+    "name": "Lướt mạng xã hội",
+    "frames": 90,
+    "group": 5,
+    "beat": "Cầm điện thoại dọc và vuốt nội dung lên.",
+    "pair": false,
+    "category": "Giải trí"
+  },
+  {
+    "order": 154,
+    "id": "gau",
+    "name": "Tán gẫu",
+    "frames": 108,
+    "group": 5,
+    "beat": "Hai người thay nhau kể và cười cùng nhau.",
+    "pair": true,
+    "category": "Giải trí"
+  },
+  {
+    "order": 155,
+    "id": "tho",
+    "name": "Hít thở",
+    "frames": 96,
+    "group": 6,
+    "beat": "Lồng ngực nở chậm, vai và bàn tay theo sau.",
+    "pair": false,
+    "category": "Phản xạ"
+  },
+  {
+    "order": 156,
+    "id": "tim",
+    "name": "Tim đập",
+    "frames": 60,
+    "group": 6,
+    "beat": "Biểu tượng tim trên ngực co hai nhịp ngắn rồi nghỉ.",
+    "pair": false,
+    "category": "Phản xạ"
+  },
+  {
+    "order": 157,
+    "id": "chopmat",
+    "name": "Chớp mắt",
+    "frames": 60,
+    "group": 6,
+    "beat": "Ép mí, khép kín ở khung 25 rồi mở lại.",
+    "pair": false,
+    "category": "Phản xạ"
+  },
+  {
+    "order": 158,
+    "id": "tieuhoa",
+    "name": "Tiêu hóa",
+    "frames": 108,
+    "group": 6,
+    "beat": "Hình minh họa trong bụng chuyển động theo nhịp co bóp.",
+    "pair": false,
+    "category": "Phản xạ"
+  },
+  {
+    "order": 159,
+    "id": "hatxi",
+    "name": "Hắt hơi",
+    "frames": 78,
+    "group": 6,
+    "beat": "Ngả đầu lấy hơi, gập nhanh và che bằng khuỷu.",
+    "pair": false,
+    "category": "Phản xạ"
+  },
+  {
+    "order": 160,
+    "id": "ho",
+    "name": "Ho",
+    "frames": 72,
+    "group": 6,
+    "beat": "Cúi vào khuỷu tay hai nhịp rồi thở lại.",
+    "pair": false,
+    "category": "Phản xạ"
+  },
+  {
+    "order": 161,
+    "id": "nac",
+    "name": "Nấc cụt",
+    "frames": 72,
+    "group": 6,
+    "beat": "Cằm bật lên bất ngờ, thân nhấc theo rồi thả.",
+    "pair": false,
+    "category": "Phản xạ"
+  },
+  {
+    "order": 162,
+    "id": "mohoi",
+    "name": "Toát mồ hôi",
+    "frames": 90,
+    "group": 6,
+    "beat": "Mồ hôi hiện ở thái dương, trượt xuống rồi được lau đi.",
+    "pair": false,
+    "category": "Phản xạ"
+  },
+  {
+    "order": 163,
+    "id": "run",
+    "name": "Run vì lạnh",
+    "frames": 72,
+    "group": 6,
+    "beat": "Khoanh tay ôm thân, vai rung nhanh và răng va nhẹ.",
+    "pair": false,
+    "category": "Phản xạ"
+  },
+  {
+    "order": 164,
+    "id": "giatminh",
+    "name": "Giật mình",
+    "frames": 66,
+    "group": 6,
+    "beat": "Mắt bật mở, tay văng lên rồi thân lùi lại.",
+    "pair": false,
+    "category": "Phản xạ"
+  }
+]

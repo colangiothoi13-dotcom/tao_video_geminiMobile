@@ -1,0 +1,482 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.11x)",
+  "atempo": 1.114,
+  "total_duration": 53.0119,
+  "total_frames_30fps": 1590,
+  "scenes": [
+    {
+      "id": "sh01_kettle_crack_ecu",
+      "start": 0.0,
+      "end": 2.7285,
+      "duration": 2.7285,
+      "clauses": [
+        {
+          "id": "sh01_kettle_crack_ecu_0",
+          "text": "Rót nước sôi vào cốc dày cộp lại vỡ toang,",
+          "subs": [
+            "Rót nước sôi vào cốc dày cộp",
+            "lại vỡ toang,"
+          ],
+          "start": 0.0,
+          "end": 2.7285,
+          "duration": 2.7285
+        }
+      ]
+    },
+    {
+      "id": "sh02_thin_intact_ms",
+      "start": 2.7285,
+      "end": 5.9784,
+      "duration": 3.25,
+      "clauses": [
+        {
+          "id": "sh02_thin_intact_ms_0",
+          "text": "còn cốc mỏng bên cạnh vẫn nguyên vẹn. Sao vô lý vậy?",
+          "subs": [
+            "còn cốc mỏng bên cạnh",
+            "vẫn nguyên vẹn. Sao vô lý vậy?"
+          ],
+          "start": 2.7285,
+          "end": 5.9784,
+          "duration": 3.25
+        }
+      ]
+    },
+    {
+      "id": "sh03_chutu_picks_thick",
+      "start": 5.9784,
+      "end": 8.6917,
+      "duration": 2.7132,
+      "clauses": [
+        {
+          "id": "sh03_chutu_picks_thick_0",
+          "text": "Chú Tư đinh ninh cốc dày chắc chắn hơn hẳn,",
+          "subs": [
+            "Chú Tư đinh ninh cốc dày",
+            "chắc chắn hơn hẳn,"
+          ],
+          "start": 5.9784,
+          "end": 8.6917,
+          "duration": 2.7132
+        }
+      ]
+    },
+    {
+      "id": "sh04_cosau_suspect_ots",
+      "start": 8.6917,
+      "end": 11.181,
+      "duration": 2.4894,
+      "clauses": [
+        {
+          "id": "sh04_cosau_suspect_ots_0",
+          "text": "liền chọn ngay chiếc dày nhất để pha trà nóng.",
+          "subs": [
+            "liền chọn ngay chiếc dày nhất",
+            "để pha trà nóng."
+          ],
+          "start": 8.6917,
+          "end": 10.961,
+          "duration": 2.2694
+        }
+      ]
+    },
+    {
+      "id": "sh05_boil_steam_ecu",
+      "start": 11.181,
+      "end": 12.5264,
+      "duration": 1.3453,
+      "clauses": [
+        {
+          "id": "sh05_boil_steam_ecu_0",
+          "text": "Nước vừa sôi sùng sục",
+          "subs": [
+            "Nước vừa sôi sùng sục"
+          ],
+          "start": 11.181,
+          "end": 12.5264,
+          "duration": 1.3453
+        }
+      ]
+    },
+    {
+      "id": "sh06_pour_both_ms",
+      "start": 12.5264,
+      "end": 15.4613,
+      "duration": 2.9349,
+      "clauses": [
+        {
+          "id": "sh06_pour_both_ms_0",
+          "text": "được rót đầy vào cả hai chiếc cốc đặt ngay cạnh nhau trên bàn.",
+          "subs": [
+            "được rót đầy vào cả hai chiếc cốc",
+            "đặt ngay cạnh nhau trên bàn."
+          ],
+          "start": 12.5264,
+          "end": 15.4613,
+          "duration": 2.9349
+        }
+      ]
+    },
+    {
+      "id": "sh07_crack_explosion_ecu",
+      "start": 15.4613,
+      "end": 19.4973,
+      "duration": 4.036,
+      "clauses": [
+        {
+          "id": "sh07_crack_explosion_ecu_0",
+          "text": "Chỉ hai giây sau, cốc dày bất ngờ kêu rắc rồi nứt toác,",
+          "subs": [
+            "Chỉ hai giây sau,",
+            "cốc dày bất ngờ kêu rắc rồi nứt toác,"
+          ],
+          "start": 15.4613,
+          "end": 19.4973,
+          "duration": 4.036
+        }
+      ]
+    },
+    {
+      "id": "sh08_thin_calm_cu",
+      "start": 19.4973,
+      "end": 22.4466,
+      "duration": 2.9493,
+      "clauses": [
+        {
+          "id": "sh08_thin_calm_cu_0",
+          "text": "trong khi cốc mỏng vẫn êm ru không hề hấn gì!",
+          "subs": [
+            "trong khi cốc mỏng",
+            "vẫn êm ru không hề hấn gì!"
+          ],
+          "start": 19.4973,
+          "end": 22.2266,
+          "duration": 2.7293
+        }
+      ]
+    },
+    {
+      "id": "sh09_glass_wall_zoom",
+      "start": 22.4466,
+      "end": 26.1004,
+      "duration": 3.6538,
+      "clauses": [
+        {
+          "id": "sh09_glass_wall_zoom_0",
+          "text": "Bí mật nằm ở thành cốc. Thủy tinh dẫn nhiệt rất kém,",
+          "subs": [
+            "Bí mật nằm ở thành cốc.",
+            "Thủy tinh dẫn nhiệt rất kém,"
+          ],
+          "start": 22.4466,
+          "end": 26.1004,
+          "duration": 3.6538
+        }
+      ]
+    },
+    {
+      "id": "sh10_inner_hot_expand",
+      "start": 26.1004,
+      "end": 29.8403,
+      "duration": 3.74,
+      "clauses": [
+        {
+          "id": "sh10_inner_hot_expand_0",
+          "text": "nên mặt trong cốc dày nóng lên và giãn nở phồng ra trước.",
+          "subs": [
+            "nên mặt trong cốc dày nóng lên",
+            "và giãn nở phồng ra trước."
+          ],
+          "start": 26.1004,
+          "end": 29.8403,
+          "duration": 3.74
+        }
+      ]
+    },
+    {
+      "id": "sh11_outer_cold_crack",
+      "start": 29.8403,
+      "end": 33.6808,
+      "duration": 3.8405,
+      "clauses": [
+        {
+          "id": "sh11_outer_cold_crack_0",
+          "text": "Mặt ngoài còn lạnh cứng nên cốc tự bẻ gãy chính mình.",
+          "subs": [
+            "Mặt ngoài còn lạnh cứng",
+            "nên cốc tự bẻ gãy chính mình."
+          ],
+          "start": 29.8403,
+          "end": 33.6808,
+          "duration": 3.8405
+        }
+      ]
+    },
+    {
+      "id": "sh12_thin_even_heat",
+      "start": 33.6808,
+      "end": 37.8573,
+      "duration": 4.1765,
+      "clauses": [
+        {
+          "id": "sh12_thin_even_heat_0",
+          "text": "Còn cốc mỏng nóng đều cả hai mặt nên sống sót ngoạn mục!",
+          "subs": [
+            "Còn cốc mỏng nóng đều cả hai mặt",
+            "nên sống sót ngoạn mục!"
+          ],
+          "start": 33.6808,
+          "end": 37.6373,
+          "duration": 3.9565
+        }
+      ]
+    },
+    {
+      "id": "sh13_spoon_hack_ecu",
+      "start": 37.8573,
+      "end": 44.4186,
+      "duration": 6.5612,
+      "clauses": [
+        {
+          "id": "sh13_spoon_hack_ecu_0",
+          "text": "Muốn cốc dày không vỡ, Cô Sáu chỉ thả trước chiếc thìa kim loại vào trong để hút bớt nhiệt trước khi rót nước sôi!",
+          "subs": [
+            "Muốn cốc dày không vỡ,",
+            "Cô Sáu chỉ thả trước chiếc thìa kim loại",
+            "vào trong để hút bớt nhiệt",
+            "trước khi rót nước sôi!"
+          ],
+          "start": 37.8573,
+          "end": 44.4186,
+          "duration": 6.5612
+        }
+      ]
+    },
+    {
+      "id": "sh14_chutu_laugh_cu",
+      "start": 44.4186,
+      "end": 49.1574,
+      "duration": 4.7389,
+      "clauses": [
+        {
+          "id": "sh14_chutu_laugh_cu_0",
+          "text": "Chú Tư gật gù vỡ lẽ, vai rung lên rồi bật cười sảng khoái.",
+          "subs": [
+            "Chú Tư gật gù vỡ lẽ,",
+            "vai rung lên rồi bật cười sảng khoái."
+          ],
+          "start": 44.4186,
+          "end": 49.1574,
+          "duration": 4.7389
+        }
+      ]
+    },
+    {
+      "id": "sh15_clink_tea_end",
+      "start": 49.1574,
+      "end": 53.0119,
+      "duration": 3.8545,
+      "clauses": [
+        {
+          "id": "sh15_clink_tea_end_0",
+          "text": "Hai cô chú cụng ly trà nóng thơm phức đầy hài lòng!",
+          "subs": [
+            "Hai cô chú cụng ly trà nóng",
+            "thơm phức đầy hài lòng!"
+          ],
+          "start": 49.1574,
+          "end": 52.5619,
+          "duration": 3.4045
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_kettle_crack_ecu",
+      "text": "Rót nước sôi vào cốc dày cộp",
+      "start": 0.0,
+      "end": 1.8634
+    },
+    {
+      "scene": "sh01_kettle_crack_ecu",
+      "text": "lại vỡ toang,",
+      "start": 1.8634,
+      "end": 2.7285
+    },
+    {
+      "scene": "sh02_thin_intact_ms",
+      "text": "còn cốc mỏng bên cạnh",
+      "start": 2.7285,
+      "end": 4.0667
+    },
+    {
+      "scene": "sh02_thin_intact_ms",
+      "text": "vẫn nguyên vẹn. Sao vô lý vậy?",
+      "start": 4.0667,
+      "end": 5.9784
+    },
+    {
+      "scene": "sh03_chutu_picks_thick",
+      "text": "Chú Tư đinh ninh cốc dày",
+      "start": 5.9784,
+      "end": 7.5289
+    },
+    {
+      "scene": "sh03_chutu_picks_thick",
+      "text": "chắc chắn hơn hẳn,",
+      "start": 7.5289,
+      "end": 8.6917
+    },
+    {
+      "scene": "sh04_cosau_suspect_ots",
+      "text": "liền chọn ngay chiếc dày nhất",
+      "start": 8.6917,
+      "end": 10.1542
+    },
+    {
+      "scene": "sh04_cosau_suspect_ots",
+      "text": "để pha trà nóng.",
+      "start": 10.1542,
+      "end": 10.961
+    },
+    {
+      "scene": "sh05_boil_steam_ecu",
+      "text": "Nước vừa sôi sùng sục",
+      "start": 11.181,
+      "end": 12.5264
+    },
+    {
+      "scene": "sh06_pour_both_ms",
+      "text": "được rót đầy vào cả hai chiếc cốc",
+      "start": 12.5264,
+      "end": 14.1141
+    },
+    {
+      "scene": "sh06_pour_both_ms",
+      "text": "đặt ngay cạnh nhau trên bàn.",
+      "start": 14.1141,
+      "end": 15.4613
+    },
+    {
+      "scene": "sh07_crack_explosion_ecu",
+      "text": "Chỉ hai giây sau,",
+      "start": 15.4613,
+      "end": 16.7319
+    },
+    {
+      "scene": "sh07_crack_explosion_ecu",
+      "text": "cốc dày bất ngờ kêu rắc rồi nứt toác,",
+      "start": 16.7319,
+      "end": 19.4973
+    },
+    {
+      "scene": "sh08_thin_calm_cu",
+      "text": "trong khi cốc mỏng",
+      "start": 19.4973,
+      "end": 20.6138
+    },
+    {
+      "scene": "sh08_thin_calm_cu",
+      "text": "vẫn êm ru không hề hấn gì!",
+      "start": 20.6138,
+      "end": 22.2266
+    },
+    {
+      "scene": "sh09_glass_wall_zoom",
+      "text": "Bí mật nằm ở thành cốc.",
+      "start": 22.4466,
+      "end": 24.0944
+    },
+    {
+      "scene": "sh09_glass_wall_zoom",
+      "text": "Thủy tinh dẫn nhiệt rất kém,",
+      "start": 24.0944,
+      "end": 26.1004
+    },
+    {
+      "scene": "sh10_inner_hot_expand",
+      "text": "nên mặt trong cốc dày nóng lên",
+      "start": 26.1004,
+      "end": 28.1039
+    },
+    {
+      "scene": "sh10_inner_hot_expand",
+      "text": "và giãn nở phồng ra trước.",
+      "start": 28.1039,
+      "end": 29.8403
+    },
+    {
+      "scene": "sh11_outer_cold_crack",
+      "text": "Mặt ngoài còn lạnh cứng",
+      "start": 29.8403,
+      "end": 31.539
+    },
+    {
+      "scene": "sh11_outer_cold_crack",
+      "text": "nên cốc tự bẻ gãy chính mình.",
+      "start": 31.539,
+      "end": 33.6808
+    },
+    {
+      "scene": "sh12_thin_even_heat",
+      "text": "Còn cốc mỏng nóng đều cả hai mặt",
+      "start": 33.6808,
+      "end": 35.9828
+    },
+    {
+      "scene": "sh12_thin_even_heat",
+      "text": "nên sống sót ngoạn mục!",
+      "start": 35.9828,
+      "end": 37.6373
+    },
+    {
+      "scene": "sh13_spoon_hack_ecu",
+      "text": "Muốn cốc dày không vỡ,",
+      "start": 37.8573,
+      "end": 39.1578
+    },
+    {
+      "scene": "sh13_spoon_hack_ecu",
+      "text": "Cô Sáu chỉ thả trước chiếc thìa kim loại",
+      "start": 39.1578,
+      "end": 41.5222
+    },
+    {
+      "scene": "sh13_spoon_hack_ecu",
+      "text": "vào trong để hút bớt nhiệt",
+      "start": 41.5222,
+      "end": 43.059
+    },
+    {
+      "scene": "sh13_spoon_hack_ecu",
+      "text": "trước khi rót nước sôi!",
+      "start": 43.059,
+      "end": 44.4186
+    },
+    {
+      "scene": "sh14_chutu_laugh_cu",
+      "text": "Chú Tư gật gù vỡ lẽ,",
+      "start": 44.4186,
+      "end": 46.0813
+    },
+    {
+      "scene": "sh14_chutu_laugh_cu",
+      "text": "vai rung lên rồi bật cười sảng khoái.",
+      "start": 46.0813,
+      "end": 49.1574
+    },
+    {
+      "scene": "sh15_clink_tea_end",
+      "text": "Hai cô chú cụng ly trà nóng",
+      "start": 49.1574,
+      "end": 50.9959
+    },
+    {
+      "scene": "sh15_clink_tea_end",
+      "text": "thơm phức đầy hài lòng!",
+      "start": 50.9959,
+      "end": 52.5619
+    }
+  ]
+}

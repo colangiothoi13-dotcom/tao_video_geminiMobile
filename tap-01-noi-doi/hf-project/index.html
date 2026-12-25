@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #efe6d5;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+      #root > div {
+        position: absolute;
+        inset: 0;
+      }
+      #captions {
+        z-index: 50;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="54.834" data-width="1080" data-height="1920">
+      <div id="s1_hook" data-composition-id="s1_hook" data-composition-src="compositions/s1_hook.html" data-start="0.000" data-duration="6.120" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s2_setup_kinh" data-composition-id="s2_setup_kinh" data-composition-src="compositions/s2_setup_kinh.html" data-start="6.120" data-duration="4.895" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s3_setup_teu" data-composition-id="s3_setup_teu" data-composition-src="compositions/s3_setup_teu.html" data-start="11.014" data-duration="5.381" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s4_confront" data-composition-id="s4_confront" data-composition-src="compositions/s4_confront.html" data-start="16.395" data-duration="5.302" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s5_clue1" data-composition-id="s5_clue1" data-composition-src="compositions/s5_clue1.html" data-start="21.697" data-duration="7.312" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s6_clue2" data-composition-id="s6_clue2" data-composition-src="compositions/s6_clue2.html" data-start="29.009" data-duration="5.848" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s7_reveal" data-composition-id="s7_reveal" data-composition-src="compositions/s7_reveal.html" data-start="34.857" data-duration="5.820" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s8_proof" data-composition-id="s8_proof" data-composition-src="compositions/s8_proof.html" data-start="40.677" data-duration="5.390" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s9_ending" data-composition-id="s9_ending" data-composition-src="compositions/s9_ending.html" data-start="46.068" data-duration="8.766" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="54.834" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="54.834" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

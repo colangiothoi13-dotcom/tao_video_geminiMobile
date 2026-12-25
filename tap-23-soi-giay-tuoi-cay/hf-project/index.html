@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #7dd3fc; }
+      #root { position: relative; width: 100%; height: 100%; }
+      #root > div { position: absolute; inset: 0; }
+      #captions { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="59.145" data-width="1080" data-height="1920">
+      <div id="sh01_na_worried_plant_ms" data-composition-id="sh01_na_worried_plant_ms" data-composition-src="compositions/sh01_na_worried_plant_ms.html" data-start="0.000" data-duration="6.841" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh02_chutu_turns_brick_ws" data-composition-id="sh02_chutu_turns_brick_ws" data-composition-src="compositions/sh02_chutu_turns_brick_ws.html" data-start="6.841" data-duration="6.924" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh03_pinch_twist_paper_cu" data-composition-id="sh03_pinch_twist_paper_cu" data-composition-src="compositions/sh03_pinch_twist_paper_cu.html" data-start="13.765" data-duration="4.543" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh04_place_wick_ecu" data-composition-id="sh04_place_wick_ecu" data-composition-src="compositions/sh04_place_wick_ecu.html" data-start="18.308" data-duration="5.135" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh05_na_skeptical_ots" data-composition-id="sh05_na_skeptical_ots" data-composition-src="compositions/sh05_na_skeptical_ots.html" data-start="23.444" data-duration="5.739" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh06_water_climbs_ecu" data-composition-id="sh06_water_climbs_ecu" data-composition-src="compositions/sh06_water_climbs_ecu.html" data-start="29.182" data-duration="5.096" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh07_capillary_fiber_ecu" data-composition-id="sh07_capillary_fiber_ecu" data-composition-src="compositions/sh07_capillary_fiber_ecu.html" data-start="34.278" data-duration="8.485" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh08_three_days_later_ms" data-composition-id="sh08_three_days_later_ms" data-composition-src="compositions/sh08_three_days_later_ms.html" data-start="42.763" data-duration="8.692" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh09_chutu_laughs_end" data-composition-id="sh09_chutu_laughs_end" data-composition-src="compositions/sh09_chutu_laughs_end.html" data-start="51.456" data-duration="7.689" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="59.145" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="59.145" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

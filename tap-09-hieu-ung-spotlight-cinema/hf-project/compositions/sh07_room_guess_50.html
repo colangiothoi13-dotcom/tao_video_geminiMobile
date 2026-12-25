@@ -1,0 +1,272 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #10172b; }
+
+    /* === PEDESTRIAN STREET (DAY / DRAMATIC SPOTLIGHT / GOLDEN HOUR) === */
+    .sky-day {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #60b8f7 0%, #a8dfff 45%, #e6f5ff 100%);
+    }
+    .sky-dusk-dim {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #10172b 0%, #1c2848 52%, #293860 100%);
+    }
+    .sky-dusk-city {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #1a2240 0%, #313b68 48%, #5e4b6d 82%, #8e6163 100%);
+    }
+    .sky-golden {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #f59e0b 0%, #fbbf24 30%, #fde68a 62%, #fef3c7 100%);
+    }
+    .wall-cornell {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #e7d8be 0%, #f1e5cd 55%, #d6c3a3 100%);
+    }
+    .sun-orb {
+      position: absolute; right: 120px; top: 150px; width: 220px; height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,250,210,0.95) 0%, rgba(253,224,71,0.65) 45%, rgba(251,191,36,0) 75%);
+    }
+    .cloud-soft {
+      position: absolute; background: rgba(255,255,255,0.88); border-radius: 999px;
+    }
+    .city-silhouette {
+      position: absolute; left: -240px; top: 580px; width: 1560px; height: 500px;
+      display: flex; align-items: flex-end; gap: 18px;
+      opacity: 0.42;
+    }
+    .city-bldg {
+      background: #475569; border-radius: 6px 6px 0 0;
+    }
+    .street-row {
+      position: absolute; left: -320px; top: 760px; width: 1800px; height: 500px;
+      background: linear-gradient(180deg, #e5d2b5 0%, #d4be9b 100%);
+      border-top: 6px solid #a8906e;
+    }
+    .shop-card {
+      position: absolute; top: -155px; width: 300px; height: 615px;
+      border: 6px solid #181512; border-radius: 12px 12px 0 0;
+    }
+    .shop-awning {
+      position: absolute; left: -12px; top: 195px; width: 314px; height: 62px;
+      border: 5px solid #181512; border-radius: 8px;
+    }
+    .shop-window {
+      position: absolute; left: 32px; top: 295px; width: 224px; height: 180px;
+      background: #bae6fd; border: 5px solid #181512; border-radius: 8px;
+    }
+    .shop-window-warm {
+      position: absolute; left: 32px; top: 295px; width: 224px; height: 180px;
+      background: linear-gradient(135deg, #fef08a 0%, #fbbf24 100%);
+      border: 5px solid #181512; border-radius: 8px;
+    }
+    .shop-door {
+      position: absolute; left: 100px; top: 485px; width: 88px; height: 125px;
+      background: #7c4d2e; border: 5px solid #181512; border-radius: 6px 6px 0 0;
+    }
+    .sidewalk-floor {
+      position: absolute; left: -320px; top: 1210px; width: 1900px; height: 900px;
+      background: linear-gradient(180deg, #e7dfd4 0%, #d4c8b8 42%, #bfb2a0 100%);
+      border-top: 10px solid #9c8f7d;
+    }
+    .sidewalk-floor-dim {
+      position: absolute; left: -320px; top: 1210px; width: 1900px; height: 900px;
+      background: linear-gradient(180deg, #27324e 0%, #1c243b 48%, #141a2d 100%);
+      border-top: 10px solid #0f1526;
+    }
+    .sidewalk-floor-gold {
+      position: absolute; left: -320px; top: 1210px; width: 1900px; height: 900px;
+      background: linear-gradient(180deg, #f3dec1 0%, #dfc098 48%, #c9a374 100%);
+      border-top: 10px solid #a07a52;
+    }
+    .road-strip {
+      position: absolute; left: -320px; top: 1040px; width: 1900px; height: 175px;
+      background: #4b5563; border-top: 6px solid #374151;
+    }
+    .road-dash {
+      position: absolute; top: 82px; width: 120px; height: 16px;
+      background: #fef08a; border-radius: 6px;
+    }
+    .curb-line {
+      position: absolute; left: -320px; top: 1196px; width: 1900px; height: 22px;
+      background: repeating-linear-gradient(90deg, #f8fafc 0 80px, #cbd5e1 80px 160px);
+      border-top: 4px solid #334155; border-bottom: 4px solid #334155;
+    }
+    .crosswalk-band {
+      position: absolute; top: 1228px; left: -120px; width: 1400px; height: 150px;
+      background: repeating-linear-gradient(90deg, rgba(255,255,255,0.45) 0 70px, rgba(255,255,255,0) 70px 140px);
+      transform: skewX(-18deg);
+    }
+    .fg-lamppost {
+      position: absolute; top: -120px; width: 52px; height: 2150px;
+      background: linear-gradient(90deg, #0f172a 0%, #334155 55%, #0f172a 100%);
+      border-left: 4px solid #020617; border-right: 4px solid #020617;
+    }
+    .fg-leaf {
+      position: absolute; border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #4d7c0f 0%, #1a2e05 100%);
+      opacity: 0.72;
+    }
+    .fg-pot {
+      position: absolute; bottom: 0; width: 220px; height: 260px;
+      background: linear-gradient(180deg, #9a3412 0%, #7c2d12 100%);
+      border: 6px solid #431407; border-radius: 16px 16px 0 0;
+    }
+    .sun-wash-gold {
+      position: absolute; inset: -160px;
+      background: linear-gradient(128deg, rgba(255,243,176,0.46) 0%, rgba(251,191,36,0.18) 38%, rgba(255,255,255,0) 68%);
+    }
+    .dim-vignette {
+      position: absolute; inset: 0;
+      background: radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 32%, rgba(8,12,24,0.68) 100%);
+    }
+    .chalkboard {
+      position: absolute; left: 170px; top: 340px; width: 740px; height: 340px;
+      background: #1f4d3a; border: 14px solid #8b5a2b; border-radius: 12px;
+      box-shadow: 0 12px 0 rgba(0,0,0,0.22);
+    }
+    .classroom-win {
+      position: absolute; top: 280px; width: 150px; height: 420px;
+      background: linear-gradient(180deg, #bae6fd 0%, #fef9c3 100%);
+      border: 10px solid #9c7248; border-radius: 8px;
+    }
+    .classroom-floor {
+      position: absolute; left: -200px; top: 1040px; width: 1500px; height: 960px;
+      background: repeating-linear-gradient(90deg, #c9a278 0 110px, #be9469 110px 114px);
+      border-top: 10px solid #8c6239;
+    }
+    .marquee-tag {
+      position: absolute; left: 0; width: 1080px; display: flex; justify-content: center;
+    }
+    .marquee-pill {
+      padding: 12px 32px; border-radius: 14px;
+      background: #1e293b; color: #ffde4d;
+      border: 5px solid #ffde4d;
+      font-size: 34px; font-weight: 800; letter-spacing: 0.03em;
+      box-shadow: 0 0 28px rgba(255,222,77,0.45), 0 8px 0 rgba(0,0,0,0.5);
+    }
+    .sky-question {
+      padding: 12px 30px; border-radius: 999px;
+      background: rgba(255, 248, 220, 0.94); color: #1c1917;
+      border: 5px solid #1c1917; font-size: 34px; font-weight: 800;
+      box-shadow: 0 8px 0 rgba(28,25,23,0.85);
+    }
+    .bus-sign {
+      position: absolute; right: 74px; top: 690px; width: 18px; height: 420px;
+      background: #334155; border: 4px solid #0f172a;
+    }
+    .bus-sign-top {
+      position: absolute; left: -46px; top: -64px; width: 108px; height: 70px;
+      background: #0284c7; color: #ffffff; border: 5px solid #0f172a;
+      border-radius: 14px; font-size: 28px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .sh07_room_guess_50-cam { transform-origin: 540px 920px; }
+
+  </style>
+  <div id="root" data-composition-id="sh07_room_guess_50" data-width="1080" data-height="1920">
+    <div id="sh07_room_guess_50-far" class="layer">
+      <div class="wall-cornell"></div>
+      <div class="classroom-win" style="left:-20px;"></div>
+      <div class="classroom-win" style="right:-20px;"></div>
+      <div class="chalkboard"></div>
+    </div>
+    <div id="sh07_room_guess_50-floor" class="layer sh07_room_guess_50-cam">
+      <div class="classroom-floor"></div>
+    </div>
+    <div id="sh07_room_guess_50-mid" class="layer sh07_room_guess_50-cam">
+      <video id="sh07_room_guess_50-stage" class="clip stage-vid-full" muted src="assets/clips/sh07_room_guess_50.webm" data-start="0" data-duration="2.904" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#sh07_room_guess_50-mid", { scale: 1.0 }, { scale: 1.07, duration: 2.904, ease: "power1.inOut" }, 0);
+    tl.fromTo("#sh07_room_guess_50-floor", { scale: 1.0 }, { scale: 1.07, duration: 2.904, ease: "power1.inOut" }, 0);
+    tl.fromTo("#sh07_room_guess_50-far", { scale: 1.0 }, { scale: 1.07, duration: 2.904, ease: "power1.inOut" }, 0);
+    window.__timelines["sh07_room_guess_50"] = tl;
+  </script>
+</template>

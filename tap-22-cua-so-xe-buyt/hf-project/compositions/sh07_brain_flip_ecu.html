@@ -1,0 +1,123 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #0f766e; }
+
+    .bus-cabin-bg {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #0f766e 0%, #14b8a6 16%, #e0f2fe 17%, #bae6fd 66%, #0f766e 67%, #115e59 100%);
+    }
+    .bus-window-frame {
+      position: absolute; left: 70px; top: 380px; width: 940px; height: 640px;
+      background: #e0f2fe; border: 18px solid #134e4a; border-radius: 36px;
+      box-shadow: inset 0 0 28px rgba(15,23,42,0.22);
+    }
+    .bus-rail-top {
+      position: absolute; left: 0; right: 0; top: 270px; height: 22px;
+      background: #94a3b8; border-top: 4px solid #cbd5e1; border-bottom: 4px solid #475569;
+    }
+    .street-day-bg {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #38bdf8 0%, #bae6fd 52%, #86efac 53%, #475569 68%, #334155 100%);
+    }
+    .vection-dark-bg {
+      position: absolute; inset: -160px;
+      background: radial-gradient(circle at 50% 44%, #1e293b 0%, #0f172a 72%, #020617 100%);
+    }
+
+    .sh07_brain_flip_ecu-cam { transform-origin: 540px 960px; }
+
+  </style>
+  <div id="root" data-composition-id="sh07_brain_flip_ecu" data-width="1080" data-height="1920">
+    <div id="sh07_brain_flip_ecu-far" class="layer"><div class="vection-dark-bg"></div></div>
+    <div id="sh07_brain_flip_ecu-floor" class="layer sh07_brain_flip_ecu-cam"></div>
+    <div id="sh07_brain_flip_ecu-mid" class="layer sh07_brain_flip_ecu-cam">
+      <video id="sh07_brain_flip_ecu-stage" class="clip stage-vid-full" muted src="assets/clips/sh07_brain_flip_ecu.webm" data-start="0" data-duration="5.837" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh07_brain_flip_ecu-mid", { scale: 1.0 }, { scale: 1.06, duration: 5.837, ease: "power2.out" }, 0);
+    window.__timelines["sh07_brain_flip_ecu"] = tl;
+  </script>
+</template>

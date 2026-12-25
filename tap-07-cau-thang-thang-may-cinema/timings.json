@@ -1,0 +1,507 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.14x)",
+  "atempo": 1.138,
+  "total_duration": 53.5362,
+  "total_frames_30fps": 1606,
+  "scenes": [
+    {
+      "id": "sh01_low_wait",
+      "start": 0.0,
+      "end": 2.9424,
+      "duration": 2.9424,
+      "clauses": [
+        {
+          "id": "sh01_low_wait_0",
+          "text": "Kính bấm thang máy hiện đại lại phải đứng chờ mỏi chân,",
+          "subs": [
+            "Kính bấm thang máy hiện đại",
+            "lại phải đứng chờ mỏi chân,"
+          ],
+          "start": 0.0,
+          "end": 2.9424,
+          "duration": 2.9424
+        }
+      ]
+    },
+    {
+      "id": "sh02_ots_stair_win",
+      "start": 2.9424,
+      "end": 6.5539,
+      "duration": 3.6115,
+      "clauses": [
+        {
+          "id": "sh02_ots_stair_win_0",
+          "text": "còn Cô Sáu leo bộ bốn tầng lại tới trước. Sao vô lý vậy?",
+          "subs": [
+            "còn Cô Sáu leo bộ bốn tầng lại tới trước.",
+            "Sao vô lý vậy?"
+          ],
+          "start": 2.9424,
+          "end": 6.5539,
+          "duration": 3.6115
+        }
+      ]
+    },
+    {
+      "id": "sh03_lobby_wide",
+      "start": 6.5539,
+      "end": 10.0783,
+      "duration": 3.5244,
+      "clauses": [
+        {
+          "id": "sh03_lobby_wide_0",
+          "text": "Sáng thứ hai đông nghịt, cả hai cùng từ tầng một lên tầng bốn.",
+          "subs": [
+            "Sáng thứ hai đông nghịt,",
+            "cả hai cùng từ tầng một lên tầng bốn."
+          ],
+          "start": 6.5539,
+          "end": 10.0783,
+          "duration": 3.5244
+        }
+      ]
+    },
+    {
+      "id": "sh04_split_choice",
+      "start": 10.0783,
+      "end": 13.5968,
+      "duration": 3.5184,
+      "clauses": [
+        {
+          "id": "sh04_split_choice_0",
+          "text": "Kính tự tin bấm thang máy, còn Cô Sáu rẽ ngay sang cầu thang bộ.",
+          "subs": [
+            "Kính tự tin bấm thang máy,",
+            "còn Cô Sáu rẽ ngay sang cầu thang bộ."
+          ],
+          "start": 10.0783,
+          "end": 13.3768,
+          "duration": 3.2984
+        }
+      ]
+    },
+    {
+      "id": "sh05_stair_track_low",
+      "start": 13.5968,
+      "end": 16.2275,
+      "duration": 2.6307,
+      "clauses": [
+        {
+          "id": "sh05_stair_track_low_0",
+          "text": "Cô Sáu bước đều từng bậc thoăn thoắt không nghỉ,",
+          "subs": [
+            "Cô Sáu bước đều từng bậc",
+            "thoăn thoắt không nghỉ,"
+          ],
+          "start": 13.5968,
+          "end": 16.2275,
+          "duration": 2.6307
+        }
+      ]
+    },
+    {
+      "id": "sh06_cabin_interior",
+      "start": 16.2275,
+      "end": 19.7996,
+      "duration": 3.5721,
+      "clauses": [
+        {
+          "id": "sh06_cabin_interior_0",
+          "text": "trong khi thang máy Kính cứ dừng đón ở tầng hai rồi tầng ba.",
+          "subs": [
+            "trong khi thang máy Kính cứ dừng đón",
+            "ở tầng hai rồi tầng ba."
+          ],
+          "start": 16.2275,
+          "end": 19.7996,
+          "duration": 3.5721
+        }
+      ]
+    },
+    {
+      "id": "sh07_door_open_ots",
+      "start": 19.7996,
+      "end": 24.0722,
+      "duration": 4.2726,
+      "clauses": [
+        {
+          "id": "sh07_door_open_ots_0",
+          "text": "Cửa thang tầng bốn vừa mở, Kính thấy Cô Sáu đã vẫy tay chờ sẵn!",
+          "subs": [
+            "Cửa thang tầng bốn vừa mở,",
+            "Kính thấy Cô Sáu đã vẫy tay chờ sẵn!"
+          ],
+          "start": 19.7996,
+          "end": 24.0722,
+          "duration": 4.2726
+        }
+      ]
+    },
+    {
+      "id": "sh08_time_gap_cu",
+      "start": 24.0722,
+      "end": 26.179,
+      "duration": 2.1068,
+      "clauses": [
+        {
+          "id": "sh08_time_gap_cu_0",
+          "text": "Chênh nhau tận hơn một phút đồng hồ!",
+          "subs": [
+            "Chênh nhau tận hơn",
+            "một phút đồng hồ!"
+          ],
+          "start": 24.0722,
+          "end": 25.959,
+          "duration": 1.8868
+        }
+      ]
+    },
+    {
+      "id": "sh09_cross_section_tower",
+      "start": 26.179,
+      "end": 32.3837,
+      "duration": 6.2047,
+      "clauses": [
+        {
+          "id": "sh09_cross_section_tower_0",
+          "text": "Đây là bẫy thời gian chờ trong giờ cao điểm.",
+          "subs": [
+            "Đây là bẫy thời gian chờ",
+            "trong giờ cao điểm."
+          ],
+          "start": 26.179,
+          "end": 28.7304,
+          "duration": 2.5515
+        },
+        {
+          "id": "sh09_cross_section_tower_1",
+          "text": "Thang chạy nhanh nhưng mất giờ gọi cabin và dừng đón từng tầng.",
+          "subs": [
+            "Thang chạy nhanh nhưng mất giờ gọi cabin",
+            "và dừng đón từng tầng."
+          ],
+          "start": 28.7304,
+          "end": 32.3837,
+          "duration": 3.6532
+        }
+      ]
+    },
+    {
+      "id": "sh10_ecu_door_timer",
+      "start": 32.3837,
+      "end": 34.8274,
+      "duration": 2.4437,
+      "clauses": [
+        {
+          "id": "sh10_ecu_door_timer_0",
+          "text": "Mỗi lần dừng mở đóng tốn thêm hai mươi giây,",
+          "subs": [
+            "Mỗi lần dừng mở đóng",
+            "tốn thêm hai mươi giây,"
+          ],
+          "start": 32.3837,
+          "end": 34.8274,
+          "duration": 2.4437
+        }
+      ]
+    },
+    {
+      "id": "sh11_split_floor_race",
+      "start": 34.8274,
+      "end": 39.8239,
+      "duration": 4.9965,
+      "clauses": [
+        {
+          "id": "sh11_split_floor_race_0",
+          "text": "nên dưới năm tầng, leo bộ thẳng một mạch lại nhanh hơn hẳn!",
+          "subs": [
+            "nên dưới năm tầng,",
+            "leo bộ thẳng một mạch lại nhanh hơn hẳn!"
+          ],
+          "start": 34.8274,
+          "end": 39.6039,
+          "duration": 4.7765
+        }
+      ]
+    },
+    {
+      "id": "sh12_stair_pov_sun",
+      "start": 39.8239,
+      "end": 42.2841,
+      "duration": 2.4602,
+      "clauses": [
+        {
+          "id": "sh12_stair_pov_sun_0",
+          "text": "Lần sau đi từ tầng bốn trở xuống giờ cao điểm,",
+          "subs": [
+            "Lần sau đi từ tầng bốn trở xuống",
+            "giờ cao điểm,"
+          ],
+          "start": 39.8239,
+          "end": 42.2841,
+          "duration": 2.4602
+        }
+      ]
+    },
+    {
+      "id": "sh13_stairs_duo_track",
+      "start": 42.2841,
+      "end": 46.2101,
+      "duration": 3.926,
+      "clauses": [
+        {
+          "id": "sh13_stairs_duo_track_0",
+          "text": "cứ chọn cầu thang bộ vừa nhanh gọn, vừa tập thể dục khỏe chân!",
+          "subs": [
+            "cứ chọn cầu thang bộ vừa nhanh gọn,",
+            "vừa tập thể dục khỏe chân!"
+          ],
+          "start": 42.2841,
+          "end": 46.2101,
+          "duration": 3.926
+        }
+      ]
+    },
+    {
+      "id": "sh14_kinh_cu_glasses",
+      "start": 46.2101,
+      "end": 48.462,
+      "duration": 2.2518,
+      "clauses": [
+        {
+          "id": "sh14_kinh_cu_glasses_0",
+          "text": "Kính đẩy gọng kính gật gù bái phục,",
+          "subs": [
+            "Kính đẩy gọng kính gật gù bái phục,"
+          ],
+          "start": 46.2101,
+          "end": 48.462,
+          "duration": 2.2518
+        }
+      ]
+    },
+    {
+      "id": "sh15_cosau_warm_end",
+      "start": 48.462,
+      "end": 53.5362,
+      "duration": 5.0743,
+      "clauses": [
+        {
+          "id": "sh15_cosau_warm_end_0",
+          "text": "Cô Sáu chống cằm cười đầy tâm đắc.",
+          "subs": [
+            "Cô Sáu chống cằm cười đầy tâm đắc."
+          ],
+          "start": 48.462,
+          "end": 50.5583,
+          "duration": 2.0963
+        },
+        {
+          "id": "sh15_cosau_warm_end_1",
+          "text": "Bạn thường chọn leo bộ hay chờ thang máy?",
+          "subs": [
+            "Bạn thường chọn leo bộ",
+            "hay chờ thang máy?"
+          ],
+          "start": 50.5583,
+          "end": 53.0862,
+          "duration": 2.5279
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_low_wait",
+      "text": "Kính bấm thang máy hiện đại",
+      "start": 0.0,
+      "end": 1.4712
+    },
+    {
+      "scene": "sh01_low_wait",
+      "text": "lại phải đứng chờ mỏi chân,",
+      "start": 1.4712,
+      "end": 2.9424
+    },
+    {
+      "scene": "sh02_ots_stair_win",
+      "text": "còn Cô Sáu leo bộ bốn tầng lại tới trước.",
+      "start": 2.9424,
+      "end": 5.6346
+    },
+    {
+      "scene": "sh02_ots_stair_win",
+      "text": "Sao vô lý vậy?",
+      "start": 5.6346,
+      "end": 6.5539
+    },
+    {
+      "scene": "sh03_lobby_wide",
+      "text": "Sáng thứ hai đông nghịt,",
+      "start": 6.5539,
+      "end": 7.9406
+    },
+    {
+      "scene": "sh03_lobby_wide",
+      "text": "cả hai cùng từ tầng một lên tầng bốn.",
+      "start": 7.9406,
+      "end": 10.0783
+    },
+    {
+      "scene": "sh04_split_choice",
+      "text": "Kính tự tin bấm thang máy,",
+      "start": 10.0783,
+      "end": 11.4396
+    },
+    {
+      "scene": "sh04_split_choice",
+      "text": "còn Cô Sáu rẽ ngay sang cầu thang bộ.",
+      "start": 11.4396,
+      "end": 13.3768
+    },
+    {
+      "scene": "sh05_stair_track_low",
+      "text": "Cô Sáu bước đều từng bậc",
+      "start": 13.5968,
+      "end": 14.9401
+    },
+    {
+      "scene": "sh05_stair_track_low",
+      "text": "thoăn thoắt không nghỉ,",
+      "start": 14.9401,
+      "end": 16.2275
+    },
+    {
+      "scene": "sh06_cabin_interior",
+      "text": "trong khi thang máy Kính cứ dừng đón",
+      "start": 16.2275,
+      "end": 18.4071
+    },
+    {
+      "scene": "sh06_cabin_interior",
+      "text": "ở tầng hai rồi tầng ba.",
+      "start": 18.4071,
+      "end": 19.7996
+    },
+    {
+      "scene": "sh07_door_open_ots",
+      "text": "Cửa thang tầng bốn vừa mở,",
+      "start": 19.7996,
+      "end": 21.5913
+    },
+    {
+      "scene": "sh07_door_open_ots",
+      "text": "Kính thấy Cô Sáu đã vẫy tay chờ sẵn!",
+      "start": 21.5913,
+      "end": 24.0722
+    },
+    {
+      "scene": "sh08_time_gap_cu",
+      "text": "Chênh nhau tận hơn",
+      "start": 24.0722,
+      "end": 25.0425
+    },
+    {
+      "scene": "sh08_time_gap_cu",
+      "text": "một phút đồng hồ!",
+      "start": 25.0425,
+      "end": 25.959
+    },
+    {
+      "scene": "sh09_cross_section_tower",
+      "text": "Đây là bẫy thời gian chờ",
+      "start": 26.179,
+      "end": 27.6031
+    },
+    {
+      "scene": "sh09_cross_section_tower",
+      "text": "trong giờ cao điểm.",
+      "start": 27.6031,
+      "end": 28.7304
+    },
+    {
+      "scene": "sh09_cross_section_tower",
+      "text": "Thang chạy nhanh nhưng mất giờ gọi cabin",
+      "start": 28.7304,
+      "end": 31.0874
+    },
+    {
+      "scene": "sh09_cross_section_tower",
+      "text": "và dừng đón từng tầng.",
+      "start": 31.0874,
+      "end": 32.3837
+    },
+    {
+      "scene": "sh10_ecu_door_timer",
+      "text": "Mỗi lần dừng mở đóng",
+      "start": 32.3837,
+      "end": 33.5203
+    },
+    {
+      "scene": "sh10_ecu_door_timer",
+      "text": "tốn thêm hai mươi giây,",
+      "start": 33.5203,
+      "end": 34.8274
+    },
+    {
+      "scene": "sh11_split_floor_race",
+      "text": "nên dưới năm tầng,",
+      "start": 34.8274,
+      "end": 36.3098
+    },
+    {
+      "scene": "sh11_split_floor_race",
+      "text": "leo bộ thẳng một mạch lại nhanh hơn hẳn!",
+      "start": 36.3098,
+      "end": 39.6039
+    },
+    {
+      "scene": "sh12_stair_pov_sun",
+      "text": "Lần sau đi từ tầng bốn trở xuống",
+      "start": 39.8239,
+      "end": 41.5734
+    },
+    {
+      "scene": "sh12_stair_pov_sun",
+      "text": "giờ cao điểm,",
+      "start": 41.5734,
+      "end": 42.2841
+    },
+    {
+      "scene": "sh13_stairs_duo_track",
+      "text": "cứ chọn cầu thang bộ vừa nhanh gọn,",
+      "start": 42.2841,
+      "end": 44.5368
+    },
+    {
+      "scene": "sh13_stairs_duo_track",
+      "text": "vừa tập thể dục khỏe chân!",
+      "start": 44.5368,
+      "end": 46.2101
+    },
+    {
+      "scene": "sh14_kinh_cu_glasses",
+      "text": "Kính đẩy gọng kính gật gù bái phục,",
+      "start": 46.2101,
+      "end": 48.462
+    },
+    {
+      "scene": "sh15_cosau_warm_end",
+      "text": "Cô Sáu chống cằm cười đầy tâm đắc.",
+      "start": 48.462,
+      "end": 50.5583
+    },
+    {
+      "scene": "sh15_cosau_warm_end",
+      "text": "Bạn thường chọn leo bộ",
+      "start": 50.5583,
+      "end": 51.9487
+    },
+    {
+      "scene": "sh15_cosau_warm_end",
+      "text": "hay chờ thang máy?",
+      "start": 51.9487,
+      "end": 53.0862
+    }
+  ]
+}

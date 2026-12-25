@@ -1,0 +1,506 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 54.4821,
+  "total_frames_30fps": 1634,
+  "scenes": [
+    {
+      "id": "sh01_finish_paradox_low",
+      "start": 0.0,
+      "end": 4.1741,
+      "duration": 4.1741,
+      "clauses": [
+        {
+          "id": "sh01_finish_paradox_low_0",
+          "text": "Đua hai vòng hồ: Na bứt tốc bỏ xa ngay từ vạch xuất phát,",
+          "subs": [
+            "Đua hai vòng hồ: Na bứt tốc",
+            "bỏ xa ngay từ vạch xuất phát,"
+          ],
+          "start": 0.0,
+          "end": 4.1741,
+          "duration": 4.1741
+        }
+      ]
+    },
+    {
+      "id": "sh02_chu_tu_cruises_ms",
+      "start": 4.1741,
+      "end": 7.6391,
+      "duration": 3.465,
+      "clauses": [
+        {
+          "id": "sh02_chu_tu_cruises_ms_0",
+          "text": "nhưng sao Chú Tư chạy chậm rì lại ung dung về đích trước?",
+          "subs": [
+            "nhưng sao Chú Tư chạy chậm rì",
+            "lại ung dung về đích trước?"
+          ],
+          "start": 4.1741,
+          "end": 7.6391,
+          "duration": 3.465
+        }
+      ]
+    },
+    {
+      "id": "sh03_lap1_na_sprint_track",
+      "start": 7.6391,
+      "end": 11.0302,
+      "duration": 3.3911,
+      "clauses": [
+        {
+          "id": "sh03_lap1_na_sprint_track_0",
+          "text": "Vòng một, Na bung hết sức chạy nước rút như tên bắn,",
+          "subs": [
+            "Vòng một, Na bung hết sức",
+            "chạy nước rút như tên bắn,"
+          ],
+          "start": 7.6391,
+          "end": 11.0302,
+          "duration": 3.3911
+        }
+      ]
+    },
+    {
+      "id": "sh04_lap1_chu_tu_steady",
+      "start": 11.0302,
+      "end": 14.0684,
+      "duration": 3.0382,
+      "clauses": [
+        {
+          "id": "sh04_lap1_chu_tu_steady_0",
+          "text": "còn Chú Tư giữ nhịp chạy bền đều tăm tắp ngay phía sau.",
+          "subs": [
+            "còn Chú Tư giữ nhịp chạy bền",
+            "đều tăm tắp ngay phía sau."
+          ],
+          "start": 11.0302,
+          "end": 13.8484,
+          "duration": 2.8182
+        }
+      ]
+    },
+    {
+      "id": "sh05_battery_zero_ecu",
+      "start": 14.0684,
+      "end": 17.3231,
+      "duration": 3.2547,
+      "clauses": [
+        {
+          "id": "sh05_battery_zero_ecu_0",
+          "text": "Vừa sang vòng hai, pin thể lực của Na tụt thẳng về không,",
+          "subs": [
+            "Vừa sang vòng hai, pin thể lực",
+            "của Na tụt thẳng về không,"
+          ],
+          "start": 14.0684,
+          "end": 17.3231,
+          "duration": 3.2547
+        }
+      ]
+    },
+    {
+      "id": "sh06_lap2_overtake_ws",
+      "start": 17.3231,
+      "end": 21.253,
+      "duration": 3.9298,
+      "clauses": [
+        {
+          "id": "sh06_lap2_overtake_ws_0",
+          "text": "Na thở dốc đứng khựng, để Chú Tư nhẹ nhàng lướt qua về đích!",
+          "subs": [
+            "Na thở dốc đứng khựng, để Chú Tư",
+            "nhẹ nhàng lướt qua về đích!"
+          ],
+          "start": 17.3231,
+          "end": 21.253,
+          "duration": 3.9298
+        }
+      ]
+    },
+    {
+      "id": "sh07_speed_myth_cu",
+      "start": 21.253,
+      "end": 23.8465,
+      "duration": 2.5935,
+      "clauses": [
+        {
+          "id": "sh07_speed_myth_cu_0",
+          "text": "Tưởng chạy càng nhanh từ đầu sẽ càng lợi thời gian,",
+          "subs": [
+            "Tưởng chạy càng nhanh từ đầu",
+            "sẽ càng lợi thời gian,"
+          ],
+          "start": 21.253,
+          "end": 23.8465,
+          "duration": 2.5935
+        }
+      ]
+    },
+    {
+      "id": "sh08_finish_joy_ms",
+      "start": 23.8465,
+      "end": 26.939,
+      "duration": 3.0925,
+      "clauses": [
+        {
+          "id": "sh08_finish_joy_ms_0",
+          "text": "nhưng ai giữ nhịp chậm lúc đầu lại về đích nhanh hơn hẳn!",
+          "subs": [
+            "nhưng ai giữ nhịp chậm lúc đầu",
+            "lại về đích nhanh hơn hẳn!"
+          ],
+          "start": 23.8465,
+          "end": 26.719,
+          "duration": 2.8725
+        }
+      ]
+    },
+    {
+      "id": "sh09_track_ar_burn",
+      "start": 26.939,
+      "end": 29.7642,
+      "duration": 2.8252,
+      "clauses": [
+        {
+          "id": "sh09_track_ar_burn_0",
+          "text": "Chạy quá sức ngay từ đầu sẽ đốt sạch năng lượng nhanh,",
+          "subs": [
+            "Chạy quá sức ngay từ đầu",
+            "sẽ đốt sạch năng lượng nhanh,"
+          ],
+          "start": 26.939,
+          "end": 29.7642,
+          "duration": 2.8252
+        }
+      ]
+    },
+    {
+      "id": "sh10_na_heavy_legs_cu",
+      "start": 29.7642,
+      "end": 33.3242,
+      "duration": 3.56,
+      "clauses": [
+        {
+          "id": "sh10_na_heavy_legs_cu_0",
+          "text": "khiến chân nặng như chì, tim đập dồn và hụt hơi rất sớm!",
+          "subs": [
+            "khiến chân nặng như chì,",
+            "tim đập dồn và hụt hơi rất sớm!"
+          ],
+          "start": 29.7642,
+          "end": 33.3242,
+          "duration": 3.56
+        }
+      ]
+    },
+    {
+      "id": "sh11_negative_split_ar",
+      "start": 33.3242,
+      "end": 36.3477,
+      "duration": 3.0235,
+      "clauses": [
+        {
+          "id": "sh11_negative_split_ar_0",
+          "text": "Cách của Chú Tư gọi là chiến thuật tăng tốc nửa sau:",
+          "subs": [
+            "Cách của Chú Tư gọi là",
+            "chiến thuật tăng tốc nửa sau:"
+          ],
+          "start": 33.3242,
+          "end": 36.3477,
+          "duration": 3.0235
+        }
+      ]
+    },
+    {
+      "id": "sh12_kick_surge_track",
+      "start": 36.3477,
+      "end": 39.5656,
+      "duration": 3.2178,
+      "clauses": [
+        {
+          "id": "sh12_kick_surge_track_0",
+          "text": "nửa đầu giữ bảy mươi phần trăm sức, rồi bứt phá mạnh ở nửa sau!",
+          "subs": [
+            "nửa đầu giữ bảy mươi phần trăm sức,",
+            "rồi bứt phá mạnh ở nửa sau!"
+          ],
+          "start": 36.3477,
+          "end": 39.3456,
+          "duration": 2.9978
+        }
+      ]
+    },
+    {
+      "id": "sh13_three_steps_lane",
+      "start": 39.5656,
+      "end": 43.7485,
+      "duration": 4.183,
+      "clauses": [
+        {
+          "id": "sh13_three_steps_lane_0",
+          "text": "Nhớ ba mẹo chạy bền: mở màn chậm, thở đều theo từng bước chân,",
+          "subs": [
+            "Nhớ ba mẹo chạy bền: mở màn chậm,",
+            "thở đều theo từng bước chân,"
+          ],
+          "start": 39.5656,
+          "end": 43.7485,
+          "duration": 4.183
+        }
+      ]
+    },
+    {
+      "id": "sh14_duo_jog_sunrise",
+      "start": 43.7485,
+      "end": 47.3488,
+      "duration": 3.6003,
+      "clauses": [
+        {
+          "id": "sh14_duo_jog_sunrise_0",
+          "text": "rồi bung sức ở đoạn cuối, làm việc đường dài cũng y hệt!",
+          "subs": [
+            "rồi bung sức ở đoạn cuối,",
+            "làm việc đường dài cũng y hệt!"
+          ],
+          "start": 43.7485,
+          "end": 47.3488,
+          "duration": 3.6003
+        }
+      ]
+    },
+    {
+      "id": "sh15_chu_tu_laugh_cu",
+      "start": 47.3488,
+      "end": 50.8178,
+      "duration": 3.469,
+      "clauses": [
+        {
+          "id": "sh15_chu_tu_laugh_cu_0",
+          "text": "Chú Tư cười khà khà rủ Na sáng mai chạy lại cùng nhau.",
+          "subs": [
+            "Chú Tư cười khà khà rủ Na",
+            "sáng mai chạy lại cùng nhau."
+          ],
+          "start": 47.3488,
+          "end": 50.8178,
+          "duration": 3.469
+        }
+      ]
+    },
+    {
+      "id": "sh16_lakeside_wave_end",
+      "start": 50.8178,
+      "end": 54.4821,
+      "duration": 3.6643,
+      "clauses": [
+        {
+          "id": "sh16_lakeside_wave_end_0",
+          "text": "Bạn thuộc kiểu bung hết ga từ đầu hay giữ sức chạy bền?",
+          "subs": [
+            "Bạn thuộc kiểu bung hết ga từ đầu",
+            "hay giữ sức chạy bền?"
+          ],
+          "start": 50.8178,
+          "end": 54.0321,
+          "duration": 3.2143
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_finish_paradox_low",
+      "text": "Đua hai vòng hồ: Na bứt tốc",
+      "start": 0.0,
+      "end": 2.0125
+    },
+    {
+      "scene": "sh01_finish_paradox_low",
+      "text": "bỏ xa ngay từ vạch xuất phát,",
+      "start": 2.0125,
+      "end": 4.1741
+    },
+    {
+      "scene": "sh02_chu_tu_cruises_ms",
+      "text": "nhưng sao Chú Tư chạy chậm rì",
+      "start": 4.1741,
+      "end": 5.9684
+    },
+    {
+      "scene": "sh02_chu_tu_cruises_ms",
+      "text": "lại ung dung về đích trước?",
+      "start": 5.9684,
+      "end": 7.6391
+    },
+    {
+      "scene": "sh03_lap1_na_sprint_track",
+      "text": "Vòng một, Na bung hết sức",
+      "start": 7.6391,
+      "end": 9.3014
+    },
+    {
+      "scene": "sh03_lap1_na_sprint_track",
+      "text": "chạy nước rút như tên bắn,",
+      "start": 9.3014,
+      "end": 11.0302
+    },
+    {
+      "scene": "sh04_lap1_chu_tu_steady",
+      "text": "còn Chú Tư giữ nhịp chạy bền",
+      "start": 11.0302,
+      "end": 12.4915
+    },
+    {
+      "scene": "sh04_lap1_chu_tu_steady",
+      "text": "đều tăm tắp ngay phía sau.",
+      "start": 12.4915,
+      "end": 13.8484
+    },
+    {
+      "scene": "sh05_battery_zero_ecu",
+      "text": "Vừa sang vòng hai, pin thể lực",
+      "start": 14.0684,
+      "end": 15.812
+    },
+    {
+      "scene": "sh05_battery_zero_ecu",
+      "text": "của Na tụt thẳng về không,",
+      "start": 15.812,
+      "end": 17.3231
+    },
+    {
+      "scene": "sh06_lap2_overtake_ws",
+      "text": "Na thở dốc đứng khựng, để Chú Tư",
+      "start": 17.3231,
+      "end": 19.4546
+    },
+    {
+      "scene": "sh06_lap2_overtake_ws",
+      "text": "nhẹ nhàng lướt qua về đích!",
+      "start": 19.4546,
+      "end": 21.253
+    },
+    {
+      "scene": "sh07_speed_myth_cu",
+      "text": "Tưởng chạy càng nhanh từ đầu",
+      "start": 21.253,
+      "end": 22.7053
+    },
+    {
+      "scene": "sh07_speed_myth_cu",
+      "text": "sẽ càng lợi thời gian,",
+      "start": 22.7053,
+      "end": 23.8465
+    },
+    {
+      "scene": "sh08_finish_joy_ms",
+      "text": "nhưng ai giữ nhịp chậm lúc đầu",
+      "start": 23.8465,
+      "end": 25.3853
+    },
+    {
+      "scene": "sh08_finish_joy_ms",
+      "text": "lại về đích nhanh hơn hẳn!",
+      "start": 25.3853,
+      "end": 26.719
+    },
+    {
+      "scene": "sh09_track_ar_burn",
+      "text": "Chạy quá sức ngay từ đầu",
+      "start": 26.939,
+      "end": 28.2183
+    },
+    {
+      "scene": "sh09_track_ar_burn",
+      "text": "sẽ đốt sạch năng lượng nhanh,",
+      "start": 28.2183,
+      "end": 29.7642
+    },
+    {
+      "scene": "sh10_na_heavy_legs_cu",
+      "text": "khiến chân nặng như chì,",
+      "start": 29.7642,
+      "end": 31.3177
+    },
+    {
+      "scene": "sh10_na_heavy_legs_cu",
+      "text": "tim đập dồn và hụt hơi rất sớm!",
+      "start": 31.3177,
+      "end": 33.3242
+    },
+    {
+      "scene": "sh11_negative_split_ar",
+      "text": "Cách của Chú Tư gọi là",
+      "start": 33.3242,
+      "end": 34.6285
+    },
+    {
+      "scene": "sh11_negative_split_ar",
+      "text": "chiến thuật tăng tốc nửa sau:",
+      "start": 34.6285,
+      "end": 36.3477
+    },
+    {
+      "scene": "sh12_kick_surge_track",
+      "text": "nửa đầu giữ bảy mươi phần trăm sức,",
+      "start": 36.3477,
+      "end": 38.04
+    },
+    {
+      "scene": "sh12_kick_surge_track",
+      "text": "rồi bứt phá mạnh ở nửa sau!",
+      "start": 38.04,
+      "end": 39.3456
+    },
+    {
+      "scene": "sh13_three_steps_lane",
+      "text": "Nhớ ba mẹo chạy bền: mở màn chậm,",
+      "start": 39.5656,
+      "end": 41.8285
+    },
+    {
+      "scene": "sh13_three_steps_lane",
+      "text": "thở đều theo từng bước chân,",
+      "start": 41.8285,
+      "end": 43.7485
+    },
+    {
+      "scene": "sh14_duo_jog_sunrise",
+      "text": "rồi bung sức ở đoạn cuối,",
+      "start": 43.7485,
+      "end": 45.385
+    },
+    {
+      "scene": "sh14_duo_jog_sunrise",
+      "text": "làm việc đường dài cũng y hệt!",
+      "start": 45.385,
+      "end": 47.3488
+    },
+    {
+      "scene": "sh15_chu_tu_laugh_cu",
+      "text": "Chú Tư cười khà khà rủ Na",
+      "start": 47.3488,
+      "end": 48.9851
+    },
+    {
+      "scene": "sh15_chu_tu_laugh_cu",
+      "text": "sáng mai chạy lại cùng nhau.",
+      "start": 48.9851,
+      "end": 50.8178
+    },
+    {
+      "scene": "sh16_lakeside_wave_end",
+      "text": "Bạn thuộc kiểu bung hết ga từ đầu",
+      "start": 50.8178,
+      "end": 52.7821
+    },
+    {
+      "scene": "sh16_lakeside_wave_end",
+      "text": "hay giữ sức chạy bền?",
+      "start": 52.7821,
+      "end": 54.0321
+    }
+  ]
+}

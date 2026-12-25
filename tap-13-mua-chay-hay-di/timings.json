@@ -1,0 +1,424 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 52.4085,
+  "total_frames_30fps": 1572,
+  "scenes": [
+    {
+      "id": "sh01_rain_split_hook",
+      "start": 0.0,
+      "end": 5.9752,
+      "duration": 5.9752,
+      "clauses": [
+        {
+          "id": "sh01_rain_split_hook_0",
+          "text": "Trời đổ mưa rào mà quên mang ô: chạy hết tốc lực hay cứ đi bộ bình tĩnh sẽ ít ướt hơn?",
+          "subs": [
+            "Trời đổ mưa rào mà quên mang ô:",
+            "chạy hết tốc lực hay cứ đi bộ bình tĩnh",
+            "sẽ ít ướt hơn?"
+          ],
+          "start": 0.0,
+          "end": 5.9752,
+          "duration": 5.9752
+        }
+      ]
+    },
+    {
+      "id": "sh02_face_splash_cu",
+      "start": 5.9752,
+      "end": 8.25,
+      "duration": 2.2748,
+      "clauses": [
+        {
+          "id": "sh02_face_splash_cu_0",
+          "text": "Chạy nhanh có bị tạt mưa nhiều hơn không?",
+          "subs": [
+            "Chạy nhanh có bị tạt mưa",
+            "nhiều hơn không?"
+          ],
+          "start": 5.9752,
+          "end": 8.03,
+          "duration": 2.0548
+        }
+      ]
+    },
+    {
+      "id": "sh03_tep_sprint_track",
+      "start": 8.25,
+      "end": 11.8327,
+      "duration": 3.5827,
+      "clauses": [
+        {
+          "id": "sh03_tep_sprint_track_0",
+          "text": "Mưa vừa trút xuống giữa phố, Tép cắm đầu chạy nước rút một mạch về mái hiên.",
+          "subs": [
+            "Mưa vừa trút xuống giữa phố,",
+            "Tép cắm đầu chạy nước rút",
+            "một mạch về mái hiên."
+          ],
+          "start": 8.25,
+          "end": 11.8327,
+          "duration": 3.5827
+        }
+      ]
+    },
+    {
+      "id": "sh04_na_stroll_ms",
+      "start": 11.8327,
+      "end": 15.2095,
+      "duration": 3.3767,
+      "clauses": [
+        {
+          "id": "sh04_na_stroll_ms_0",
+          "text": "Na lại sợ chạy nhanh bị tạt ướt mặt nên cứ thong thả bước từng bước.",
+          "subs": [
+            "Na lại sợ chạy nhanh bị tạt ướt mặt",
+            "nên cứ thong thả bước từng bước."
+          ],
+          "start": 11.8327,
+          "end": 15.2095,
+          "duration": 3.3767
+        }
+      ]
+    },
+    {
+      "id": "sh05_awning_compare_ots",
+      "start": 15.2095,
+      "end": 19.7379,
+      "duration": 4.5284,
+      "clauses": [
+        {
+          "id": "sh05_awning_compare_ots_0",
+          "text": "Vào tới chỗ Cô Sáu, ai ngờ áo Na ướt sũng nhỏ giọt, còn Tép lại khô ráo hơn hẳn!",
+          "subs": [
+            "Vào tới chỗ Cô Sáu,",
+            "ai ngờ áo Na ướt sũng nhỏ giọt,",
+            "còn Tép lại khô ráo hơn hẳn!"
+          ],
+          "start": 15.2095,
+          "end": 19.5179,
+          "duration": 4.3084
+        }
+      ]
+    },
+    {
+      "id": "sh06_front_rain_diagram",
+      "start": 19.7379,
+      "end": 25.7266,
+      "duration": 5.9887,
+      "clauses": [
+        {
+          "id": "sh06_front_rain_diagram_0",
+          "text": "Vật lý chứng minh rồi: trên cùng một quãng đường, lượng mưa tạt vào mặt trước là y hệt nhau.",
+          "subs": [
+            "Vật lý chứng minh rồi:",
+            "trên cùng một quãng đường,",
+            "lượng mưa tạt vào mặt trước là y hệt nhau."
+          ],
+          "start": 19.7379,
+          "end": 25.7266,
+          "duration": 5.9887
+        }
+      ]
+    },
+    {
+      "id": "sh07_top_rain_timer",
+      "start": 25.7266,
+      "end": 31.49,
+      "duration": 5.7634,
+      "clauses": [
+        {
+          "id": "sh07_top_rain_timer_0",
+          "text": "Nhưng lượng mưa rơi từ trên đỉnh đầu xuống lại phụ thuộc hoàn toàn vào thời gian bạn ở ngoài trời.",
+          "subs": [
+            "Nhưng lượng mưa rơi từ trên đỉnh đầu xuống",
+            "lại phụ thuộc hoàn toàn vào thời gian",
+            "bạn ở ngoài trời."
+          ],
+          "start": 25.7266,
+          "end": 31.49,
+          "duration": 5.7634
+        }
+      ]
+    },
+    {
+      "id": "sh08_walk_soaked_cu",
+      "start": 31.49,
+      "end": 36.3293,
+      "duration": 4.8393,
+      "clauses": [
+        {
+          "id": "sh08_walk_soaked_cu_0",
+          "text": "Đi bộ càng lâu, đầu và vai càng hứng trọn hàng trăm hạt mưa rơi thẳng xuống!",
+          "subs": [
+            "Đi bộ càng lâu,",
+            "đầu và vai càng hứng trọn",
+            "hàng trăm hạt mưa rơi thẳng xuống!"
+          ],
+          "start": 31.49,
+          "end": 36.1093,
+          "duration": 4.6193
+        }
+      ]
+    },
+    {
+      "id": "sh09_run_tip_action",
+      "start": 36.3293,
+      "end": 42.5373,
+      "duration": 6.208,
+      "clauses": [
+        {
+          "id": "sh09_run_tip_action_0",
+          "text": "Vì vậy khi gặp mưa bất chợt, cứ mạnh dạn chạy nhanh về chỗ trú để cắt giảm thời gian dính mưa.",
+          "subs": [
+            "Vì vậy khi gặp mưa bất chợt,",
+            "cứ mạnh dạn chạy nhanh về chỗ trú",
+            "để cắt giảm thời gian dính mưa."
+          ],
+          "start": 36.3293,
+          "end": 42.5373,
+          "duration": 6.208
+        }
+      ]
+    },
+    {
+      "id": "sh10_cosau_towels",
+      "start": 42.5373,
+      "end": 45.0827,
+      "duration": 2.5455,
+      "clauses": [
+        {
+          "id": "sh10_cosau_towels_0",
+          "text": "Cô Sáu đưa khăn khô cho cả hai,",
+          "subs": [
+            "Cô Sáu đưa khăn khô cho cả hai,"
+          ],
+          "start": 42.5373,
+          "end": 45.0827,
+          "duration": 2.5455
+        }
+      ]
+    },
+    {
+      "id": "sh11_na_laughs_cu",
+      "start": 45.0827,
+      "end": 48.2467,
+      "duration": 3.164,
+      "clauses": [
+        {
+          "id": "sh11_na_laughs_cu_0",
+          "text": "Tép cười hớn hở còn Na bật cười chịu thua.",
+          "subs": [
+            "Tép cười hớn hở",
+            "còn Na bật cười chịu thua."
+          ],
+          "start": 45.0827,
+          "end": 48.2467,
+          "duration": 3.164
+        }
+      ]
+    },
+    {
+      "id": "sh12_rain_question_end",
+      "start": 48.2467,
+      "end": 52.4085,
+      "duration": 4.1617,
+      "clauses": [
+        {
+          "id": "sh12_rain_question_end_0",
+          "text": "Bình thường gặp mưa không ô, bạn chọn chạy hay đi bộ?",
+          "subs": [
+            "Bình thường gặp mưa không ô,",
+            "bạn chọn chạy hay đi bộ?"
+          ],
+          "start": 48.2467,
+          "end": 51.9585,
+          "duration": 3.7117
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_rain_split_hook",
+      "text": "Trời đổ mưa rào mà quên mang ô:",
+      "start": 0.0,
+      "end": 2.2051
+    },
+    {
+      "scene": "sh01_rain_split_hook",
+      "text": "chạy hết tốc lực hay cứ đi bộ bình tĩnh",
+      "start": 2.2051,
+      "end": 4.9793
+    },
+    {
+      "scene": "sh01_rain_split_hook",
+      "text": "sẽ ít ướt hơn?",
+      "start": 4.9793,
+      "end": 5.9752
+    },
+    {
+      "scene": "sh02_face_splash_cu",
+      "text": "Chạy nhanh có bị tạt mưa",
+      "start": 5.9752,
+      "end": 7.2081
+    },
+    {
+      "scene": "sh02_face_splash_cu",
+      "text": "nhiều hơn không?",
+      "start": 7.2081,
+      "end": 8.03
+    },
+    {
+      "scene": "sh03_tep_sprint_track",
+      "text": "Mưa vừa trút xuống giữa phố,",
+      "start": 8.25,
+      "end": 9.6056
+    },
+    {
+      "scene": "sh03_tep_sprint_track",
+      "text": "Tép cắm đầu chạy nước rút",
+      "start": 9.6056,
+      "end": 10.816
+    },
+    {
+      "scene": "sh03_tep_sprint_track",
+      "text": "một mạch về mái hiên.",
+      "start": 10.816,
+      "end": 11.8327
+    },
+    {
+      "scene": "sh04_na_stroll_ms",
+      "text": "Na lại sợ chạy nhanh bị tạt ướt mặt",
+      "start": 11.8327,
+      "end": 13.5967
+    },
+    {
+      "scene": "sh04_na_stroll_ms",
+      "text": "nên cứ thong thả bước từng bước.",
+      "start": 13.5967,
+      "end": 15.2095
+    },
+    {
+      "scene": "sh05_awning_compare_ots",
+      "text": "Vào tới chỗ Cô Sáu,",
+      "start": 15.2095,
+      "end": 16.259
+    },
+    {
+      "scene": "sh05_awning_compare_ots",
+      "text": "ai ngờ áo Na ướt sũng nhỏ giọt,",
+      "start": 16.259,
+      "end": 17.9713
+    },
+    {
+      "scene": "sh05_awning_compare_ots",
+      "text": "còn Tép lại khô ráo hơn hẳn!",
+      "start": 17.9713,
+      "end": 19.5179
+    },
+    {
+      "scene": "sh06_front_rain_diagram",
+      "text": "Vật lý chứng minh rồi:",
+      "start": 19.7379,
+      "end": 21.2018
+    },
+    {
+      "scene": "sh06_front_rain_diagram",
+      "text": "trên cùng một quãng đường,",
+      "start": 21.2018,
+      "end": 22.9319
+    },
+    {
+      "scene": "sh06_front_rain_diagram",
+      "text": "lượng mưa tạt vào mặt trước là y hệt nhau.",
+      "start": 22.9319,
+      "end": 25.7266
+    },
+    {
+      "scene": "sh07_top_rain_timer",
+      "text": "Nhưng lượng mưa rơi từ trên đỉnh đầu xuống",
+      "start": 25.7266,
+      "end": 28.2481
+    },
+    {
+      "scene": "sh07_top_rain_timer",
+      "text": "lại phụ thuộc hoàn toàn vào thời gian",
+      "start": 28.2481,
+      "end": 30.4694
+    },
+    {
+      "scene": "sh07_top_rain_timer",
+      "text": "bạn ở ngoài trời.",
+      "start": 30.4694,
+      "end": 31.49
+    },
+    {
+      "scene": "sh08_walk_soaked_cu",
+      "text": "Đi bộ càng lâu,",
+      "start": 31.49,
+      "end": 32.4264
+    },
+    {
+      "scene": "sh08_walk_soaked_cu",
+      "text": "đầu và vai càng hứng trọn",
+      "start": 32.4264,
+      "end": 33.9869
+    },
+    {
+      "scene": "sh08_walk_soaked_cu",
+      "text": "hàng trăm hạt mưa rơi thẳng xuống!",
+      "start": 33.9869,
+      "end": 36.1093
+    },
+    {
+      "scene": "sh09_run_tip_action",
+      "text": "Vì vậy khi gặp mưa bất chợt,",
+      "start": 36.3293,
+      "end": 38.2187
+    },
+    {
+      "scene": "sh09_run_tip_action",
+      "text": "cứ mạnh dạn chạy nhanh về chỗ trú",
+      "start": 38.2187,
+      "end": 40.4455
+    },
+    {
+      "scene": "sh09_run_tip_action",
+      "text": "để cắt giảm thời gian dính mưa.",
+      "start": 40.4455,
+      "end": 42.5373
+    },
+    {
+      "scene": "sh10_cosau_towels",
+      "text": "Cô Sáu đưa khăn khô cho cả hai,",
+      "start": 42.5373,
+      "end": 45.0827
+    },
+    {
+      "scene": "sh11_na_laughs_cu",
+      "text": "Tép cười hớn hở",
+      "start": 45.0827,
+      "end": 46.2403
+    },
+    {
+      "scene": "sh11_na_laughs_cu",
+      "text": "còn Na bật cười chịu thua.",
+      "start": 46.2403,
+      "end": 48.2467
+    },
+    {
+      "scene": "sh12_rain_question_end",
+      "text": "Bình thường gặp mưa không ô,",
+      "start": 48.2467,
+      "end": 50.2454
+    },
+    {
+      "scene": "sh12_rain_question_end",
+      "text": "bạn chọn chạy hay đi bộ?",
+      "start": 50.2454,
+      "end": 51.9585
+    }
+  ]
+}

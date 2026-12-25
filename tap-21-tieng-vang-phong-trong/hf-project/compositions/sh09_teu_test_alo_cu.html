@@ -1,0 +1,126 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #cbd5e1; }
+
+    .empty-concrete-bg {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #94a3b8 0%, #cbd5e1 42%, #e2e8f0 68%, #94a3b8 69%, #64748b 100%);
+    }
+    .empty-tile-floor {
+      position: absolute; left: -240px; top: 1260px; width: 1560px; height: 740px;
+      background:
+        repeating-linear-gradient(120deg, rgba(71,85,105,0.22) 0 110px, rgba(51,65,85,0.34) 110px 114px),
+        linear-gradient(180deg, #cbd5e1 0%, #94a3b8 55%, #64748b 100%);
+      border-top: 14px solid #475569;
+    }
+    .cozy-room-bg {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #fef3c7 0%, #fde68a 58%, #f59e0b 100%);
+    }
+    .cozy-wood-floor {
+      position: absolute; left: -240px; top: 1260px; width: 1560px; height: 740px;
+      background: linear-gradient(180deg, #d97706 0%, #b45309 55%, #78350f 100%);
+      border-top: 14px solid #78350f;
+    }
+    .acoustic-dark-bg {
+      position: absolute; inset: -160px;
+      background: radial-gradient(circle at 50% 45%, #1e293b 0%, #0f172a 72%, #020617 100%);
+    }
+
+    .sh09_teu_test_alo_cu-cam { transform-origin: 540px 940px; }
+
+  </style>
+  <div id="root" data-composition-id="sh09_teu_test_alo_cu" data-width="1080" data-height="1920">
+    <div id="sh09_teu_test_alo_cu-far" class="layer"><div class="cozy-room-bg"></div></div>
+    <div id="sh09_teu_test_alo_cu-floor" class="layer sh09_teu_test_alo_cu-cam"><div class="cozy-wood-floor"></div></div>
+    <div id="sh09_teu_test_alo_cu-mid" class="layer sh09_teu_test_alo_cu-cam">
+      <video id="sh09_teu_test_alo_cu-stage" class="clip stage-vid-full" muted src="assets/clips/sh09_teu_test_alo_cu.webm" data-start="0" data-duration="7.328" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["sh09_teu_test_alo_cu"] = tl;
+  </script>
+</template>

@@ -1,0 +1,196 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #ffebd0; }
+
+    .wall-morning-kitchen {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #fff6e5 0%, #ffebd0 54%, #f5d8b0 100%);
+    }
+    .tile-backsplash {
+      position: absolute; left: -160px; top: 820px; width: 1400px; height: 420px;
+      background:
+        repeating-linear-gradient(0deg, #d7eee8 0 64px, #b4d8cf 64px 68px),
+        repeating-linear-gradient(90deg, transparent 0 116px, #b4d8cf 116px 120px);
+      background-blend-mode: multiply;
+      border-top: 8px solid #96bfb5;
+    }
+    .xray-bg {
+      position: absolute; inset: -160px;
+      background: radial-gradient(circle at 50% 45%, #3f3124 0%, #271d15 58%, #16100b 100%);
+    }
+    .kitchen-window {
+      position: absolute; right: 54px; top: 240px; width: 290px; height: 440px;
+      background: linear-gradient(180deg, #a8e2ff 0%, #fef9c3 100%);
+      border: 14px solid #fffdf7; border-radius: 18px;
+      box-shadow: 0 14px 28px rgba(120,74,25,0.16);
+      overflow: hidden;
+    }
+    .kw-curtain {
+      position: absolute; left: 0; top: 0; width: 100%; height: 74px;
+      background: repeating-linear-gradient(90deg, #f59e0b 0 32px, #fff7ed 32px 64px);
+      border-bottom: 5px solid #b45309;
+    }
+    .kw-mull-v { position: absolute; left: 50%; top: 74px; bottom: 0; width: 10px; background: #fffdf7; transform: translateX(-50%); }
+    .kw-mull-h { position: absolute; top: 58%; left: 0; width: 100%; height: 10px; background: #fffdf7; }
+    .copper-rack {
+      position: absolute; left: 66px; top: 320px; width: 420px; height: 14px;
+      background: #7c4d2e; border-radius: 8px; border: 4px solid #3f2412;
+    }
+    .copper-pan {
+      position: absolute; top: 10px; width: 112px; height: 112px; border-radius: 50%;
+      background: radial-gradient(circle at 38% 35%, #fb923c 0%, #c2410c 72%, #7c2d12 100%);
+      border: 6px solid #431407;
+    }
+    .copper-handle {
+      position: absolute; left: 50%; top: -54px; width: 12px; height: 56px;
+      background: #431407; transform: translateX(-50%);
+    }
+    .kitchen-floor {
+      position: absolute; left: -240px; top: 1240px; width: 1560px; height: 840px;
+      background: linear-gradient(180deg, #e7d1b5 0%, #d2b48e 55%, #b8966f 100%);
+      border-top: 10px solid #96724c;
+    }
+    .table-macro-surface {
+      position: absolute; left: -220px; top: 1140px; width: 1520px; height: 940px;
+      background: linear-gradient(180deg, #c68b59 0%, #a56c3c 38%, #7f4f24 100%);
+      border-top: 14px solid #582f0e;
+      box-shadow: inset 0 22px 44px rgba(255,232,190,0.34);
+    }
+    .table-macro-grain {
+      position: absolute; left: 0; width: 100%; height: 6px;
+      background: rgba(88,47,14,0.18);
+    }
+    .fg-cup-blur {
+      position: absolute; left: -80px; bottom: -90px; width: 280px; height: 320px;
+      background: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 100%);
+      border: 8px solid #64748b; border-radius: 28px 28px 80px 80px;
+      opacity: 0.85;
+    }
+    .fg-napkin {
+      position: absolute; right: -90px; bottom: -60px; width: 320px; height: 220px;
+      background: repeating-linear-gradient(45deg, #fef08a 0 24px, #fde047 24px 48px);
+      border: 6px solid #ca8a04; transform: rotate(-14deg);
+      opacity: 0.78;
+    }
+    .sun-beam-morning {
+      position: absolute; inset: -160px;
+      background: linear-gradient(138deg, rgba(255,248,210,0.0) 15%, rgba(255,243,176,0.38) 46%, rgba(255,230,140,0.14) 76%, rgba(255,255,255,0) 95%);
+    }
+    .sky-question {
+      padding: 12px 30px; border-radius: 999px;
+      background: rgba(255, 250, 232, 0.96); color: #1c1917;
+      border: 5px solid #1c1917; font-size: 32px; font-weight: 800;
+      box-shadow: 0 8px 0 rgba(28,25,23,0.85);
+    }
+
+    .sh14_teu_cheer_breakfast-cam { transform-origin: 540px 1020px; }
+
+  </style>
+  <div id="root" data-composition-id="sh14_teu_cheer_breakfast" data-width="1080" data-height="1920">
+    <div id="sh14_teu_cheer_breakfast-far" class="layer">
+      <div class="wall-morning-kitchen"></div>
+      <div class="tile-backsplash"></div>
+      <div class="copper-rack">
+        <div class="copper-pan" style="left:45px;"><div class="copper-handle"></div></div>
+        <div class="copper-pan" style="left:210px; width:96px; height:96px;"><div class="copper-handle"></div></div>
+      </div>
+      <div class="kitchen-window"><div class="kw-curtain"></div><div class="kw-mull-v"></div><div class="kw-mull-h"></div></div>
+    </div>
+    <div id="sh14_teu_cheer_breakfast-floor" class="layer sh14_teu_cheer_breakfast-cam">
+      <div class="kitchen-floor"></div>
+    </div>
+    <div id="sh14_teu_cheer_breakfast-mid" class="layer sh14_teu_cheer_breakfast-cam">
+      <video id="sh14_teu_cheer_breakfast-stage" class="clip stage-vid-full" muted src="assets/clips/sh14_teu_cheer_breakfast.webm" data-start="0" data-duration="3.580" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+    <div id="sh14_teu_cheer_breakfast-light" class="layer light-layer">
+    <div class="sun-beam-morning"></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#sh14_teu_cheer_breakfast-mid", { scale: 1.06 }, { scale: 1.0, duration: 3.580, ease: "power2.out" }, 0);
+    window.__timelines["sh14_teu_cheer_breakfast"] = tl;
+  </script>
+</template>

@@ -1,0 +1,462 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 80.3147,
+  "total_frames_30fps": 2409,
+  "scenes": [
+    {
+      "id": "sh01_beep_watch_hook",
+      "start": 0.0,
+      "end": 5.1833,
+      "duration": 5.1833,
+      "clauses": [
+        {
+          "id": "sh01_beep_watch_hook_0",
+          "text": "Bíp! Trận bóng sắp giao bóng tới nơi rồi mà hàng thanh toán số một của Tếu bỗng đứng im phăng phắc.",
+          "subs": [
+            "Bíp! Trận bóng sắp giao bóng tới nơi rồi",
+            "mà hàng thanh toán số một của Tếu",
+            "bỗng đứng im phăng phắc."
+          ],
+          "start": 0.0,
+          "end": 5.1833,
+          "duration": 5.1833
+        }
+      ]
+    },
+    {
+      "id": "sh02_lane2_moves_ots",
+      "start": 5.1833,
+      "end": 13.0131,
+      "duration": 7.8298,
+      "clauses": [
+        {
+          "id": "sh02_lane2_moves_ots_0",
+          "text": "Liếc sang hàng số hai, thấy khách vừa nhích lên hai bước, Tếu lập tức xách giỏ nhảy phắt sang. Còn Na đứng ngay sau Tếu thì cứ giữ nguyên chỗ cũ.",
+          "subs": [
+            "Liếc sang hàng số hai, thấy khách vừa nhích lên hai bước,",
+            "Tếu lập tức xách giỏ nhảy phắt sang.",
+            "Còn Na đứng ngay sau Tếu thì cứ giữ nguyên chỗ cũ."
+          ],
+          "start": 5.1833,
+          "end": 12.7931,
+          "duration": 7.6098
+        }
+      ]
+    },
+    {
+      "id": "sh03_lane2_stuck_ms",
+      "start": 13.0131,
+      "end": 20.6526,
+      "duration": 7.6394,
+      "clauses": [
+        {
+          "id": "sh03_lane2_stuck_ms_0",
+          "text": "Tếu vừa đứng yên ở hàng hai thì hàng một bỗng chạy vèo vèo, còn bác đứng trước Tếu lại lôi ra cả xấp phiếu giảm giá tìm mãi chưa xong!",
+          "subs": [
+            "Tếu vừa đứng yên ở hàng hai thì hàng một bỗng chạy vèo vèo,",
+            "còn bác đứng trước Tếu lại lôi ra cả xấp phiếu giảm giá",
+            "tìm mãi chưa xong!"
+          ],
+          "start": 13.0131,
+          "end": 20.6526,
+          "duration": 7.6394
+        }
+      ]
+    },
+    {
+      "id": "sh04_lane3_switch_ms",
+      "start": 20.6526,
+      "end": 28.1642,
+      "duration": 7.5116,
+      "clauses": [
+        {
+          "id": "sh04_lane3_switch_ms_0",
+          "text": "Sốt ruột quá, Tếu lại lách sang hàng số ba. Vừa tới nơi thì cuộn giấy in hóa đơn ở quầy ba hết sạch, nhân viên phải thay cuộn mới!",
+          "subs": [
+            "Sốt ruột quá, Tếu lại lách sang hàng số ba.",
+            "Vừa tới nơi thì cuộn giấy in hóa đơn ở quầy ba hết sạch,",
+            "nhân viên phải thay cuộn mới!"
+          ],
+          "start": 20.6526,
+          "end": 28.1642,
+          "duration": 7.5116
+        }
+      ]
+    },
+    {
+      "id": "sh05_teu_sweat_cu",
+      "start": 28.1642,
+      "end": 32.357,
+      "duration": 4.1928,
+      "clauses": [
+        {
+          "id": "sh05_teu_sweat_cu_0",
+          "text": "Tếu vò đầu bứt tai: lẽ nào cả cái siêu thị này đang rủ nhau trêu mình?",
+          "subs": [
+            "Tếu vò đầu bứt tai:",
+            "lẽ nào cả cái siêu thị này đang rủ nhau trêu mình?"
+          ],
+          "start": 28.1642,
+          "end": 32.137,
+          "duration": 3.9728
+        }
+      ]
+    },
+    {
+      "id": "sh06_three_lanes_prob",
+      "start": 32.357,
+      "end": 39.631,
+      "duration": 7.2741,
+      "clauses": [
+        {
+          "id": "sh06_three_lanes_prob_0",
+          "text": "Thật ra chẳng ai trêu Tếu cả. Khi ba hàng dài ngang nhau và tốc độ ngẫu nhiên như nhau, khả năng hàng bạn đứng nhanh nhất chỉ có một phần ba thôi.",
+          "subs": [
+            "Thật ra chẳng ai trêu Tếu cả. Khi ba hàng dài ngang nhau",
+            "và tốc độ ngẫu nhiên như nhau, khả năng hàng bạn đứng",
+            "nhanh nhất chỉ có một phần ba thôi."
+          ],
+          "start": 32.357,
+          "end": 39.631,
+          "duration": 7.2741
+        }
+      ]
+    },
+    {
+      "id": "sh07_two_thirds_faster",
+      "start": 39.631,
+      "end": 45.8226,
+      "duration": 6.1916,
+      "clauses": [
+        {
+          "id": "sh07_two_thirds_faster_0",
+          "text": "Nghĩa là tới hai phần ba thời gian, kiểu gì cũng có ít nhất một hàng bên cạnh nhích nhanh hơn hàng mình đang đứng!",
+          "subs": [
+            "Nghĩa là tới hai phần ba thời gian,",
+            "kiểu gì cũng có ít nhất một hàng bên cạnh",
+            "nhích nhanh hơn hàng mình đang đứng!"
+          ],
+          "start": 39.631,
+          "end": 45.8226,
+          "duration": 6.1916
+        }
+      ]
+    },
+    {
+      "id": "sh08_brain_bias_cu",
+      "start": 45.8226,
+      "end": 53.5219,
+      "duration": 7.6993,
+      "clauses": [
+        {
+          "id": "sh08_brain_bias_cu_0",
+          "text": "Chưa hết, lúc hàng mình chạy êm thì ta mải xếp đồ lên băng chuyền nên quên mất. Chỉ lúc đứng chờ sốt ruột, mắt ta mới dán chặt sang hàng bên cạnh.",
+          "subs": [
+            "Chưa hết, lúc hàng mình chạy êm thì ta mải xếp đồ lên băng chuyền",
+            "nên quên mất. Chỉ lúc đứng chờ sốt ruột,",
+            "mắt ta mới dán chặt sang hàng bên cạnh."
+          ],
+          "start": 45.8226,
+          "end": 53.5219,
+          "duration": 7.6993
+        }
+      ]
+    },
+    {
+      "id": "sh09_switch_cost_top",
+      "start": 53.5219,
+      "end": 59.1514,
+      "duration": 5.6296,
+      "clauses": [
+        {
+          "id": "sh09_switch_cost_top_0",
+          "text": "Mỗi lần nhảy hàng, Tếu lại tự đẩy mình về tận đuôi hàng mới, bỏ phí luôn quãng thời gian đã chờ ở hàng cũ.",
+          "subs": [
+            "Mỗi lần nhảy hàng, Tếu lại tự đẩy mình về tận đuôi hàng mới,",
+            "bỏ phí luôn quãng thời gian đã chờ ở hàng cũ."
+          ],
+          "start": 53.5219,
+          "end": 58.9314,
+          "duration": 5.4096
+        }
+      ]
+    },
+    {
+      "id": "sh10_na_pays_ms",
+      "start": 59.1514,
+      "end": 64.6467,
+      "duration": 5.4953,
+      "clauses": [
+        {
+          "id": "sh10_na_pays_ms_0",
+          "text": "Trong lúc đó, hàng số một của Na cứ túc tắc nhích từng bước một rồi tới lượt thanh toán ngon lành.",
+          "subs": [
+            "Trong lúc đó, hàng số một của Na cứ túc tắc nhích",
+            "từng bước một rồi tới lượt thanh toán ngon lành."
+          ],
+          "start": 59.1514,
+          "end": 64.6467,
+          "duration": 5.4953
+        }
+      ]
+    },
+    {
+      "id": "sh11_teu_giant_cart_ms",
+      "start": 64.6467,
+      "end": 70.9031,
+      "duration": 6.2564,
+      "clauses": [
+        {
+          "id": "sh11_teu_giant_cart_ms_0",
+          "text": "Tếu vẫn chưa bỏ cuộc, nhảy tiếp lần ba, và đứng gọn sau một chiếc xe hàng chất cao như núi!",
+          "subs": [
+            "Tếu vẫn chưa bỏ cuộc, nhảy tiếp lần ba,",
+            "và đứng gọn sau một chiếc xe hàng chất cao như núi!"
+          ],
+          "start": 64.6467,
+          "end": 70.9031,
+          "duration": 6.2564
+        }
+      ]
+    },
+    {
+      "id": "sh12_na_waves_exit",
+      "start": 70.9031,
+      "end": 74.7867,
+      "duration": 3.8836,
+      "clauses": [
+        {
+          "id": "sh12_na_waves_exit_0",
+          "text": "Ngoái đầu nhìn ra cửa, Na đã xách hai túi đồ tươi rói vẫy tay chào từ ngoài lối ra.",
+          "subs": [
+            "Ngoái đầu nhìn ra cửa, Na đã xách hai túi đồ",
+            "tươi rói vẫy tay chào từ ngoài lối ra."
+          ],
+          "start": 70.9031,
+          "end": 74.7867,
+          "duration": 3.8836
+        }
+      ]
+    },
+    {
+      "id": "sh13_teu_sigh_end",
+      "start": 74.7867,
+      "end": 80.3147,
+      "duration": 5.528,
+      "clauses": [
+        {
+          "id": "sh13_teu_sigh_end_0",
+          "text": "Tếu thở dài ôm giỏ: hóa ra ở siêu thị, càng vội nhảy hàng lại càng về sau!",
+          "subs": [
+            "Tếu thở dài ôm giỏ: hóa ra ở siêu thị,",
+            "càng vội nhảy hàng lại càng về sau!"
+          ],
+          "start": 74.7867,
+          "end": 79.8647,
+          "duration": 5.078
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_beep_watch_hook",
+      "text": "Bíp! Trận bóng sắp giao bóng tới nơi rồi",
+      "start": 0.0,
+      "end": 2.1374
+    },
+    {
+      "scene": "sh01_beep_watch_hook",
+      "text": "mà hàng thanh toán số một của Tếu",
+      "start": 2.1374,
+      "end": 3.9008
+    },
+    {
+      "scene": "sh01_beep_watch_hook",
+      "text": "bỗng đứng im phăng phắc.",
+      "start": 3.9008,
+      "end": 5.1833
+    },
+    {
+      "scene": "sh02_lane2_moves_ots",
+      "text": "Liếc sang hàng số hai, thấy khách vừa nhích lên hai bước,",
+      "start": 5.1833,
+      "end": 8.2166
+    },
+    {
+      "scene": "sh02_lane2_moves_ots",
+      "text": "Tếu lập tức xách giỏ nhảy phắt sang.",
+      "start": 8.2166,
+      "end": 10.1324
+    },
+    {
+      "scene": "sh02_lane2_moves_ots",
+      "text": "Còn Na đứng ngay sau Tếu thì cứ giữ nguyên chỗ cũ.",
+      "start": 10.1324,
+      "end": 12.7931
+    },
+    {
+      "scene": "sh03_lane2_stuck_ms",
+      "text": "Tếu vừa đứng yên ở hàng hai thì hàng một bỗng chạy vèo vèo,",
+      "start": 13.0131,
+      "end": 16.4277
+    },
+    {
+      "scene": "sh03_lane2_stuck_ms",
+      "text": "còn bác đứng trước Tếu lại lôi ra cả xấp phiếu giảm giá",
+      "start": 16.4277,
+      "end": 19.6108
+    },
+    {
+      "scene": "sh03_lane2_stuck_ms",
+      "text": "tìm mãi chưa xong!",
+      "start": 19.6108,
+      "end": 20.6526
+    },
+    {
+      "scene": "sh04_lane3_switch_ms",
+      "text": "Sốt ruột quá, Tếu lại lách sang hàng số ba.",
+      "start": 20.6526,
+      "end": 23.176
+    },
+    {
+      "scene": "sh04_lane3_switch_ms",
+      "text": "Vừa tới nơi thì cuộn giấy in hóa đơn ở quầy ba hết sạch,",
+      "start": 23.176,
+      "end": 26.4623
+    },
+    {
+      "scene": "sh04_lane3_switch_ms",
+      "text": "nhân viên phải thay cuộn mới!",
+      "start": 26.4623,
+      "end": 28.1642
+    },
+    {
+      "scene": "sh05_teu_sweat_cu",
+      "text": "Tếu vò đầu bứt tai:",
+      "start": 28.1642,
+      "end": 29.2581
+    },
+    {
+      "scene": "sh05_teu_sweat_cu",
+      "text": "lẽ nào cả cái siêu thị này đang rủ nhau trêu mình?",
+      "start": 29.2581,
+      "end": 32.137
+    },
+    {
+      "scene": "sh06_three_lanes_prob",
+      "text": "Thật ra chẳng ai trêu Tếu cả. Khi ba hàng dài ngang nhau",
+      "start": 32.357,
+      "end": 35.1858
+    },
+    {
+      "scene": "sh06_three_lanes_prob",
+      "text": "và tốc độ ngẫu nhiên như nhau, khả năng hàng bạn đứng",
+      "start": 35.1858,
+      "end": 37.863
+    },
+    {
+      "scene": "sh06_three_lanes_prob",
+      "text": "nhanh nhất chỉ có một phần ba thôi.",
+      "start": 37.863,
+      "end": 39.631
+    },
+    {
+      "scene": "sh07_two_thirds_faster",
+      "text": "Nghĩa là tới hai phần ba thời gian,",
+      "start": 39.631,
+      "end": 41.5659
+    },
+    {
+      "scene": "sh07_two_thirds_faster",
+      "text": "kiểu gì cũng có ít nhất một hàng bên cạnh",
+      "start": 41.5659,
+      "end": 43.8325
+    },
+    {
+      "scene": "sh07_two_thirds_faster",
+      "text": "nhích nhanh hơn hàng mình đang đứng!",
+      "start": 43.8325,
+      "end": 45.8226
+    },
+    {
+      "scene": "sh08_brain_bias_cu",
+      "text": "Chưa hết, lúc hàng mình chạy êm thì ta mải xếp đồ lên băng chuyền",
+      "start": 45.8226,
+      "end": 49.298
+    },
+    {
+      "scene": "sh08_brain_bias_cu",
+      "text": "nên quên mất. Chỉ lúc đứng chờ sốt ruột,",
+      "start": 49.298,
+      "end": 51.4367
+    },
+    {
+      "scene": "sh08_brain_bias_cu",
+      "text": "mắt ta mới dán chặt sang hàng bên cạnh.",
+      "start": 51.4367,
+      "end": 53.5219
+    },
+    {
+      "scene": "sh09_switch_cost_top",
+      "text": "Mỗi lần nhảy hàng, Tếu lại tự đẩy mình về tận đuôi hàng mới,",
+      "start": 53.5219,
+      "end": 56.613
+    },
+    {
+      "scene": "sh09_switch_cost_top",
+      "text": "bỏ phí luôn quãng thời gian đã chờ ở hàng cũ.",
+      "start": 56.613,
+      "end": 58.9314
+    },
+    {
+      "scene": "sh10_na_pays_ms",
+      "text": "Trong lúc đó, hàng số một của Na cứ túc tắc nhích",
+      "start": 59.1514,
+      "end": 61.9274
+    },
+    {
+      "scene": "sh10_na_pays_ms",
+      "text": "từng bước một rồi tới lượt thanh toán ngon lành.",
+      "start": 61.9274,
+      "end": 64.6467
+    },
+    {
+      "scene": "sh11_teu_giant_cart_ms",
+      "text": "Tếu vẫn chưa bỏ cuộc, nhảy tiếp lần ba,",
+      "start": 64.6467,
+      "end": 67.3578
+    },
+    {
+      "scene": "sh11_teu_giant_cart_ms",
+      "text": "và đứng gọn sau một chiếc xe hàng chất cao như núi!",
+      "start": 67.3578,
+      "end": 70.9031
+    },
+    {
+      "scene": "sh12_na_waves_exit",
+      "text": "Ngoái đầu nhìn ra cửa, Na đã xách hai túi đồ",
+      "start": 70.9031,
+      "end": 72.987
+    },
+    {
+      "scene": "sh12_na_waves_exit",
+      "text": "tươi rói vẫy tay chào từ ngoài lối ra.",
+      "start": 72.987,
+      "end": 74.7867
+    },
+    {
+      "scene": "sh13_teu_sigh_end",
+      "text": "Tếu thở dài ôm giỏ: hóa ra ở siêu thị,",
+      "start": 74.7867,
+      "end": 77.4301
+    },
+    {
+      "scene": "sh13_teu_sigh_end",
+      "text": "càng vội nhảy hàng lại càng về sau!",
+      "start": 77.4301,
+      "end": 79.8647
+    }
+  ]
+}

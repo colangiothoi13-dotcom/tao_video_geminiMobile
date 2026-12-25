@@ -1,0 +1,7 @@
+{
+  "name": "hoi-nguoi-que-antigravity",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "dependencies": { "@napi-rs/canvas": "0.1.100" }
+}

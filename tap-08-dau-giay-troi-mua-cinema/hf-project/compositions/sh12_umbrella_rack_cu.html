@@ -1,0 +1,177 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #c4d2e0; }
+
+    .wall-rain-hall {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #9fb3c8 0%, #c4d2e0 48%, #dbe4ee 100%);
+    }
+    .wall-sunbreak {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #cbd5e1 0%, #e7eef5 42%, #fef3c7 100%);
+    }
+    .hall-wainscot {
+      position: absolute; left: -240px; top: 960px; width: 1560px; height: 420px;
+      background: #8fa5ba; border-top: 8px solid #627d98;
+    }
+    .hall-wainscot-warm {
+      position: absolute; left: -240px; top: 960px; width: 1560px; height: 420px;
+      background: #cbd5c0; border-top: 8px solid #94a3b8;
+    }
+    .rain-win-big {
+      position: absolute; right: 54px; top: 270px; width: 320px; height: 500px;
+      background: linear-gradient(180deg, #2b425b 0%, #486581 100%);
+      border: 14px solid #f1f5f9; border-radius: 18px; overflow: hidden;
+      box-shadow: 0 12px 26px rgba(15,23,42,0.22);
+    }
+    .sun-win-big {
+      position: absolute; right: 54px; top: 270px; width: 320px; height: 500px;
+      background: linear-gradient(180deg, #7dd3fc 0%, #fef9c3 100%);
+      border: 14px solid #ffffff; border-radius: 18px; overflow: hidden;
+    }
+    .rain-lines {
+      position: absolute; inset: -40px;
+      background: repeating-linear-gradient(112deg, transparent 0 22px, rgba(186,230,253,0.52) 22px 26px);
+    }
+    .win-bar-v { position: absolute; left: 50%; top: 0; bottom: 0; width: 10px; background: #f1f5f9; transform: translateX(-50%); }
+    .win-bar-h { position: absolute; left: 0; right: 0; top: 52%; height: 10px; background: #f1f5f9; }
+    .hall-clock {
+      position: absolute; left: 72px; top: 295px; width: 136px; height: 136px;
+      background: #fffdf8; border: 8px solid #1e293b; border-radius: 50%;
+    }
+    .hc-h { position: absolute; left: 50%; top: 50%; width: 8px; height: 34px; background: #1e293b; transform-origin: 50% 100%; transform: translate(-50%,-100%) rotate(-35deg); border-radius: 4px; }
+    .hc-m { position: absolute; left: 50%; top: 50%; width: 6px; height: 48px; background: #e11d48; transform-origin: 50% 100%; transform: translate(-50%,-100%) rotate(55deg); border-radius: 4px; }
+    .tile-floor-hall {
+      position: absolute; left: -260px; top: 1210px; width: 1620px; height: 920px;
+      background:
+        repeating-linear-gradient(90deg, rgba(100,116,139,0.12) 0 180px, rgba(71,85,105,0.22) 180px 184px),
+        linear-gradient(180deg, #dde5ec 0%, #c8d2dc 55%, #aebac7 100%);
+      border-top: 10px solid #7d8e9e;
+    }
+    .tile-floor-top {
+      position: absolute; inset: -160px;
+      background:
+        repeating-linear-gradient(0deg, rgba(71,85,105,0.14) 0 160px, rgba(71,85,105,0.26) 160px 164px),
+        repeating-linear-gradient(90deg, rgba(71,85,105,0.12) 0 160px, rgba(71,85,105,0.24) 160px 164px),
+        #d7e0e8;
+    }
+    .rain-light {
+      position: absolute; inset: -160px;
+      background: linear-gradient(135deg, rgba(148,187,233,0.18) 0%, rgba(255,255,255,0) 60%);
+    }
+    .sun-break-ray {
+      position: absolute; inset: -160px;
+      background: linear-gradient(130deg, rgba(254,240,138,0.0) 18%, rgba(254,240,138,0.34) 48%, rgba(255,255,255,0) 78%);
+    }
+    .sky-question {
+      padding: 12px 30px; border-radius: 999px;
+      background: rgba(255, 250, 232, 0.96); color: #1c1917;
+      border: 5px solid #1c1917; font-size: 30px; font-weight: 800;
+      box-shadow: 0 8px 0 rgba(28,25,23,0.85);
+    }
+
+    .sh12_umbrella_rack_cu-cam { transform-origin: 540px 1060px; }
+
+  </style>
+  <div id="root" data-composition-id="sh12_umbrella_rack_cu" data-width="1080" data-height="1920">
+    <div id="sh12_umbrella_rack_cu-far" class="layer">
+      <div class="wall-rain-hall"></div>
+      <div class="hall-wainscot"></div>
+      <div class="hall-clock"><div class="hc-h"></div><div class="hc-m"></div></div>
+      <div class="rain-win-big"><div class="rain-lines"></div><div class="win-bar-v"></div><div class="win-bar-h"></div></div>
+    </div>
+    <div id="sh12_umbrella_rack_cu-floor" class="layer sh12_umbrella_rack_cu-cam"><div class="tile-floor-hall"></div></div>
+    <div id="sh12_umbrella_rack_cu-mid" class="layer sh12_umbrella_rack_cu-cam">
+      <video id="sh12_umbrella_rack_cu-stage" class="clip stage-vid-full" muted src="assets/clips/sh12_umbrella_rack_cu.webm" data-start="0" data-duration="3.524" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+    <div id="sh12_umbrella_rack_cu-light" class="layer light-layer">
+    <div class="rain-light"></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["sh12_umbrella_rack_cu"] = tl;
+  </script>
+</template>

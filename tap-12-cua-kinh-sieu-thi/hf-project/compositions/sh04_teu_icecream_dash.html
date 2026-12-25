@@ -1,0 +1,163 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #7dd3fc; }
+
+    .mart-sky {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #0ea5e9 0%, #7dd3fc 38%, #e0f2fe 100%);
+    }
+    .mart-canopy {
+      position: absolute; left: -120px; top: 0; width: 1320px; height: 255px;
+      background: linear-gradient(180deg, #0f766e 0%, #115e59 78%, #042f2e 100%);
+      border-bottom: 16px solid #facc15;
+      box-shadow: 0 14px 30px rgba(4,47,46,0.32);
+    }
+    .mart-sign {
+      position: absolute; left: 50%; top: 96px; transform: translateX(-50%);
+      padding: 12px 54px; border-radius: 18px;
+      background: #facc15; color: #042f2e; border: 7px solid #042f2e;
+      font-size: 46px; font-weight: 800; letter-spacing: 0.08em;
+    }
+    .mart-sidewalk {
+      position: absolute; left: -240px; top: 1315px; width: 1560px; height: 760px;
+      background:
+        repeating-linear-gradient(108deg, rgba(148,163,184,0.18) 0 140px, rgba(100,116,139,0.28) 140px 144px),
+        linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 60%, #94a3b8 100%);
+      border-top: 12px solid #475569;
+    }
+    .top-mat-floor {
+      position: absolute; inset: -160px;
+      background:
+        repeating-linear-gradient(0deg, rgba(100,116,139,0.16) 0 150px, rgba(71,85,105,0.24) 150px 154px),
+        repeating-linear-gradient(90deg, rgba(100,116,139,0.14) 0 150px, rgba(71,85,105,0.22) 150px 154px),
+        linear-gradient(180deg, #dbeafe 0%, #e2e8f0 55%, #cbd5e1 100%);
+    }
+    .interior-aisle {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #fef3c7 0%, #fffbeb 48%, #e0f2fe 100%);
+    }
+    .interior-floor {
+      position: absolute; left: -240px; top: 1325px; width: 1560px; height: 740px;
+      background: linear-gradient(180deg, #bae6fd 0%, #7dd3fc 65%, #38bdf8 100%);
+      border-top: 10px solid #0284c7;
+    }
+    .fg-cart-rail {
+      position: absolute; right: -80px; bottom: 80px; width: 280px; height: 220px;
+      border: 14px solid #dc2626; border-radius: 24px;
+      background: repeating-linear-gradient(90deg, rgba(148,163,184,0.35) 0 24px, transparent 24px 48px);
+      opacity: 0.78;
+    }
+    .mart-sun-wash {
+      position: absolute; inset: -160px;
+      background: linear-gradient(128deg, rgba(254,240,138,0) 15%, rgba(254,249,195,0.34) 48%, rgba(255,255,255,0) 78%);
+    }
+    .sky-question {
+      padding: 12px 30px; border-radius: 999px;
+      background: rgba(255, 250, 232, 0.96); color: #1c1917;
+      border: 5px solid #1c1917; font-size: 30px; font-weight: 800;
+      box-shadow: 0 8px 0 rgba(28,25,23,0.85);
+    }
+
+    .sh04_teu_icecream_dash-cam { transform-origin: 660px 1040px; }
+
+  </style>
+  <div id="root" data-composition-id="sh04_teu_icecream_dash" data-width="1080" data-height="1920">
+    <div id="sh04_teu_icecream_dash-far" class="layer">
+      <div class="mart-sky"></div>
+      <div class="mart-canopy"><div class="mart-sign">SIÊU THỊ</div></div>
+    </div>
+    <div id="sh04_teu_icecream_dash-floor" class="layer sh04_teu_icecream_dash-cam"><div class="mart-sidewalk"></div></div>
+    <div id="sh04_teu_icecream_dash-mid" class="layer sh04_teu_icecream_dash-cam">
+      <video id="sh04_teu_icecream_dash-stage" class="clip stage-vid-full" muted src="assets/clips/sh04_teu_icecream_dash.webm" data-start="0" data-duration="4.878" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+    <div id="sh04_teu_icecream_dash-light" class="layer light-layer">
+    <div class="mart-sun-wash"></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh04_teu_icecream_dash-mid", { scale: 1.0 }, { scale: 1.08, duration: 4.878, ease: "power1.in" }, 0);
+    window.__timelines["sh04_teu_icecream_dash"] = tl;
+  </script>
+</template>

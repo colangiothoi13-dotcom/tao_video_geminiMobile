@@ -1,0 +1,289 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.07x)",
+  "atempo": 1.068,
+  "total_duration": 45.1158,
+  "total_frames_30fps": 1353,
+  "scenes": [
+    {
+      "id": "sh01_tep_enters_awning_hook",
+      "start": 0.0,
+      "end": 7.8146,
+      "duration": 7.8146,
+      "clauses": [
+        {
+          "id": "sh01_tep_enters_awning_hook_0",
+          "text": "Tép vừa chạy vào hiên đã kêu mưa tạt rát cả mặt. Cô Sáu vội đưa khăn. Đúng lúc ấy, phía sau có tiếng nước chảy tong tong.",
+          "subs": [
+            "Tép vừa chạy vào hiên đã kêu mưa tạt rát cả mặt.",
+            "Cô Sáu vội đưa khăn. Đúng lúc ấy,",
+            "phía sau có tiếng nước chảy tong tong."
+          ],
+          "start": 0.0,
+          "end": 7.8146,
+          "duration": 7.8146
+        }
+      ]
+    },
+    {
+      "id": "sh02_na_arrives_dripping",
+      "start": 7.8146,
+      "end": 11.575,
+      "duration": 3.7604,
+      "clauses": [
+        {
+          "id": "sh02_na_arrives_dripping_0",
+          "text": "Là Na. Cô nàng đi bộ vì cứ tưởng đi chậm sẽ đỡ ướt.",
+          "subs": [
+            "Là Na. Cô nàng đi bộ",
+            "vì cứ tưởng đi chậm sẽ đỡ ướt."
+          ],
+          "start": 7.8146,
+          "end": 11.355,
+          "duration": 3.5404
+        }
+      ]
+    },
+    {
+      "id": "sh03_na_half_right_cu",
+      "start": 11.575,
+      "end": 14.1634,
+      "duration": 2.5884,
+      "clauses": [
+        {
+          "id": "sh03_na_half_right_cu_0",
+          "text": "Thật ra, Na đoán đúng một nửa.",
+          "subs": [
+            "Thật ra, Na đoán đúng một nửa."
+          ],
+          "start": 11.575,
+          "end": 14.1634,
+          "duration": 2.5884
+        }
+      ]
+    },
+    {
+      "id": "sh04_one_second_compare",
+      "start": 14.1634,
+      "end": 25.1987,
+      "duration": 11.0353,
+      "clauses": [
+        {
+          "id": "sh04_one_second_compare_0",
+          "text": "Thử nhìn đúng một giây thôi. Trời mưa đều, hạt rơi thẳng xuống. Trong một giây ấy, Tép lao xa hơn, nên trước ngực cũng hứng nhiều giọt hơn.",
+          "subs": [
+            "Thử nhìn đúng một giây thôi. Trời mưa đều,",
+            "hạt rơi thẳng xuống. Trong một giây ấy, Tép lao xa hơn,",
+            "nên trước ngực cũng hứng nhiều giọt hơn."
+          ],
+          "start": 14.1634,
+          "end": 24.9787,
+          "duration": 10.8153
+        }
+      ]
+    },
+    {
+      "id": "sh05_lamp_to_awning_path",
+      "start": 25.1987,
+      "end": 31.5806,
+      "duration": 6.382,
+      "clauses": [
+        {
+          "id": "sh05_lamp_to_awning_path_0",
+          "text": "Nhưng cả hai cùng đi từ cột đèn đến mái hiên. Tép đã tới nơi thì Na vẫn còn đi dưới mưa.",
+          "subs": [
+            "Nhưng cả hai cùng đi từ cột đèn đến mái hiên.",
+            "Tép đã tới nơi thì Na vẫn còn đi dưới mưa."
+          ],
+          "start": 25.1987,
+          "end": 31.5806,
+          "duration": 6.382
+        }
+      ]
+    },
+    {
+      "id": "sh06_chest_cloth_total",
+      "start": 31.5806,
+      "end": 36.3285,
+      "duration": 4.7478,
+      "clauses": [
+        {
+          "id": "sh06_chest_cloth_total_0",
+          "text": "Tính cả đoạn đường, hai miếng vải bằng nhau trước ngực hứng lượng nước gần như nhau.",
+          "subs": [
+            "Tính cả đoạn đường, hai miếng vải bằng nhau",
+            "trước ngực hứng lượng nước gần như nhau."
+          ],
+          "start": 31.5806,
+          "end": 36.3285,
+          "duration": 4.7478
+        }
+      ]
+    },
+    {
+      "id": "sh07_shoulder_rain_seconds",
+      "start": 36.3285,
+      "end": 39.6377,
+      "duration": 3.3092,
+      "clauses": [
+        {
+          "id": "sh07_shoulder_rain_seconds_0",
+          "text": "Còn trên vai Na, mưa vẫn cứ rơi thêm từng giây.",
+          "subs": [
+            "Còn trên vai Na,",
+            "mưa vẫn cứ rơi thêm từng giây."
+          ],
+          "start": 36.3285,
+          "end": 39.4177,
+          "duration": 3.0892
+        }
+      ]
+    },
+    {
+      "id": "sh08_tep_one_wipe_ms",
+      "start": 39.6377,
+      "end": 41.3837,
+      "duration": 1.746,
+      "clauses": [
+        {
+          "id": "sh08_tep_one_wipe_ms_0",
+          "text": "Tép lau mặt một cái là xong.",
+          "subs": [
+            "Tép lau mặt một cái là xong."
+          ],
+          "start": 39.6377,
+          "end": 41.3837,
+          "duration": 1.746
+        }
+      ]
+    },
+    {
+      "id": "sh09_na_wrings_towel_end",
+      "start": 41.3837,
+      "end": 45.1158,
+      "duration": 3.7321,
+      "clauses": [
+        {
+          "id": "sh09_na_wrings_towel_end_0",
+          "text": "Quay sang bên, Na đang vắt chiếc khăn lần thứ hai!",
+          "subs": [
+            "Quay sang bên,",
+            "Na đang vắt chiếc khăn lần thứ hai!"
+          ],
+          "start": 41.3837,
+          "end": 44.6658,
+          "duration": 3.2821
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_tep_enters_awning_hook",
+      "text": "Tép vừa chạy vào hiên đã kêu mưa tạt rát cả mặt.",
+      "start": 0.0,
+      "end": 3.1521
+    },
+    {
+      "scene": "sh01_tep_enters_awning_hook",
+      "text": "Cô Sáu vội đưa khăn. Đúng lúc ấy,",
+      "start": 3.1521,
+      "end": 5.3192
+    },
+    {
+      "scene": "sh01_tep_enters_awning_hook",
+      "text": "phía sau có tiếng nước chảy tong tong.",
+      "start": 5.3192,
+      "end": 7.8146
+    },
+    {
+      "scene": "sh02_na_arrives_dripping",
+      "text": "Là Na. Cô nàng đi bộ",
+      "start": 7.8146,
+      "end": 9.2308
+    },
+    {
+      "scene": "sh02_na_arrives_dripping",
+      "text": "vì cứ tưởng đi chậm sẽ đỡ ướt.",
+      "start": 9.2308,
+      "end": 11.355
+    },
+    {
+      "scene": "sh03_na_half_right_cu",
+      "text": "Thật ra, Na đoán đúng một nửa.",
+      "start": 11.575,
+      "end": 14.1634
+    },
+    {
+      "scene": "sh04_one_second_compare",
+      "text": "Thử nhìn đúng một giây thôi. Trời mưa đều,",
+      "start": 14.1634,
+      "end": 17.479
+    },
+    {
+      "scene": "sh04_one_second_compare",
+      "text": "hạt rơi thẳng xuống. Trong một giây ấy, Tép lao xa hơn,",
+      "start": 17.479,
+      "end": 21.8209
+    },
+    {
+      "scene": "sh04_one_second_compare",
+      "text": "nên trước ngực cũng hứng nhiều giọt hơn.",
+      "start": 21.8209,
+      "end": 24.9787
+    },
+    {
+      "scene": "sh05_lamp_to_awning_path",
+      "text": "Nhưng cả hai cùng đi từ cột đèn đến mái hiên.",
+      "start": 25.1987,
+      "end": 28.4997
+    },
+    {
+      "scene": "sh05_lamp_to_awning_path",
+      "text": "Tép đã tới nơi thì Na vẫn còn đi dưới mưa.",
+      "start": 28.4997,
+      "end": 31.5806
+    },
+    {
+      "scene": "sh06_chest_cloth_total",
+      "text": "Tính cả đoạn đường, hai miếng vải bằng nhau",
+      "start": 31.5806,
+      "end": 34.0404
+    },
+    {
+      "scene": "sh06_chest_cloth_total",
+      "text": "trước ngực hứng lượng nước gần như nhau.",
+      "start": 34.0404,
+      "end": 36.3285
+    },
+    {
+      "scene": "sh07_shoulder_rain_seconds",
+      "text": "Còn trên vai Na,",
+      "start": 36.3285,
+      "end": 37.403
+    },
+    {
+      "scene": "sh07_shoulder_rain_seconds",
+      "text": "mưa vẫn cứ rơi thêm từng giây.",
+      "start": 37.403,
+      "end": 39.4177
+    },
+    {
+      "scene": "sh08_tep_one_wipe_ms",
+      "text": "Tép lau mặt một cái là xong.",
+      "start": 39.6377,
+      "end": 41.3837
+    },
+    {
+      "scene": "sh09_na_wrings_towel_end",
+      "text": "Quay sang bên,",
+      "start": 41.3837,
+      "end": 42.3214
+    },
+    {
+      "scene": "sh09_na_wrings_towel_end",
+      "text": "Na đang vắt chiếc khăn lần thứ hai!",
+      "start": 42.3214,
+      "end": 44.6658
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "voice": "gTTS vi @ 1.15x (reused lossless from original EP04)",
+  "total_duration": 47.8935,
+  "total_frames_30fps": 1437,
+  "scenes": [
+    {
+      "id": "sh01_blackout_box_macro",
+      "start": 0.0,
+      "end": 3.7368,
+      "duration": 3.7368,
+      "clauses": []
+    },
+    {
+      "id": "sh02_kinh_flashlight_ots",
+      "start": 3.7368,
+      "end": 7.1679,
+      "duration": 3.4311,
+      "clauses": []
+    },
+    {
+      "id": "sh03_teu_beam_sweep",
+      "start": 7.1679,
+      "end": 11.0005,
+      "duration": 3.8326,
+      "clauses": []
+    },
+    {
+      "id": "sh04_teu_dark_cu",
+      "start": 11.0005,
+      "end": 13.6228,
+      "duration": 2.6223,
+      "clauses": []
+    },
+    {
+      "id": "sh05_na_sofa_beam",
+      "start": 13.6228,
+      "end": 16.7894,
+      "duration": 3.1666,
+      "clauses": []
+    },
+    {
+      "id": "sh06_na_book_close",
+      "start": 16.7894,
+      "end": 19.6432,
+      "duration": 2.8538,
+      "clauses": []
+    },
+    {
+      "id": "sh07_tep_beam_nervous",
+      "start": 19.6432,
+      "end": 22.8001,
+      "duration": 3.1569,
+      "clauses": []
+    },
+    {
+      "id": "sh08_tep_sweat_cu",
+      "start": 22.8001,
+      "end": 24.6727,
+      "duration": 1.8726,
+      "clauses": []
+    },
+    {
+      "id": "sh09_challenge_3panel",
+      "start": 24.6727,
+      "end": 27.0267,
+      "duration": 2.354,
+      "clauses": []
+    },
+    {
+      "id": "sh10_countdown_321",
+      "start": 27.0267,
+      "end": 30.0768,
+      "duration": 3.0501,
+      "clauses": []
+    },
+    {
+      "id": "sh11_kinh_point_tep",
+      "start": 30.0768,
+      "end": 32.854,
+      "duration": 2.7772,
+      "clauses": []
+    },
+    {
+      "id": "sh12_dryer_outlet_ecu",
+      "start": 32.854,
+      "end": 35.366,
+      "duration": 2.512,
+      "clauses": []
+    },
+    {
+      "id": "sh13_lights_on_reveal",
+      "start": 35.366,
+      "end": 38.6638,
+      "duration": 3.2978,
+      "clauses": []
+    },
+    {
+      "id": "sh14_money_bag_busted",
+      "start": 38.6638,
+      "end": 41.2971,
+      "duration": 2.6333,
+      "clauses": []
+    },
+    {
+      "id": "sh15_tep_returns_box",
+      "start": 41.2971,
+      "end": 44.8684,
+      "duration": 3.5713,
+      "clauses": []
+    },
+    {
+      "id": "sh16_warm_ending",
+      "start": 44.8684,
+      "end": 47.8935,
+      "duration": 3.0251,
+      "clauses": []
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_blackout_box_macro",
+      "text": "Cả nhà mất điện tối om,",
+      "start": 0.0,
+      "end": 1.7062
+    },
+    {
+      "scene": "sh01_blackout_box_macro",
+      "text": "hộp tiền trên bàn bỗng trống trơn.",
+      "start": 1.7062,
+      "end": 3.6968
+    },
+    {
+      "scene": "sh02_kinh_flashlight_ots",
+      "text": "Chỉ nghe vài câu khai,",
+      "start": 3.7768,
+      "end": 5.0981
+    },
+    {
+      "scene": "sh02_kinh_flashlight_ots",
+      "text": "Kính lập tức chỉ ra thủ phạm!",
+      "start": 5.0981,
+      "end": 6.9479
+    },
+    {
+      "scene": "sh03_teu_beam_sweep",
+      "text": "Đèn pin vừa rọi tới,",
+      "start": 7.1679,
+      "end": 8.7481
+    },
+    {
+      "scene": "sh03_teu_beam_sweep",
+      "text": "Tếu ngáp dài khai đang ngủ khò,",
+      "start": 8.7481,
+      "end": 10.9605
+    },
+    {
+      "scene": "sh04_teu_dark_cu",
+      "text": "cúp điện tối quá",
+      "start": 11.0405,
+      "end": 12.0993
+    },
+    {
+      "scene": "sh04_teu_dark_cu",
+      "text": "nên chẳng nghe thấy gì.",
+      "start": 12.0993,
+      "end": 13.4228
+    },
+    {
+      "scene": "sh05_na_sofa_beam",
+      "text": "Na bình tĩnh chống hông:",
+      "start": 13.6228,
+      "end": 15.044
+    },
+    {
+      "scene": "sh05_na_sofa_beam",
+      "text": "mình đang đọc sách trên ghế,",
+      "start": 15.044,
+      "end": 16.7494
+    },
+    {
+      "scene": "sh06_na_book_close",
+      "text": "tối thui nên đành gấp sách lại",
+      "start": 16.8294,
+      "end": 18.4927
+    },
+    {
+      "scene": "sh06_na_book_close",
+      "text": "ngồi chờ có điện.",
+      "start": 18.4927,
+      "end": 19.4432
+    },
+    {
+      "scene": "sh07_tep_beam_nervous",
+      "text": "Tép vội thanh minh:",
+      "start": 19.6432,
+      "end": 20.6822
+    },
+    {
+      "scene": "sh07_tep_beam_nervous",
+      "text": "lúc đó cháu đang bật máy sấy tóc,",
+      "start": 20.6822,
+      "end": 22.7601
+    },
+    {
+      "scene": "sh08_tep_sweat_cu",
+      "text": "ồn quá chẳng biết gì đâu!",
+      "start": 22.8401,
+      "end": 24.4527
+    },
+    {
+      "scene": "sh09_challenge_3panel",
+      "text": "Bạn có ba giây:",
+      "start": 24.6727,
+      "end": 25.7897
+    },
+    {
+      "scene": "sh09_challenge_3panel",
+      "text": "ai đang nói dối?",
+      "start": 25.7897,
+      "end": 26.9067
+    },
+    {
+      "scene": "sh10_countdown_321",
+      "text": "Ba,",
+      "start": 27.1467,
+      "end": 27.581
+    },
+    {
+      "scene": "sh10_countdown_321",
+      "text": "hai,",
+      "start": 28.301,
+      "end": 28.7087
+    },
+    {
+      "scene": "sh10_countdown_321",
+      "text": "một!",
+      "start": 29.4287,
+      "end": 29.7568
+    },
+    {
+      "scene": "sh11_kinh_point_tep",
+      "text": "Chính là Tép!",
+      "start": 30.0768,
+      "end": 30.8979
+    },
+    {
+      "scene": "sh11_kinh_point_tep",
+      "text": "Cả nhà đang mất điện tối om,",
+      "start": 30.8979,
+      "end": 32.814
+    },
+    {
+      "scene": "sh12_dryer_outlet_ecu",
+      "text": "lấy đâu ra điện",
+      "start": 32.894,
+      "end": 33.7868
+    },
+    {
+      "scene": "sh12_dryer_outlet_ecu",
+      "text": "mà bật máy sấy tóc chứ?",
+      "start": 33.7868,
+      "end": 35.126
+    },
+    {
+      "scene": "sh13_lights_on_reveal",
+      "text": "Vừa dứt câu,",
+      "start": 35.366,
+      "end": 36.2409
+    },
+    {
+      "scene": "sh13_lights_on_reveal",
+      "text": "đèn cả phòng bất ngờ bật sáng bừng,",
+      "start": 36.2409,
+      "end": 38.5738
+    },
+    {
+      "scene": "sh14_money_bag_busted",
+      "text": "lộ ngay túi tiền vàng",
+      "start": 38.7538,
+      "end": 40.0112
+    },
+    {
+      "scene": "sh14_money_bag_busted",
+      "text": "giấu sau lưng Tép!",
+      "start": 40.0112,
+      "end": 41.0171
+    },
+    {
+      "scene": "sh15_tep_returns_box",
+      "text": "Tép đành gãi đầu cười trừ,",
+      "start": 41.2971,
+      "end": 42.9778
+    },
+    {
+      "scene": "sh15_tep_returns_box",
+      "text": "trả lại hộp tiền lên bàn.",
+      "start": 42.9778,
+      "end": 44.6584
+    },
+    {
+      "scene": "sh16_warm_ending",
+      "text": "Bạn có đoán đúng",
+      "start": 45.0784,
+      "end": 46.0044
+    },
+    {
+      "scene": "sh16_warm_ending",
+      "text": "trước khi hết ba giây không?",
+      "start": 46.0044,
+      "end": 47.3935
+    }
+  ]
+}

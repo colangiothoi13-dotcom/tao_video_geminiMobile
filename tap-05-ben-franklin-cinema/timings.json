@@ -1,0 +1,522 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.07x)",
+  "atempo": 1.074,
+  "total_duration": 53.996,
+  "total_frames_30fps": 1620,
+  "scenes": [
+    {
+      "id": "sh01_milktea_reject_ots",
+      "start": 0.0,
+      "end": 3.1873,
+      "duration": 3.1873,
+      "clauses": [
+        {
+          "id": "sh01_milktea_reject_ots_0",
+          "text": "Tếu tặng trà sữa cả tuần mà Na vẫn né tránh,",
+          "subs": [
+            "Tếu tặng trà sữa cả tuần",
+            "mà Na vẫn né tránh,"
+          ],
+          "start": 0.0,
+          "end": 3.1873,
+          "duration": 3.1873
+        }
+      ]
+    },
+    {
+      "id": "sh02_redpen_flip_cu",
+      "start": 3.1873,
+      "end": 5.943,
+      "duration": 2.7557,
+      "clauses": [
+        {
+          "id": "sh02_redpen_flip_cu_0",
+          "text": "vừa đổi sang nhờ mượn cây bút lại thân ngay.",
+          "subs": [
+            "vừa đổi sang nhờ mượn cây bút",
+            "lại thân ngay."
+          ],
+          "start": 3.1873,
+          "end": 5.943,
+          "duration": 2.7557
+        }
+      ]
+    },
+    {
+      "id": "sh03_cafe_question_ws",
+      "start": 5.943,
+      "end": 7.2627,
+      "duration": 1.3197,
+      "clauses": [
+        {
+          "id": "sh03_cafe_question_ws_0",
+          "text": "Sao vô lý vậy?",
+          "subs": [
+            "Sao vô lý vậy?"
+          ],
+          "start": 5.943,
+          "end": 7.2627,
+          "duration": 1.3197
+        }
+      ]
+    },
+    {
+      "id": "sh04_last_week_gifts",
+      "start": 7.2627,
+      "end": 12.4438,
+      "duration": 5.1811,
+      "clauses": [
+        {
+          "id": "sh04_last_week_gifts_0",
+          "text": "Tuần trước, Tếu mua đủ thứ bánh ngọt lấy lòng,",
+          "subs": [
+            "Tuần trước, Tếu mua đủ thứ",
+            "bánh ngọt lấy lòng,"
+          ],
+          "start": 7.2627,
+          "end": 9.7705,
+          "duration": 2.5078
+        },
+        {
+          "id": "sh04_last_week_gifts_1",
+          "text": "nhưng Na càng ngại ngùng giữ khoảng cách hơn.",
+          "subs": [
+            "nhưng Na càng ngại ngùng",
+            "giữ khoảng cách hơn."
+          ],
+          "start": 9.7705,
+          "end": 12.2238,
+          "duration": 2.4533
+        }
+      ]
+    },
+    {
+      "id": "sh05_clean_table_ask",
+      "start": 12.4438,
+      "end": 15.6994,
+      "duration": 3.2556,
+      "clauses": [
+        {
+          "id": "sh05_clean_table_ask_0",
+          "text": "Hôm nay Tếu thôi tặng quà, chỉ quay sang nhờ nhỏ:",
+          "subs": [
+            "Hôm nay Tếu thôi tặng quà,",
+            "chỉ quay sang nhờ nhỏ:"
+          ],
+          "start": 12.4438,
+          "end": 15.6994,
+          "duration": 3.2556
+        }
+      ]
+    },
+    {
+      "id": "sh06_pen_request_cu",
+      "start": 15.6994,
+      "end": 18.0298,
+      "duration": 2.3305,
+      "clauses": [
+        {
+          "id": "sh06_pen_request_cu_0",
+          "text": "Na cho Tếu mượn cây bút đỏ một lát nhé!",
+          "subs": [
+            "Na cho Tếu mượn cây bút đỏ",
+            "một lát nhé!"
+          ],
+          "start": 15.6994,
+          "end": 18.0298,
+          "duration": 2.3305
+        }
+      ]
+    },
+    {
+      "id": "sh07_redpen_handoff_ecu",
+      "start": 18.0298,
+      "end": 20.66,
+      "duration": 2.6302,
+      "clauses": [
+        {
+          "id": "sh07_redpen_handoff_ecu_0",
+          "text": "Lạ kỳ thay, vừa đưa bút cho Tếu xong,",
+          "subs": [
+            "Lạ kỳ thay,",
+            "vừa đưa bút cho Tếu xong,"
+          ],
+          "start": 18.0298,
+          "end": 20.66,
+          "duration": 2.6302
+        }
+      ]
+    },
+    {
+      "id": "sh08_warm_chat_ms",
+      "start": 20.66,
+      "end": 23.3873,
+      "duration": 2.7273,
+      "clauses": [
+        {
+          "id": "sh08_warm_chat_ms_0",
+          "text": "Na bỗng cười tươi bắt chuyện rôm rả hẳn lên!",
+          "subs": [
+            "Na bỗng cười tươi",
+            "bắt chuyện rôm rả hẳn lên!"
+          ],
+          "start": 20.66,
+          "end": 23.1673,
+          "duration": 2.5073
+        }
+      ]
+    },
+    {
+      "id": "sh09_ben_franklin_cu",
+      "start": 23.3873,
+      "end": 26.8796,
+      "duration": 3.4923,
+      "clauses": [
+        {
+          "id": "sh09_ben_franklin_cu_0",
+          "text": "Đây chính là hiệu ứng Ben Franklin trong tâm lý học.",
+          "subs": [
+            "Đây chính là hiệu ứng Ben Franklin",
+            "trong tâm lý học."
+          ],
+          "start": 23.3873,
+          "end": 26.8796,
+          "duration": 3.4923
+        }
+      ]
+    },
+    {
+      "id": "sh10_gift_debt_visual",
+      "start": 26.8796,
+      "end": 30.9015,
+      "duration": 4.0219,
+      "clauses": [
+        {
+          "id": "sh10_gift_debt_visual_0",
+          "text": "Khi nhận quà từ người lạ, não sẽ thấy mắc nợ và đề phòng.",
+          "subs": [
+            "Khi nhận quà từ người lạ,",
+            "não sẽ thấy mắc nợ và đề phòng."
+          ],
+          "start": 26.8796,
+          "end": 30.9015,
+          "duration": 4.0219
+        }
+      ]
+    },
+    {
+      "id": "sh11_small_favor_flip",
+      "start": 30.9015,
+      "end": 35.1114,
+      "duration": 4.2099,
+      "clauses": [
+        {
+          "id": "sh11_small_favor_flip_0",
+          "text": "Ngược lại, khi chính mình giúp ai đó một việc nhỏ,",
+          "subs": [
+            "Ngược lại, khi chính mình",
+            "giúp ai đó một việc nhỏ,"
+          ],
+          "start": 30.9015,
+          "end": 35.1114,
+          "duration": 4.2099
+        }
+      ]
+    },
+    {
+      "id": "sh12_brain_likes_cu",
+      "start": 35.1114,
+      "end": 37.7379,
+      "duration": 2.6266,
+      "clauses": [
+        {
+          "id": "sh12_brain_likes_cu_0",
+          "text": "não tự nhủ: mình giúp họ, hẳn là mình quý họ rồi!",
+          "subs": [
+            "não tự nhủ: mình giúp họ,",
+            "hẳn là mình quý họ rồi!"
+          ],
+          "start": 35.1114,
+          "end": 37.5179,
+          "duration": 2.4066
+        }
+      ]
+    },
+    {
+      "id": "sh13_skip_big_gift",
+      "start": 37.7379,
+      "end": 41.4248,
+      "duration": 3.6868,
+      "clauses": [
+        {
+          "id": "sh13_skip_big_gift_0",
+          "text": "Muốn phá băng với người mới, đừng vội tặng quà lớn,",
+          "subs": [
+            "Muốn phá băng với người mới,",
+            "đừng vội tặng quà lớn,"
+          ],
+          "start": 37.7379,
+          "end": 41.4248,
+          "duration": 3.6868
+        }
+      ]
+    },
+    {
+      "id": "sh14_ten_sec_pen_ecu",
+      "start": 41.4248,
+      "end": 45.1023,
+      "duration": 3.6775,
+      "clauses": [
+        {
+          "id": "sh14_ten_sec_pen_ecu_0",
+          "text": "hãy nhờ họ một việc nhỏ mười giây như mượn cây bút!",
+          "subs": [
+            "hãy nhờ họ một việc nhỏ mười giây",
+            "như mượn cây bút!"
+          ],
+          "start": 41.4248,
+          "end": 45.1023,
+          "duration": 3.6775
+        }
+      ]
+    },
+    {
+      "id": "sh15_return_pen_smirk",
+      "start": 45.1023,
+      "end": 50.8094,
+      "duration": 5.7071,
+      "clauses": [
+        {
+          "id": "sh15_return_pen_smirk_0",
+          "text": "Tếu trả lại bút cười đắc ý, Na chống hông bật cười bắt bài.",
+          "subs": [
+            "Tếu trả lại bút cười đắc ý,",
+            "Na chống hông bật cười bắt bài."
+          ],
+          "start": 45.1023,
+          "end": 50.8094,
+          "duration": 5.7071
+        }
+      ]
+    },
+    {
+      "id": "sh16_cafe_duo_end",
+      "start": 50.8094,
+      "end": 53.996,
+      "duration": 3.1867,
+      "clauses": [
+        {
+          "id": "sh16_cafe_duo_end_0",
+          "text": "Bạn có muốn thử mẹo nhỏ này hôm nay không?",
+          "subs": [
+            "Bạn có muốn thử mẹo nhỏ này",
+            "hôm nay không?"
+          ],
+          "start": 50.8094,
+          "end": 53.546,
+          "duration": 2.7367
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_milktea_reject_ots",
+      "text": "Tếu tặng trà sữa cả tuần",
+      "start": 0.0,
+      "end": 1.7789
+    },
+    {
+      "scene": "sh01_milktea_reject_ots",
+      "text": "mà Na vẫn né tránh,",
+      "start": 1.7789,
+      "end": 3.1873
+    },
+    {
+      "scene": "sh02_redpen_flip_cu",
+      "text": "vừa đổi sang nhờ mượn cây bút",
+      "start": 3.1873,
+      "end": 5.0458
+    },
+    {
+      "scene": "sh02_redpen_flip_cu",
+      "text": "lại thân ngay.",
+      "start": 5.0458,
+      "end": 5.943
+    },
+    {
+      "scene": "sh03_cafe_question_ws",
+      "text": "Sao vô lý vậy?",
+      "start": 5.943,
+      "end": 7.2627
+    },
+    {
+      "scene": "sh04_last_week_gifts",
+      "text": "Tuần trước, Tếu mua đủ thứ",
+      "start": 7.2627,
+      "end": 8.7116
+    },
+    {
+      "scene": "sh04_last_week_gifts",
+      "text": "bánh ngọt lấy lòng,",
+      "start": 8.7116,
+      "end": 9.7705
+    },
+    {
+      "scene": "sh04_last_week_gifts",
+      "text": "nhưng Na càng ngại ngùng",
+      "start": 9.7705,
+      "end": 11.1086
+    },
+    {
+      "scene": "sh04_last_week_gifts",
+      "text": "giữ khoảng cách hơn.",
+      "start": 11.1086,
+      "end": 12.2238
+    },
+    {
+      "scene": "sh05_clean_table_ask",
+      "text": "Hôm nay Tếu thôi tặng quà,",
+      "start": 12.4438,
+      "end": 14.2072
+    },
+    {
+      "scene": "sh05_clean_table_ask",
+      "text": "chỉ quay sang nhờ nhỏ:",
+      "start": 14.2072,
+      "end": 15.6994
+    },
+    {
+      "scene": "sh06_pen_request_cu",
+      "text": "Na cho Tếu mượn cây bút đỏ",
+      "start": 15.6994,
+      "end": 17.2939
+    },
+    {
+      "scene": "sh06_pen_request_cu",
+      "text": "một lát nhé!",
+      "start": 17.2939,
+      "end": 18.0298
+    },
+    {
+      "scene": "sh07_redpen_handoff_ecu",
+      "text": "Lạ kỳ thay,",
+      "start": 18.0298,
+      "end": 18.8335
+    },
+    {
+      "scene": "sh07_redpen_handoff_ecu",
+      "text": "vừa đưa bút cho Tếu xong,",
+      "start": 18.8335,
+      "end": 20.66
+    },
+    {
+      "scene": "sh08_warm_chat_ms",
+      "text": "Na bỗng cười tươi",
+      "start": 20.66,
+      "end": 21.6513
+    },
+    {
+      "scene": "sh08_warm_chat_ms",
+      "text": "bắt chuyện rôm rả hẳn lên!",
+      "start": 21.6513,
+      "end": 23.1673
+    },
+    {
+      "scene": "sh09_ben_franklin_cu",
+      "text": "Đây chính là hiệu ứng Ben Franklin",
+      "start": 23.3873,
+      "end": 25.7155
+    },
+    {
+      "scene": "sh09_ben_franklin_cu",
+      "text": "trong tâm lý học.",
+      "start": 25.7155,
+      "end": 26.8796
+    },
+    {
+      "scene": "sh10_gift_debt_visual",
+      "text": "Khi nhận quà từ người lạ,",
+      "start": 26.8796,
+      "end": 28.6751
+    },
+    {
+      "scene": "sh10_gift_debt_visual",
+      "text": "não sẽ thấy mắc nợ và đề phòng.",
+      "start": 28.6751,
+      "end": 30.9015
+    },
+    {
+      "scene": "sh11_small_favor_flip",
+      "text": "Ngược lại, khi chính mình",
+      "start": 30.9015,
+      "end": 33.0494
+    },
+    {
+      "scene": "sh11_small_favor_flip",
+      "text": "giúp ai đó một việc nhỏ,",
+      "start": 33.0494,
+      "end": 35.1114
+    },
+    {
+      "scene": "sh12_brain_likes_cu",
+      "text": "não tự nhủ: mình giúp họ,",
+      "start": 35.1114,
+      "end": 36.3648
+    },
+    {
+      "scene": "sh12_brain_likes_cu",
+      "text": "hẳn là mình quý họ rồi!",
+      "start": 36.3648,
+      "end": 37.5179
+    },
+    {
+      "scene": "sh13_skip_big_gift",
+      "text": "Muốn phá băng với người mới,",
+      "start": 37.7379,
+      "end": 39.8026
+    },
+    {
+      "scene": "sh13_skip_big_gift",
+      "text": "đừng vội tặng quà lớn,",
+      "start": 39.8026,
+      "end": 41.4248
+    },
+    {
+      "scene": "sh14_ten_sec_pen_ecu",
+      "text": "hãy nhờ họ một việc nhỏ mười giây",
+      "start": 41.4248,
+      "end": 43.8519
+    },
+    {
+      "scene": "sh14_ten_sec_pen_ecu",
+      "text": "như mượn cây bút!",
+      "start": 43.8519,
+      "end": 45.1023
+    },
+    {
+      "scene": "sh15_return_pen_smirk",
+      "text": "Tếu trả lại bút cười đắc ý,",
+      "start": 45.1023,
+      "end": 47.759
+    },
+    {
+      "scene": "sh15_return_pen_smirk",
+      "text": "Na chống hông bật cười bắt bài.",
+      "start": 47.759,
+      "end": 50.8094
+    },
+    {
+      "scene": "sh16_cafe_duo_end",
+      "text": "Bạn có muốn thử mẹo nhỏ này",
+      "start": 50.8094,
+      "end": 52.6116
+    },
+    {
+      "scene": "sh16_cafe_duo_end",
+      "text": "hôm nay không?",
+      "start": 52.6116,
+      "end": 53.546
+    }
+  ]
+}

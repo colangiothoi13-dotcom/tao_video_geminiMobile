@@ -1,0 +1,359 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 59.1445,
+  "total_frames_30fps": 1774,
+  "scenes": [
+    {
+      "id": "sh01_na_worried_plant_ms",
+      "start": 0.0,
+      "end": 6.8415,
+      "duration": 6.8415,
+      "clauses": [
+        {
+          "id": "sh01_na_worried_plant_ms_0",
+          "text": "Sắp đi chơi ba ngày với lớp, Na cứ đứng tần ngần bên chậu húng quế nhỏ vì sợ về nhà cây héo mất.",
+          "subs": [
+            "Sắp đi chơi ba ngày với lớp,",
+            "Na cứ đứng tần ngần bên chậu húng quế nhỏ",
+            "vì sợ về nhà cây héo mất."
+          ],
+          "start": 0.0,
+          "end": 6.8415,
+          "duration": 6.8415
+        }
+      ]
+    },
+    {
+      "id": "sh02_chutu_turns_brick_ws",
+      "start": 6.8415,
+      "end": 13.7651,
+      "duration": 6.9236,
+      "clauses": [
+        {
+          "id": "sh02_chutu_turns_brick_ws_0",
+          "text": "Thấy vậy, Chú Tư quay sang mỉm cười, lấy một viên gạch kê cao rồi đặt cốc nước đầy ngay cạnh chậu.",
+          "subs": [
+            "Thấy vậy, Chú Tư quay sang mỉm cười,",
+            "lấy một viên gạch kê cao",
+            "rồi đặt cốc nước đầy ngay cạnh chậu."
+          ],
+          "start": 6.8415,
+          "end": 13.5451,
+          "duration": 6.7036
+        }
+      ]
+    },
+    {
+      "id": "sh03_pinch_twist_paper_cu",
+      "start": 13.7651,
+      "end": 18.3083,
+      "duration": 4.5433,
+      "clauses": [
+        {
+          "id": "sh03_pinch_twist_paper_cu_0",
+          "text": "Chú kẹp một tờ giấy ăn trắng, dùng hai tay xoắn gọn thành một dải dây dài.",
+          "subs": [
+            "Chú kẹp một tờ giấy ăn trắng,",
+            "dùng hai tay xoắn gọn",
+            "thành một dải dây dài."
+          ],
+          "start": 13.7651,
+          "end": 18.3083,
+          "duration": 4.5433
+        }
+      ]
+    },
+    {
+      "id": "sh04_place_wick_ecu",
+      "start": 18.3083,
+      "end": 23.4436,
+      "duration": 5.1352,
+      "clauses": [
+        {
+          "id": "sh04_place_wick_ecu_0",
+          "text": "Rồi chú nhúng một đầu giấy vào cốc nước, còn đầu kia đặt nhẹ xuống lớp đất trong chậu.",
+          "subs": [
+            "Rồi chú nhúng một đầu giấy vào cốc nước,",
+            "còn đầu kia đặt nhẹ",
+            "xuống lớp đất trong chậu."
+          ],
+          "start": 18.3083,
+          "end": 23.4436,
+          "duration": 5.1352
+        }
+      ]
+    },
+    {
+      "id": "sh05_na_skeptical_ots",
+      "start": 23.4436,
+      "end": 29.1823,
+      "duration": 5.7387,
+      "clauses": [
+        {
+          "id": "sh05_na_skeptical_ots_0",
+          "text": "Na nhíu mày chỉ vào dải giấy khô: đâu có máy bơm đâu, sao nước leo ngược qua miệng cốc được?",
+          "subs": [
+            "Na nhíu mày chỉ vào dải giấy khô:",
+            "đâu có máy bơm đâu,",
+            "sao nước leo ngược qua miệng cốc được?"
+          ],
+          "start": 23.4436,
+          "end": 28.9623,
+          "duration": 5.5187
+        }
+      ]
+    },
+    {
+      "id": "sh06_water_climbs_ecu",
+      "start": 29.1823,
+      "end": 34.2783,
+      "duration": 5.096,
+      "clauses": [
+        {
+          "id": "sh06_water_climbs_ecu_0",
+          "text": "Chưa kịp nói dứt câu, vệt nước đã tự bò ngược lên thành cốc, trườn sang bên kia rồi nhỏ giọt xuống đất.",
+          "subs": [
+            "Chưa kịp nói dứt câu,",
+            "vệt nước đã tự bò ngược lên thành cốc,",
+            "trườn sang bên kia rồi nhỏ giọt xuống đất."
+          ],
+          "start": 29.1823,
+          "end": 34.2783,
+          "duration": 5.096
+        }
+      ]
+    },
+    {
+      "id": "sh07_capillary_fiber_ecu",
+      "start": 34.2783,
+      "end": 42.7634,
+      "duration": 8.485,
+      "clauses": [
+        {
+          "id": "sh07_capillary_fiber_ecu_0",
+          "text": "Trong giấy ăn có hàng nghìn khe sợi siêu nhỏ hút nước leo lên nhờ hiện tượng mao dẫn; nhờ đặt cốc cao hơn chậu và dùng giấy thấm, nước cứ chảy đều nuôi rễ suốt mấy ngày.",
+          "subs": [
+            "Trong giấy ăn có hàng nghìn khe sợi siêu nhỏ",
+            "hút nước leo lên nhờ hiện tượng mao dẫn;",
+            "nhờ đặt cốc cao hơn chậu và dùng giấy thấm,",
+            "nước cứ chảy đều nuôi rễ suốt mấy ngày."
+          ],
+          "start": 34.2783,
+          "end": 42.5434,
+          "duration": 8.265
+        }
+      ]
+    },
+    {
+      "id": "sh08_three_days_later_ms",
+      "start": 42.7634,
+      "end": 51.4555,
+      "duration": 8.6921,
+      "clauses": [
+        {
+          "id": "sh08_three_days_later_ms_0",
+          "text": "Ba ngày sau, Na đeo ba-lô về tới sân: cốc nước vơi một nửa, còn chậu cây xanh mướt bật thêm lá non.",
+          "subs": [
+            "Ba ngày sau, Na đeo ba-lô về tới sân:",
+            "cốc nước vơi một nửa,",
+            "còn chậu cây xanh mướt bật thêm lá non."
+          ],
+          "start": 42.7634,
+          "end": 51.4555,
+          "duration": 8.6921
+        }
+      ]
+    },
+    {
+      "id": "sh09_chutu_laughs_end",
+      "start": 51.4555,
+      "end": 59.1445,
+      "duration": 7.689,
+      "clauses": [
+        {
+          "id": "sh09_chutu_laughs_end_0",
+          "text": "Na cười rạng rỡ quay sang cảm ơn, còn Chú Tư nhấp ngụm trà, cười rung cả vai đầy khoái chí.",
+          "subs": [
+            "Na cười rạng rỡ quay sang cảm ơn,",
+            "còn Chú Tư nhấp ngụm trà,",
+            "cười rung cả vai đầy khoái chí."
+          ],
+          "start": 51.4555,
+          "end": 58.6945,
+          "duration": 7.239
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_na_worried_plant_ms",
+      "text": "Sắp đi chơi ba ngày với lớp,",
+      "start": 0.0,
+      "end": 2.0379
+    },
+    {
+      "scene": "sh01_na_worried_plant_ms",
+      "text": "Na cứ đứng tần ngần bên chậu húng quế nhỏ",
+      "start": 2.0379,
+      "end": 5.0219
+    },
+    {
+      "scene": "sh01_na_worried_plant_ms",
+      "text": "vì sợ về nhà cây héo mất.",
+      "start": 5.0219,
+      "end": 6.8415
+    },
+    {
+      "scene": "sh02_chutu_turns_brick_ws",
+      "text": "Thấy vậy, Chú Tư quay sang mỉm cười,",
+      "start": 6.8415,
+      "end": 9.3553
+    },
+    {
+      "scene": "sh02_chutu_turns_brick_ws",
+      "text": "lấy một viên gạch kê cao",
+      "start": 9.3553,
+      "end": 11.0312
+    },
+    {
+      "scene": "sh02_chutu_turns_brick_ws",
+      "text": "rồi đặt cốc nước đầy ngay cạnh chậu.",
+      "start": 11.0312,
+      "end": 13.5451
+    },
+    {
+      "scene": "sh03_pinch_twist_paper_cu",
+      "text": "Chú kẹp một tờ giấy ăn trắng,",
+      "start": 13.7651,
+      "end": 15.595
+    },
+    {
+      "scene": "sh03_pinch_twist_paper_cu",
+      "text": "dùng hai tay xoắn gọn",
+      "start": 15.595,
+      "end": 16.9201
+    },
+    {
+      "scene": "sh03_pinch_twist_paper_cu",
+      "text": "thành một dải dây dài.",
+      "start": 16.9201,
+      "end": 18.3083
+    },
+    {
+      "scene": "sh04_place_wick_ecu",
+      "text": "Rồi chú nhúng một đầu giấy vào cốc nước,",
+      "start": 18.3083,
+      "end": 20.7537
+    },
+    {
+      "scene": "sh04_place_wick_ecu",
+      "text": "còn đầu kia đặt nhẹ",
+      "start": 20.7537,
+      "end": 21.9152
+    },
+    {
+      "scene": "sh04_place_wick_ecu",
+      "text": "xuống lớp đất trong chậu.",
+      "start": 21.9152,
+      "end": 23.4436
+    },
+    {
+      "scene": "sh05_na_skeptical_ots",
+      "text": "Na nhíu mày chỉ vào dải giấy khô:",
+      "start": 23.4436,
+      "end": 25.4671
+    },
+    {
+      "scene": "sh05_na_skeptical_ots",
+      "text": "đâu có máy bơm đâu,",
+      "start": 25.4671,
+      "end": 26.6322
+    },
+    {
+      "scene": "sh05_na_skeptical_ots",
+      "text": "sao nước leo ngược qua miệng cốc được?",
+      "start": 26.6322,
+      "end": 28.9623
+    },
+    {
+      "scene": "sh06_water_climbs_ecu",
+      "text": "Chưa kịp nói dứt câu,",
+      "start": 29.1823,
+      "end": 30.2419
+    },
+    {
+      "scene": "sh06_water_climbs_ecu",
+      "text": "vệt nước đã tự bò ngược lên thành cốc,",
+      "start": 30.2419,
+      "end": 32.1592
+    },
+    {
+      "scene": "sh06_water_climbs_ecu",
+      "text": "trườn sang bên kia rồi nhỏ giọt xuống đất.",
+      "start": 32.1592,
+      "end": 34.2783
+    },
+    {
+      "scene": "sh07_capillary_fiber_ecu",
+      "text": "Trong giấy ăn có hàng nghìn khe sợi siêu nhỏ",
+      "start": 34.2783,
+      "end": 36.4691
+    },
+    {
+      "scene": "sh07_capillary_fiber_ecu",
+      "text": "hút nước leo lên nhờ hiện tượng mao dẫn;",
+      "start": 36.4691,
+      "end": 38.4606
+    },
+    {
+      "scene": "sh07_capillary_fiber_ecu",
+      "text": "nhờ đặt cốc cao hơn chậu và dùng giấy thấm,",
+      "start": 38.4606,
+      "end": 40.6016
+    },
+    {
+      "scene": "sh07_capillary_fiber_ecu",
+      "text": "nước cứ chảy đều nuôi rễ suốt mấy ngày.",
+      "start": 40.6016,
+      "end": 42.5434
+    },
+    {
+      "scene": "sh08_three_days_later_ms",
+      "text": "Ba ngày sau, Na đeo ba-lô về tới sân:",
+      "start": 42.7634,
+      "end": 46.0789
+    },
+    {
+      "scene": "sh08_three_days_later_ms",
+      "text": "cốc nước vơi một nửa,",
+      "start": 46.0789,
+      "end": 47.9607
+    },
+    {
+      "scene": "sh08_three_days_later_ms",
+      "text": "còn chậu cây xanh mướt bật thêm lá non.",
+      "start": 47.9607,
+      "end": 51.4555
+    },
+    {
+      "scene": "sh09_chutu_laughs_end",
+      "text": "Na cười rạng rỡ quay sang cảm ơn,",
+      "start": 51.4555,
+      "end": 54.1396
+    },
+    {
+      "scene": "sh09_chutu_laughs_end",
+      "text": "còn Chú Tư nhấp ngụm trà,",
+      "start": 54.1396,
+      "end": 56.173
+    },
+    {
+      "scene": "sh09_chutu_laughs_end",
+      "text": "cười rung cả vai đầy khoái chí.",
+      "start": 56.173,
+      "end": 58.6945
+    }
+  ]
+}

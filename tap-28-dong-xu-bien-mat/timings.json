@@ -1,0 +1,276 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 56.1076,
+  "total_frames_30fps": 1683,
+  "scenes": [
+    {
+      "id": "sh01_coin_under_glass_hook",
+      "start": 0.0,
+      "end": 9.182,
+      "duration": 9.182,
+      "clauses": [
+        {
+          "id": "sh01_coin_under_glass_hook_0",
+          "text": "Tối ngồi quán góc phố, Kính đặt một đồng xu vàng dưới đáy cốc thủy tinh rỗng rồi bảo Na nhìn kỹ qua thành cốc. Rõ mồn một chẳng có gì che giấu.",
+          "subs": [
+            "Tối ngồi quán góc phố,",
+            "Kính đặt một đồng xu vàng dưới đáy cốc thủy tinh rỗng",
+            "rồi bảo Na nhìn kỹ qua thành cốc.",
+            "Rõ mồn một chẳng có gì che giấu."
+          ],
+          "start": 0.0,
+          "end": 8.962,
+          "duration": 8.962
+        }
+      ]
+    },
+    {
+      "id": "sh02_pour_water_vanish_cu",
+      "start": 9.182,
+      "end": 18.4927,
+      "duration": 9.3107,
+      "clauses": [
+        {
+          "id": "sh02_pour_water_vanish_cu_0",
+          "text": "Xong cậu cầm bình rót nước trong veo đầy lên tận miệng cốc. Đúng khoảnh khắc mực nước dâng cao, đồng xu nhìn từ bên hông bỗng tan biến không còn dấu vết!",
+          "subs": [
+            "Xong cậu cầm bình rót nước trong veo đầy lên tận miệng cốc.",
+            "Đúng khoảnh khắc mực nước dâng cao,",
+            "đồng xu nhìn từ bên hông bỗng tan biến không còn dấu vết!"
+          ],
+          "start": 9.182,
+          "end": 18.4927,
+          "duration": 9.3107
+        }
+      ]
+    },
+    {
+      "id": "sh03_na_peeks_top_pov",
+      "start": 18.4927,
+      "end": 26.6094,
+      "duration": 8.1167,
+      "clauses": [
+        {
+          "id": "sh03_na_peeks_top_pov_0",
+          "text": "Tưởng bạn làm ảo thuật giấu xu, Na nhón người cúi nhìn thẳng từ trên miệng cốc xuống: ô kìa, đồng xu vẫn nằm yên dưới đáy chưa hề xê dịch!",
+          "subs": [
+            "Tưởng bạn làm ảo thuật giấu xu,",
+            "Na nhón người cúi nhìn thẳng từ trên miệng cốc xuống:",
+            "ô kìa, đồng xu vẫn nằm yên dưới đáy chưa hề xê dịch!"
+          ],
+          "start": 18.4927,
+          "end": 26.3894,
+          "duration": 7.8967
+        }
+      ]
+    },
+    {
+      "id": "sh04_dry_light_ray_ecu",
+      "start": 26.6094,
+      "end": 34.7518,
+      "duration": 8.1424,
+      "clauses": [
+        {
+          "id": "sh04_dry_light_ray_ecu_0",
+          "text": "Sao nhìn ngang lại mất hút? Lúc cốc rỗng, tia sáng phản xạ từ đồng xu đi xuyên qua lớp không khí và thành kính mỏng tới thẳng mắt ta nên thấy rõ.",
+          "subs": [
+            "Sao nhìn ngang lại mất hút?",
+            "Lúc cốc rỗng, tia sáng phản xạ từ đồng xu đi xuyên qua lớp không khí",
+            "và thành kính mỏng tới thẳng mắt ta nên thấy rõ."
+          ],
+          "start": 26.6094,
+          "end": 34.7518,
+          "duration": 8.1424
+        }
+      ]
+    },
+    {
+      "id": "sh05_water_refract_ecu",
+      "start": 34.7518,
+      "end": 44.7421,
+      "duration": 9.9903,
+      "clauses": [
+        {
+          "id": "sh05_water_refract_ecu_0",
+          "text": "Khi có nước, tia sáng đi từ nước và kính sang không khí bị bẻ cong mạnh; tới góc nhìn nghiêng vượt quá góc tới hạn, nó phản xạ toàn phần ngược lại vào trong thay vì thoát ra mắt bạn.",
+          "subs": [
+            "Khi có nước, tia sáng đi từ nước và kính sang không khí bị bẻ cong mạnh;",
+            "tới góc nhìn nghiêng vượt quá góc tới hạn,",
+            "nó phản xạ toàn phần ngược lại vào trong thay vì thoát ra mắt bạn."
+          ],
+          "start": 34.7518,
+          "end": 44.5221,
+          "duration": 9.7703
+        }
+      ]
+    },
+    {
+      "id": "sh06_na_slides_coin_ms",
+      "start": 44.7421,
+      "end": 50.1399,
+      "duration": 5.3978,
+      "clauses": [
+        {
+          "id": "sh06_na_slides_coin_ms_0",
+          "text": "Na bật cười kéo trượt đồng xu ra khỏi đáy cốc cho chắc ăn, kiểm tra mặt sau chiếc cốc chẳng có mảnh giấy hay lớp sơn nào.",
+          "subs": [
+            "Na bật cười kéo trượt đồng xu ra khỏi đáy cốc cho chắc ăn,",
+            "kiểm tra mặt sau chiếc cốc chẳng có mảnh giấy hay lớp sơn nào."
+          ],
+          "start": 44.7421,
+          "end": 50.1399,
+          "duration": 5.3978
+        }
+      ]
+    },
+    {
+      "id": "sh07_trick_cosau_end",
+      "start": 50.1399,
+      "end": 56.1076,
+      "duration": 5.9677,
+      "clauses": [
+        {
+          "id": "sh07_trick_cosau_end_0",
+          "text": "Vừa lúc Cô Sáu bưng đĩa bánh đi ngang, Na hí hửng úp chiếc cốc trở lại, mời cô cùng chơi trò đồng xu biết tàng hình!",
+          "subs": [
+            "Vừa lúc Cô Sáu bưng đĩa bánh đi ngang,",
+            "Na hí hửng úp chiếc cốc trở lại,",
+            "mời cô cùng chơi trò đồng xu biết tàng hình!"
+          ],
+          "start": 50.1399,
+          "end": 55.6576,
+          "duration": 5.5177
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_coin_under_glass_hook",
+      "text": "Tối ngồi quán góc phố,",
+      "start": 0.0,
+      "end": 1.4083
+    },
+    {
+      "scene": "sh01_coin_under_glass_hook",
+      "text": "Kính đặt một đồng xu vàng dưới đáy cốc thủy tinh rỗng",
+      "start": 1.4083,
+      "end": 4.8011
+    },
+    {
+      "scene": "sh01_coin_under_glass_hook",
+      "text": "rồi bảo Na nhìn kỹ qua thành cốc.",
+      "start": 4.8011,
+      "end": 6.9135
+    },
+    {
+      "scene": "sh01_coin_under_glass_hook",
+      "text": "Rõ mồn một chẳng có gì che giấu.",
+      "start": 6.9135,
+      "end": 8.962
+    },
+    {
+      "scene": "sh02_pour_water_vanish_cu",
+      "text": "Xong cậu cầm bình rót nước trong veo đầy lên tận miệng cốc.",
+      "start": 9.182,
+      "end": 12.82
+    },
+    {
+      "scene": "sh02_pour_water_vanish_cu",
+      "text": "Đúng khoảnh khắc mực nước dâng cao,",
+      "start": 12.82,
+      "end": 14.9781
+    },
+    {
+      "scene": "sh02_pour_water_vanish_cu",
+      "text": "đồng xu nhìn từ bên hông bỗng tan biến không còn dấu vết!",
+      "start": 14.9781,
+      "end": 18.4927
+    },
+    {
+      "scene": "sh03_na_peeks_top_pov",
+      "text": "Tưởng bạn làm ảo thuật giấu xu,",
+      "start": 18.4927,
+      "end": 20.2927
+    },
+    {
+      "scene": "sh03_na_peeks_top_pov",
+      "text": "Na nhón người cúi nhìn thẳng từ trên miệng cốc xuống:",
+      "start": 20.2927,
+      "end": 23.3701
+    },
+    {
+      "scene": "sh03_na_peeks_top_pov",
+      "text": "ô kìa, đồng xu vẫn nằm yên dưới đáy chưa hề xê dịch!",
+      "start": 23.3701,
+      "end": 26.3894
+    },
+    {
+      "scene": "sh04_dry_light_ray_ecu",
+      "text": "Sao nhìn ngang lại mất hút?",
+      "start": 26.6094,
+      "end": 28.1468
+    },
+    {
+      "scene": "sh04_dry_light_ray_ecu",
+      "text": "Lúc cốc rỗng, tia sáng phản xạ từ đồng xu đi xuyên qua lớp không khí",
+      "start": 28.1468,
+      "end": 32.0187
+    },
+    {
+      "scene": "sh04_dry_light_ray_ecu",
+      "text": "và thành kính mỏng tới thẳng mắt ta nên thấy rõ.",
+      "start": 32.0187,
+      "end": 34.7518
+    },
+    {
+      "scene": "sh05_water_refract_ecu",
+      "text": "Khi có nước, tia sáng đi từ nước và kính sang không khí bị bẻ cong mạnh;",
+      "start": 34.7518,
+      "end": 38.6599
+    },
+    {
+      "scene": "sh05_water_refract_ecu",
+      "text": "tới góc nhìn nghiêng vượt quá góc tới hạn,",
+      "start": 38.6599,
+      "end": 40.9396
+    },
+    {
+      "scene": "sh05_water_refract_ecu",
+      "text": "nó phản xạ toàn phần ngược lại vào trong thay vì thoát ra mắt bạn.",
+      "start": 40.9396,
+      "end": 44.5221
+    },
+    {
+      "scene": "sh06_na_slides_coin_ms",
+      "text": "Na bật cười kéo trượt đồng xu ra khỏi đáy cốc cho chắc ăn,",
+      "start": 44.7421,
+      "end": 47.351
+    },
+    {
+      "scene": "sh06_na_slides_coin_ms",
+      "text": "kiểm tra mặt sau chiếc cốc chẳng có mảnh giấy hay lớp sơn nào.",
+      "start": 47.351,
+      "end": 50.1399
+    },
+    {
+      "scene": "sh07_trick_cosau_end",
+      "text": "Vừa lúc Cô Sáu bưng đĩa bánh đi ngang,",
+      "start": 50.1399,
+      "end": 51.9791
+    },
+    {
+      "scene": "sh07_trick_cosau_end",
+      "text": "Na hí hửng úp chiếc cốc trở lại,",
+      "start": 51.9791,
+      "end": 53.528
+    },
+    {
+      "scene": "sh07_trick_cosau_end",
+      "text": "mời cô cùng chơi trò đồng xu biết tàng hình!",
+      "start": 53.528,
+      "end": 55.6576
+    }
+  ]
+}

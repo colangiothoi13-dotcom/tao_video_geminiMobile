@@ -1,0 +1,131 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #fef3c7; }
+
+    .kitchen-tile-bg {
+      position: absolute; inset: -160px;
+      background:
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.28) 0 3px, transparent 3px 96px),
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.28) 0 3px, transparent 3px 96px),
+        linear-gradient(180deg, #fef3c7 0%, #fde68a 58%, #f59e0b 100%);
+    }
+    .morning-sunbeam {
+      position: absolute; left: 420px; top: -80px; width: 760px; height: 920px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.52) 0%, rgba(255,255,255,0) 72%);
+      transform: skewX(-18deg);
+    }
+    .wood-counter {
+      position: absolute; left: -240px; top: 1210px; width: 1560px; height: 780px;
+      background:
+        repeating-linear-gradient(90deg, rgba(120,53,15,0.12) 0 6px, transparent 6px 140px),
+        linear-gradient(180deg, #d97706 0%, #b45309 36%, #78350f 100%);
+      border-top: 16px solid #78350f;
+    }
+    .fg-fridge-edge {
+      position: absolute; left: -30px; top: 0; width: 110px; height: 1920px;
+      background: linear-gradient(90deg, #cbd5e1 0%, #f1f5f9 65%, #94a3b8 100%);
+      border-right: 8px solid #64748b;
+      box-shadow: 24px 0 42px rgba(15,23,42,0.28);
+    }
+    .thermal-dark-bg {
+      position: absolute; inset: -160px;
+      background: radial-gradient(circle at 50% 44%, #27272a 0%, #18181b 70%, #09090b 100%);
+    }
+
+    .sh06_sugar_melt_ecu-cam { transform-origin: 540px 960px; }
+
+  </style>
+  <div id="root" data-composition-id="sh06_sugar_melt_ecu" data-width="1080" data-height="1920">
+    <div id="sh06_sugar_melt_ecu-far" class="layer"><div class="thermal-dark-bg"></div></div>
+    <div id="sh06_sugar_melt_ecu-floor" class="layer sh06_sugar_melt_ecu-cam"></div>
+    <div id="sh06_sugar_melt_ecu-mid" class="layer sh06_sugar_melt_ecu-cam">
+      <video id="sh06_sugar_melt_ecu-stage" class="clip stage-vid-full" muted src="assets/clips/sh06_sugar_melt_ecu.webm" data-start="0" data-duration="7.996" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    window.__timelines["sh06_sugar_melt_ecu"] = tl;
+  </script>
+</template>

@@ -1,0 +1,122 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #38bdf8; }
+
+    .mart-sky {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #38bdf8 0%, #bae6fd 38%, #f8fafc 64%, #cbd5e1 100%);
+    }
+    .mart-canopy {
+      position: absolute; left: -120px; top: 185px; width: 1320px; height: 180px;
+      background: linear-gradient(180deg, #0d9488 0%, #0f766e 100%);
+      border-bottom: 18px solid #facc15;
+      box-shadow: 0 18px 36px rgba(15,23,42,0.22);
+    }
+    .mart-walkway {
+      position: absolute; left: -240px; top: 1310px; width: 1560px; height: 700px;
+      background:
+        repeating-linear-gradient(120deg, rgba(100,116,139,0.16) 0 120px, rgba(71,85,105,0.26) 120px 124px),
+        linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 55%, #94a3b8 100%);
+      border-top: 12px solid #475569;
+    }
+
+    .sh08_kinh_follows_grope_end-cam { transform-origin: 540px 1040px; }
+
+  </style>
+  <div id="root" data-composition-id="sh08_kinh_follows_grope_end" data-width="1080" data-height="1920">
+    <div id="sh08_kinh_follows_grope_end-far" class="layer">
+      <div class="mart-sky"></div>
+      <div class="mart-canopy"></div>
+    </div>
+    <div id="sh08_kinh_follows_grope_end-floor" class="layer sh08_kinh_follows_grope_end-cam"><div class="mart-walkway"></div></div>
+    <div id="sh08_kinh_follows_grope_end-mid" class="layer sh08_kinh_follows_grope_end-cam">
+      <video id="sh08_kinh_follows_grope_end-stage" class="clip stage-vid-full" muted src="assets/clips/sh08_kinh_follows_grope_end.webm" data-start="0" data-duration="4.093" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh08_kinh_follows_grope_end-mid", { scale: 1.04 }, { scale: 1.0, duration: 4.093, ease: "power2.out" }, 0);
+    window.__timelines["sh08_kinh_follows_grope_end"] = tl;
+  </script>
+</template>

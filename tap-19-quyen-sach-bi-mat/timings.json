@@ -1,0 +1,376 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 67.4854,
+  "total_frames_30fps": 2025,
+  "scenes": [
+    {
+      "id": "sh01_notebook_clue_hook",
+      "start": 0.0,
+      "end": 9.4303,
+      "duration": 9.4303,
+      "clauses": [
+        {
+          "id": "sh01_notebook_clue_hook_0",
+          "text": "Cạch! Chú Tư vừa quay lại phòng trà đã khựng ngay: cuốn sổ công thức nấu phở bị đặt ngược gáy, mép trang còn thò ra một góc lá phong đỏ.",
+          "subs": [
+            "Cạch! Chú Tư vừa quay lại phòng trà đã khựng ngay:",
+            "cuốn sổ công thức nấu phở bị đặt ngược gáy,",
+            "mép trang còn thò ra một góc lá phong đỏ."
+          ],
+          "start": 0.0,
+          "end": 9.4303,
+          "duration": 9.4303
+        }
+      ]
+    },
+    {
+      "id": "sh02_two_suspects_ws",
+      "start": 9.4303,
+      "end": 16.6054,
+      "duration": 7.1751,
+      "clauses": [
+        {
+          "id": "sh02_two_suspects_ws_0",
+          "text": "Trong phòng chỉ có hai người: Tếu đang cầm cốc nước cam đứng ngay cạnh bàn, còn Kính thì ngồi góc ghế lau kính.",
+          "subs": [
+            "Trong phòng chỉ có hai người:",
+            "Tếu đang cầm cốc nước cam đứng ngay cạnh bàn,",
+            "còn Kính thì ngồi góc ghế lau kính."
+          ],
+          "start": 9.4303,
+          "end": 16.3854,
+          "duration": 6.9551
+        }
+      ]
+    },
+    {
+      "id": "sh03_balcony_wind_ms",
+      "start": 16.6054,
+      "end": 24.3207,
+      "duration": 7.7153,
+      "clauses": [
+        {
+          "id": "sh03_balcony_wind_ms_0",
+          "text": "Ngoài ban công, gió thu đang thổi từng đợt lá phong đỏ rơi đầy sàn gạch. Trong nhà thì cửa kính chắn kín, chẳng có chiếc lá nào bay tới tận bàn trà.",
+          "subs": [
+            "Ngoài ban công, gió thu đang thổi từng đợt lá phong đỏ",
+            "rơi đầy sàn gạch. Trong nhà thì cửa kính chắn kín,",
+            "chẳng có chiếc lá nào bay tới tận bàn trà."
+          ],
+          "start": 16.6054,
+          "end": 24.3207,
+          "duration": 7.7153
+        }
+      ]
+    },
+    {
+      "id": "sh04_teu_alibi_cu",
+      "start": 24.3207,
+      "end": 29.3428,
+      "duration": 5.0221,
+      "clauses": [
+        {
+          "id": "sh04_teu_alibi_cu_0",
+          "text": "Tếu vội xua tay thanh minh: nãy giờ cậu chỉ ở trong bếp rót nước cam, chẳng hề bước ra hiên.",
+          "subs": [
+            "Tếu vội xua tay thanh minh:",
+            "nãy giờ cậu chỉ ở trong bếp rót nước cam,",
+            "chẳng hề bước ra hiên."
+          ],
+          "start": 24.3207,
+          "end": 29.3428,
+          "duration": 5.0221
+        }
+      ]
+    },
+    {
+      "id": "sh05_na_inspect_ots",
+      "start": 29.3428,
+      "end": 35.4093,
+      "duration": 6.0664,
+      "clauses": [
+        {
+          "id": "sh05_na_inspect_ots_0",
+          "text": "Na không hỏi thêm câu nào. Cô nàng chỉ thong thả đi một vòng, liếc kỹ từ đôi tay Tếu sang tận vạt áo Kính.",
+          "subs": [
+            "Na không hỏi thêm câu nào.",
+            "Cô nàng chỉ thong thả đi một vòng,",
+            "liếc kỹ từ đôi tay Tếu sang tận vạt áo Kính."
+          ],
+          "start": 29.3428,
+          "end": 35.1893,
+          "duration": 5.8464
+        }
+      ]
+    },
+    {
+      "id": "sh06_sleeve_leaf_ecu",
+      "start": 35.4093,
+      "end": 43.4289,
+      "duration": 8.0196,
+      "clauses": [
+        {
+          "id": "sh06_sleeve_leaf_ecu_0",
+          "text": "Áo trắng của Tếu sạch bong. Nhưng trên tay áo xanh của Kính lại dính đúng một mảnh lá phong đỏ khô hệt như chiếc lá kẹt trong cuốn sổ!",
+          "subs": [
+            "Áo trắng của Tếu sạch bong. Nhưng trên tay áo xanh",
+            "của Kính lại dính đúng một mảnh lá phong đỏ khô",
+            "hệt như chiếc lá kẹt trong cuốn sổ!"
+          ],
+          "start": 35.4093,
+          "end": 43.4289,
+          "duration": 8.0196
+        }
+      ]
+    },
+    {
+      "id": "sh07_kinh_blush_cu",
+      "start": 43.4289,
+      "end": 47.8339,
+      "duration": 4.405,
+      "clauses": [
+        {
+          "id": "sh07_kinh_blush_cu_0",
+          "text": "Kính khựng tay lau kính, cúi xuống nhìn tay áo mình rồi đỏ bừng cả tai.",
+          "subs": [
+            "Kính khựng tay lau kính,",
+            "cúi xuống nhìn tay áo mình rồi đỏ bừng cả tai."
+          ],
+          "start": 43.4289,
+          "end": 47.8339,
+          "duration": 4.405
+        }
+      ]
+    },
+    {
+      "id": "sh08_kinh_confess_ms",
+      "start": 47.8339,
+      "end": 56.0367,
+      "duration": 8.2028,
+      "clauses": [
+        {
+          "id": "sh08_kinh_confess_ms_0",
+          "text": "Hóa ra cậu vừa từ ngoài ban công vào, thấy sổ để mở nên tò mò lật xem Chú Tư nêm gia vị gì mà nồi phở thơm nức cả xóm.",
+          "subs": [
+            "Hóa ra cậu vừa từ ngoài ban công vào,",
+            "thấy sổ để mở nên tò mò lật xem Chú Tư nêm",
+            "gia vị gì mà nồi phở thơm nức cả xóm."
+          ],
+          "start": 47.8339,
+          "end": 55.8167,
+          "duration": 7.9828
+        }
+      ]
+    },
+    {
+      "id": "sh09_chutu_laugh_ms",
+      "start": 56.0367,
+      "end": 61.6464,
+      "duration": 5.6097,
+      "clauses": [
+        {
+          "id": "sh09_chutu_laugh_ms_0",
+          "text": "Nghe vậy, Chú Tư bật cười rung cả vai. Chú cầm cuốn sổ lật ngay trang nước dùng đặt trước mặt Kính.",
+          "subs": [
+            "Nghe vậy, Chú Tư bật cười rung cả vai.",
+            "Chú cầm cuốn sổ lật ngay trang nước dùng",
+            "đặt trước mặt Kính."
+          ],
+          "start": 56.0367,
+          "end": 61.6464,
+          "duration": 5.6097
+        }
+      ]
+    },
+    {
+      "id": "sh10_tea_room_end",
+      "start": 61.6464,
+      "end": 67.4854,
+      "duration": 5.839,
+      "clauses": [
+        {
+          "id": "sh10_tea_room_end_0",
+          "text": "Bí quyết gì đâu, muốn học thì cứ hỏi thẳng, lần sau đừng để lá mùa thu tố cáo nữa nhé!",
+          "subs": [
+            "Bí quyết gì đâu, muốn học thì cứ hỏi thẳng,",
+            "lần sau đừng để lá mùa thu tố cáo nữa nhé!"
+          ],
+          "start": 61.6464,
+          "end": 67.0354,
+          "duration": 5.389
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_notebook_clue_hook",
+      "text": "Cạch! Chú Tư vừa quay lại phòng trà đã khựng ngay:",
+      "start": 0.0,
+      "end": 3.5188
+    },
+    {
+      "scene": "sh01_notebook_clue_hook",
+      "text": "cuốn sổ công thức nấu phở bị đặt ngược gáy,",
+      "start": 3.5188,
+      "end": 6.5449
+    },
+    {
+      "scene": "sh01_notebook_clue_hook",
+      "text": "mép trang còn thò ra một góc lá phong đỏ.",
+      "start": 6.5449,
+      "end": 9.4303
+    },
+    {
+      "scene": "sh02_two_suspects_ws",
+      "text": "Trong phòng chỉ có hai người:",
+      "start": 9.4303,
+      "end": 11.2807
+    },
+    {
+      "scene": "sh02_two_suspects_ws",
+      "text": "Tếu đang cầm cốc nước cam đứng ngay cạnh bàn,",
+      "start": 11.2807,
+      "end": 14.1521
+    },
+    {
+      "scene": "sh02_two_suspects_ws",
+      "text": "còn Kính thì ngồi góc ghế lau kính.",
+      "start": 14.1521,
+      "end": 16.3854
+    },
+    {
+      "scene": "sh03_balcony_wind_ms",
+      "text": "Ngoài ban công, gió thu đang thổi từng đợt lá phong đỏ",
+      "start": 16.6054,
+      "end": 19.459
+    },
+    {
+      "scene": "sh03_balcony_wind_ms",
+      "text": "rơi đầy sàn gạch. Trong nhà thì cửa kính chắn kín,",
+      "start": 19.459,
+      "end": 22.1012
+    },
+    {
+      "scene": "sh03_balcony_wind_ms",
+      "text": "chẳng có chiếc lá nào bay tới tận bàn trà.",
+      "start": 22.1012,
+      "end": 24.3207
+    },
+    {
+      "scene": "sh04_teu_alibi_cu",
+      "text": "Tếu vội xua tay thanh minh:",
+      "start": 24.3207,
+      "end": 25.8273
+    },
+    {
+      "scene": "sh04_teu_alibi_cu",
+      "text": "nãy giờ cậu chỉ ở trong bếp rót nước cam,",
+      "start": 25.8273,
+      "end": 28.1152
+    },
+    {
+      "scene": "sh04_teu_alibi_cu",
+      "text": "chẳng hề bước ra hiên.",
+      "start": 28.1152,
+      "end": 29.3428
+    },
+    {
+      "scene": "sh05_na_inspect_ots",
+      "text": "Na không hỏi thêm câu nào.",
+      "start": 29.3428,
+      "end": 30.8044
+    },
+    {
+      "scene": "sh05_na_inspect_ots",
+      "text": "Cô nàng chỉ thong thả đi một vòng,",
+      "start": 30.8044,
+      "end": 32.7158
+    },
+    {
+      "scene": "sh05_na_inspect_ots",
+      "text": "liếc kỹ từ đôi tay Tếu sang tận vạt áo Kính.",
+      "start": 32.7158,
+      "end": 35.1893
+    },
+    {
+      "scene": "sh06_sleeve_leaf_ecu",
+      "text": "Áo trắng của Tếu sạch bong. Nhưng trên tay áo xanh",
+      "start": 35.4093,
+      "end": 38.447
+    },
+    {
+      "scene": "sh06_sleeve_leaf_ecu",
+      "text": "của Kính lại dính đúng một mảnh lá phong đỏ khô",
+      "start": 38.447,
+      "end": 41.3025
+    },
+    {
+      "scene": "sh06_sleeve_leaf_ecu",
+      "text": "hệt như chiếc lá kẹt trong cuốn sổ!",
+      "start": 41.3025,
+      "end": 43.4289
+    },
+    {
+      "scene": "sh07_kinh_blush_cu",
+      "text": "Kính khựng tay lau kính,",
+      "start": 43.4289,
+      "end": 44.9392
+    },
+    {
+      "scene": "sh07_kinh_blush_cu",
+      "text": "cúi xuống nhìn tay áo mình rồi đỏ bừng cả tai.",
+      "start": 44.9392,
+      "end": 47.8339
+    },
+    {
+      "scene": "sh08_kinh_confess_ms",
+      "text": "Hóa ra cậu vừa từ ngoài ban công vào,",
+      "start": 47.8339,
+      "end": 50.3802
+    },
+    {
+      "scene": "sh08_kinh_confess_ms",
+      "text": "thấy sổ để mở nên tò mò lật xem Chú Tư nêm",
+      "start": 50.3802,
+      "end": 53.2705
+    },
+    {
+      "scene": "sh08_kinh_confess_ms",
+      "text": "gia vị gì mà nồi phở thơm nức cả xóm.",
+      "start": 53.2705,
+      "end": 55.8167
+    },
+    {
+      "scene": "sh09_chutu_laugh_ms",
+      "text": "Nghe vậy, Chú Tư bật cười rung cả vai.",
+      "start": 56.0367,
+      "end": 58.2343
+    },
+    {
+      "scene": "sh09_chutu_laugh_ms",
+      "text": "Chú cầm cuốn sổ lật ngay trang nước dùng",
+      "start": 58.2343,
+      "end": 60.5476
+    },
+    {
+      "scene": "sh09_chutu_laugh_ms",
+      "text": "đặt trước mặt Kính.",
+      "start": 60.5476,
+      "end": 61.6464
+    },
+    {
+      "scene": "sh10_tea_room_end",
+      "text": "Bí quyết gì đâu, muốn học thì cứ hỏi thẳng,",
+      "start": 61.6464,
+      "end": 64.3726
+    },
+    {
+      "scene": "sh10_tea_room_end",
+      "text": "lần sau đừng để lá mùa thu tố cáo nữa nhé!",
+      "start": 64.3726,
+      "end": 67.0354
+    }
+  ]
+}

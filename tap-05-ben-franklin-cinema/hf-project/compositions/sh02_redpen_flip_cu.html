@@ -1,0 +1,157 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "BeVietnamPro";
+      src: url("assets/fonts/BeVietnamPro-ExtraBold.ttf") format("truetype");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "BeVietnamPro", sans-serif;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .stage-vid {
+      position: absolute;
+      left: 0;
+      top: 440px;
+      width: 1080px;
+      height: 1200px;
+    }
+    .stage-vid-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .fg-layer { z-index: 20; }
+    .light-layer { z-index: 25; mix-blend-mode: soft-light; }
+    .badge-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .callout-badge {
+      position: relative;
+      padding: 13px 30px;
+      background: #ffde4d;
+      color: #161412;
+      border: 6px solid #161412;
+      border-radius: 999px;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 9px 0 #161412;
+      white-space: nowrap;
+    }
+    .flashback-pill {
+      position: absolute;
+      left: 112px;
+      top: 222px;
+      padding: 10px 24px;
+      background: #1e293b;
+      color: #ffde4d;
+      border: 5px solid #ffde4d;
+      border-radius: 999px;
+      font-size: 28px;
+      font-weight: 800;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+    }
+    .q-mark {
+      position: absolute;
+      left: 500px;
+      top: 455px;
+      font-size: 130px;
+      font-weight: 800;
+      color: #ffde4d;
+      -webkit-text-stroke: 8px #161412;
+      text-shadow: 0 10px 0 #161412;
+      opacity: 0;
+    }
+
+    #root { background: #d4ead8; }
+
+    .wall-cafe {
+      position: absolute; inset: -160px;
+      background: linear-gradient(180deg, #b8d8be 0%, #d4ead8 52%, #e6f2e8 100%);
+    }
+    .cafe-wainscot {
+      position: absolute; left: -240px; top: 960px; width: 1560px; height: 420px;
+      background: #c8a27a; border-top: 8px solid #8c6239;
+    }
+    .cafe-arch-win {
+      position: absolute; right: 56px; top: 220px; width: 320px; height: 520px;
+      background: linear-gradient(180deg, #bae6fd 0%, #fef3c7 100%);
+      border: 14px solid #fffdf7; border-radius: 160px 160px 16px 16px;
+      box-shadow: 0 14px 28px rgba(74,50,24,0.16);
+    }
+    .cafe-shelf {
+      position: absolute; left: 56px; top: 340px; width: 340px; height: 18px;
+      background: #7c4d2e; border-radius: 6px; border: 4px solid #3f2412;
+    }
+    .cafe-book { position: absolute; bottom: 18px; width: 32px; height: 84px; border: 3px solid #1f2937; border-radius: 4px; }
+    .cafe-floor {
+      position: absolute; left: -260px; top: 1210px; width: 1620px; height: 920px;
+      background: linear-gradient(180deg, #e7d1b5 0%, #d2b48e 55%, #b8966f 100%);
+      border-top: 10px solid #96724c;
+    }
+    .cafe-table-macro {
+      position: absolute; left: -240px; top: 1125px; width: 1560px; height: 960px;
+      background: linear-gradient(180deg, #c68b59 0%, #a56c3c 42%, #7f4f24 100%);
+      border-top: 14px solid #4a2a12;
+    }
+    .fg-plant-leaf {
+      position: absolute; left: -110px; bottom: -40px; width: 280px; height: 260px;
+      border-radius: 50%; background: radial-gradient(circle at 40% 40%, #4d7c0f 0%, #1a2e05 100%);
+      opacity: 0.72;
+    }
+    .cafe-sun {
+      position: absolute; inset: -160px;
+      background: linear-gradient(135deg, rgba(254,240,138,0.0) 15%, rgba(254,243,199,0.40) 48%, rgba(255,255,255,0) 78%);
+    }
+    .sky-question {
+      padding: 12px 30px; border-radius: 999px;
+      background: rgba(255, 250, 232, 0.96); color: #1c1917;
+      border: 5px solid #1c1917; font-size: 32px; font-weight: 800;
+      box-shadow: 0 8px 0 rgba(28,25,23,0.85);
+    }
+
+    .sh02_redpen_flip_cu-cam { transform-origin: 540px 1060px; }
+
+  </style>
+  <div id="root" data-composition-id="sh02_redpen_flip_cu" data-width="1080" data-height="1920">
+    <div id="sh02_redpen_flip_cu-far" class="layer">
+      <div class="wall-cafe"></div>
+      <div class="cafe-arch-win"></div>
+      <div class="cafe-shelf">
+        <div class="cafe-book" style="left:28px; background:#ef4444;"></div>
+        <div class="cafe-book" style="left:66px; height:72px; background:#3b82f6;"></div>
+        <div class="cafe-book" style="left:104px; height:94px; background:#f59e0b;"></div>
+      </div>
+    </div>
+    <div id="sh02_redpen_flip_cu-floor" class="layer sh02_redpen_flip_cu-cam"><div class="cafe-table-macro"></div></div>
+    <div id="sh02_redpen_flip_cu-mid" class="layer sh02_redpen_flip_cu-cam">
+      <video id="sh02_redpen_flip_cu-stage" class="clip stage-vid-full" muted src="assets/clips/sh02_redpen_flip_cu.webm" data-start="0" data-duration="2.756" data-hf-media-start-basis="local" data-track-index="0"></video>
+    </div>
+    <div id="sh02_redpen_flip_cu-light" class="layer light-layer">
+    <div class="cafe-sun"></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sh02_redpen_flip_cu-mid", { scale: 1.0 }, { scale: 1.08, duration: 2.756, ease: "power2.out" }, 0);
+    window.__timelines["sh02_redpen_flip_cu"] = tl;
+  </script>
+</template>

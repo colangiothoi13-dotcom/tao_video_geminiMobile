@@ -1,0 +1,324 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 53.7812,
+  "total_frames_30fps": 1613,
+  "scenes": [
+    {
+      "id": "sh01_train_curve_hook",
+      "start": 0.0,
+      "end": 6.0662,
+      "duration": 6.0662,
+      "clauses": [
+        {
+          "id": "sh01_train_curve_hook_0",
+          "text": "Đứng trên sân ga, Tép nghển cổ nhìn buồng lái đoàn tàu vừa lượn qua khúc cua dài: chẳng có cái vô-lăng nào cả!",
+          "subs": [
+            "Đứng trên sân ga, Tép nghển cổ nhìn buồng lái đoàn tàu",
+            "vừa lượn qua khúc cua dài:",
+            "chẳng có cái vô-lăng nào cả!"
+          ],
+          "start": 0.0,
+          "end": 6.0662,
+          "duration": 6.0662
+        }
+      ]
+    },
+    {
+      "id": "sh02_station_platform_ws",
+      "start": 6.0662,
+      "end": 11.3671,
+      "duration": 5.3009,
+      "clauses": [
+        {
+          "id": "sh02_station_platform_ws_0",
+          "text": "Đoàn tàu vẫn rẽ êm ru chẳng hề trật đường ray. Tép quay sang kéo áo Kính định nhờ giải thích.",
+          "subs": [
+            "Đoàn tàu vẫn rẽ êm ru chẳng hề trật đường ray.",
+            "Tép quay sang kéo áo Kính định nhờ giải thích."
+          ],
+          "start": 6.0662,
+          "end": 11.1471,
+          "duration": 5.0809
+        }
+      ]
+    },
+    {
+      "id": "sh03_two_cups_tape_cu",
+      "start": 11.3671,
+      "end": 18.2293,
+      "duration": 6.8622,
+      "clauses": [
+        {
+          "id": "sh03_two_cups_tape_cu_0",
+          "text": "Kính chẳng giảng suông mà rút ngay hai chiếc cốc giấy, dán chặt hai đáy vào nhau trên ghế ga rồi đẩy nhẹ lăn tới.",
+          "subs": [
+            "Kính chẳng giảng suông mà rút ngay hai chiếc cốc giấy,",
+            "dán chặt hai đáy vào nhau trên ghế ga",
+            "rồi đẩy nhẹ lăn tới."
+          ],
+          "start": 11.3671,
+          "end": 18.2293,
+          "duration": 6.8622
+        }
+      ]
+    },
+    {
+      "id": "sh04_cups_curve_self",
+      "start": 18.2293,
+      "end": 23.154,
+      "duration": 4.9247,
+      "clauses": [
+        {
+          "id": "sh04_cups_curve_self_0",
+          "text": "Mỗi lần lăn lệch sang một bên, cặp cốc giấy tự bẻ hướng quay ngược trở vào giữa mặt ghế!",
+          "subs": [
+            "Mỗi lần lăn lệch sang một bên,",
+            "cặp cốc giấy tự bẻ hướng quay ngược trở vào giữa mặt ghế!"
+          ],
+          "start": 18.2293,
+          "end": 22.934,
+          "duration": 4.7047
+        }
+      ]
+    },
+    {
+      "id": "sh05_conical_wheel_reveal",
+      "start": 23.154,
+      "end": 28.3014,
+      "duration": 5.1475,
+      "clauses": [
+        {
+          "id": "sh05_conical_wheel_reveal_0",
+          "text": "Bánh xe tàu hỏa thật cũng hơi vát hình nón y như hai chiếc cốc đó: mặt trong rộng hơn mặt ngoài một chút.",
+          "subs": [
+            "Bánh xe tàu hỏa thật cũng hơi vát hình nón y như hai chiếc cốc đó:",
+            "mặt trong rộng hơn mặt ngoài một chút."
+          ],
+          "start": 23.154,
+          "end": 28.3014,
+          "duration": 5.1475
+        }
+      ]
+    },
+    {
+      "id": "sh06_curve_shift_ecu",
+      "start": 28.3014,
+      "end": 35.98,
+      "duration": 7.6786,
+      "clauses": [
+        {
+          "id": "sh06_curve_shift_ecu_0",
+          "text": "Khi vào cua, trục bánh hơi trượt ra phía ngoài. Lúc này bánh ngoài chạm ray bằng vòng lớn hơn, nên đi được quãng đường dài hơn cùng một vòng quay.",
+          "subs": [
+            "Khi vào cua, trục bánh hơi trượt ra phía ngoài.",
+            "Lúc này bánh ngoài chạm ray bằng vòng lớn hơn,",
+            "nên đi được quãng đường dài hơn cùng một vòng quay."
+          ],
+          "start": 28.3014,
+          "end": 35.98,
+          "duration": 7.6786
+        }
+      ]
+    },
+    {
+      "id": "sh07_flange_safety_ecu",
+      "start": 35.98,
+      "end": 41.9967,
+      "duration": 6.0167,
+      "clauses": [
+        {
+          "id": "sh07_flange_safety_ecu_0",
+          "text": "Còn gờ thép bên trong chủ yếu giữ an toàn khi cua gấp, chứ chính độ vát hình nón mới giúp tàu tự ôm cua mượt mà.",
+          "subs": [
+            "Còn gờ thép bên trong chủ yếu giữ an toàn khi cua gấp,",
+            "chứ chính độ vát hình nón mới giúp tàu tự ôm cua mượt mà."
+          ],
+          "start": 35.98,
+          "end": 41.7767,
+          "duration": 5.7967
+        }
+      ]
+    },
+    {
+      "id": "sh08_tep_amazed_cu",
+      "start": 41.9967,
+      "end": 47.9388,
+      "duration": 5.9421,
+      "clauses": [
+        {
+          "id": "sh08_tep_amazed_cu_0",
+          "text": "Tép bật ngón tay cái trầm trồ, rồi lại ấn nhẹ cặp cốc giấy lăn đi lăn lại dọc mặt ghế chẳng biết chán.",
+          "subs": [
+            "Tép bật ngón tay cái trầm trồ,",
+            "rồi lại ấn nhẹ cặp cốc giấy lăn đi lăn lại",
+            "dọc mặt ghế chẳng biết chán."
+          ],
+          "start": 41.9967,
+          "end": 47.9388,
+          "duration": 5.9421
+        }
+      ]
+    },
+    {
+      "id": "sh09_station_wave_end",
+      "start": 47.9388,
+      "end": 53.7812,
+      "duration": 5.8423,
+      "clauses": [
+        {
+          "id": "sh09_station_wave_end_0",
+          "text": "Tiếng còi tàu vang lên phía xa, Kính đẩy gọng kính cười tủm tỉm nhìn hai chiếc cốc tự quay đầu về tay Tép.",
+          "subs": [
+            "Tiếng còi tàu vang lên phía xa,",
+            "Kính đẩy gọng kính cười tủm tỉm",
+            "nhìn hai chiếc cốc tự quay đầu về tay Tép."
+          ],
+          "start": 47.9388,
+          "end": 53.3312,
+          "duration": 5.3923
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_train_curve_hook",
+      "text": "Đứng trên sân ga, Tép nghển cổ nhìn buồng lái đoàn tàu",
+      "start": 0.0,
+      "end": 3.0331
+    },
+    {
+      "scene": "sh01_train_curve_hook",
+      "text": "vừa lượn qua khúc cua dài:",
+      "start": 3.0331,
+      "end": 4.4935
+    },
+    {
+      "scene": "sh01_train_curve_hook",
+      "text": "chẳng có cái vô-lăng nào cả!",
+      "start": 4.4935,
+      "end": 6.0662
+    },
+    {
+      "scene": "sh02_station_platform_ws",
+      "text": "Đoàn tàu vẫn rẽ êm ru chẳng hề trật đường ray.",
+      "start": 6.0662,
+      "end": 8.6066
+    },
+    {
+      "scene": "sh02_station_platform_ws",
+      "text": "Tép quay sang kéo áo Kính định nhờ giải thích.",
+      "start": 8.6066,
+      "end": 11.1471
+    },
+    {
+      "scene": "sh03_two_cups_tape_cu",
+      "text": "Kính chẳng giảng suông mà rút ngay hai chiếc cốc giấy,",
+      "start": 11.3671,
+      "end": 14.7055
+    },
+    {
+      "scene": "sh03_two_cups_tape_cu",
+      "text": "dán chặt hai đáy vào nhau trên ghế ga",
+      "start": 14.7055,
+      "end": 16.9929
+    },
+    {
+      "scene": "sh03_two_cups_tape_cu",
+      "text": "rồi đẩy nhẹ lăn tới.",
+      "start": 16.9929,
+      "end": 18.2293
+    },
+    {
+      "scene": "sh04_cups_curve_self",
+      "text": "Mỗi lần lăn lệch sang một bên,",
+      "start": 18.2293,
+      "end": 19.8516
+    },
+    {
+      "scene": "sh04_cups_curve_self",
+      "text": "cặp cốc giấy tự bẻ hướng quay ngược trở vào giữa mặt ghế!",
+      "start": 19.8516,
+      "end": 22.934
+    },
+    {
+      "scene": "sh05_conical_wheel_reveal",
+      "text": "Bánh xe tàu hỏa thật cũng hơi vát hình nón y như hai chiếc cốc đó:",
+      "start": 23.154,
+      "end": 26.4206
+    },
+    {
+      "scene": "sh05_conical_wheel_reveal",
+      "text": "mặt trong rộng hơn mặt ngoài một chút.",
+      "start": 26.4206,
+      "end": 28.3014
+    },
+    {
+      "scene": "sh06_curve_shift_ecu",
+      "text": "Khi vào cua, trục bánh hơi trượt ra phía ngoài.",
+      "start": 28.3014,
+      "end": 30.8076
+    },
+    {
+      "scene": "sh06_curve_shift_ecu",
+      "text": "Lúc này bánh ngoài chạm ray bằng vòng lớn hơn,",
+      "start": 30.8076,
+      "end": 33.2605
+    },
+    {
+      "scene": "sh06_curve_shift_ecu",
+      "text": "nên đi được quãng đường dài hơn cùng một vòng quay.",
+      "start": 33.2605,
+      "end": 35.98
+    },
+    {
+      "scene": "sh07_flange_safety_ecu",
+      "text": "Còn gờ thép bên trong chủ yếu giữ an toàn khi cua gấp,",
+      "start": 35.98,
+      "end": 38.8
+    },
+    {
+      "scene": "sh07_flange_safety_ecu",
+      "text": "chứ chính độ vát hình nón mới giúp tàu tự ôm cua mượt mà.",
+      "start": 38.8,
+      "end": 41.7767
+    },
+    {
+      "scene": "sh08_tep_amazed_cu",
+      "text": "Tép bật ngón tay cái trầm trồ,",
+      "start": 41.9967,
+      "end": 43.7794
+    },
+    {
+      "scene": "sh08_tep_amazed_cu",
+      "text": "rồi lại ấn nhẹ cặp cốc giấy lăn đi lăn lại",
+      "start": 43.7794,
+      "end": 46.275
+    },
+    {
+      "scene": "sh08_tep_amazed_cu",
+      "text": "dọc mặt ghế chẳng biết chán.",
+      "start": 46.275,
+      "end": 47.9388
+    },
+    {
+      "scene": "sh09_station_wave_end",
+      "text": "Tiếng còi tàu vang lên phía xa,",
+      "start": 47.9388,
+      "end": 49.5462
+    },
+    {
+      "scene": "sh09_station_wave_end",
+      "text": "Kính đẩy gọng kính cười tủm tỉm",
+      "start": 49.5462,
+      "end": 51.1535
+    },
+    {
+      "scene": "sh09_station_wave_end",
+      "text": "nhìn hai chiếc cốc tự quay đầu về tay Tép.",
+      "start": 51.1535,
+      "end": 53.3312
+    }
+  ]
+}

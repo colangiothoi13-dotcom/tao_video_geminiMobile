@@ -1,0 +1,355 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 65.4272,
+  "total_frames_30fps": 1963,
+  "scenes": [
+    {
+      "id": "sh01_alo_echo_hook",
+      "start": 0.0,
+      "end": 7.6043,
+      "duration": 7.6043,
+      "clauses": [
+        {
+          "id": "sh01_alo_echo_hook_0",
+          "text": "A-lô! Tép ơi! Tếu vừa gọi một câu giữa phòng trọ mới của bạn thì cả căn phòng rền vang lên như có người đang nhại lại!",
+          "subs": [
+            "A-lô! Tép ơi! Tếu vừa gọi một câu giữa phòng trọ mới",
+            "của bạn thì cả căn phòng rền vang lên",
+            "như có người đang nhại lại!"
+          ],
+          "start": 0.0,
+          "end": 7.6043,
+          "duration": 7.6043
+        }
+      ]
+    },
+    {
+      "id": "sh02_teu_looks_around",
+      "start": 7.6043,
+      "end": 13.642,
+      "duration": 6.0377,
+      "clauses": [
+        {
+          "id": "sh02_teu_looks_around_0",
+          "text": "Tếu giật nảy người, ngó sau mấy thùng các-tông rồi ngó ra ban công mà chẳng thấy bóng ai.",
+          "subs": [
+            "Tếu giật nảy người, ngó sau mấy thùng các-tông",
+            "rồi ngó ra ban công mà chẳng thấy bóng ai."
+          ],
+          "start": 7.6043,
+          "end": 13.422,
+          "duration": 5.8177
+        }
+      ]
+    },
+    {
+      "id": "sh03_tep_kinh_enter",
+      "start": 13.642,
+      "end": 19.7509,
+      "duration": 6.1088,
+      "clauses": [
+        {
+          "id": "sh03_tep_kinh_enter_0",
+          "text": "Lúc này Tép và Kính mới khiêng tấm thảm cuộn tròn cùng rèm cửa bước vào, thấy Tếu đứng ngơ ngác liền bật cười.",
+          "subs": [
+            "Lúc này Tép và Kính mới khiêng tấm thảm cuộn tròn",
+            "cùng rèm cửa bước vào, thấy Tếu đứng ngơ ngác liền bật cười."
+          ],
+          "start": 13.642,
+          "end": 19.7509,
+          "duration": 6.1088
+        }
+      ]
+    },
+    {
+      "id": "sh04_hard_walls_bounce",
+      "start": 19.7509,
+      "end": 27.4177,
+      "duration": 7.6669,
+      "clauses": [
+        {
+          "id": "sh04_hard_walls_bounce_0",
+          "text": "Trong phòng trống toàn tường trơn với sàn gạch cứng, sóng âm phát ra không có gì cản lại nên cứ đập vào tường rồi bật qua bật lại liên tục.",
+          "subs": [
+            "Trong phòng trống toàn tường trơn với sàn gạch cứng,",
+            "sóng âm phát ra không có gì cản lại nên cứ đập vào tường",
+            "rồi bật qua bật lại liên tục."
+          ],
+          "start": 19.7509,
+          "end": 27.4177,
+          "duration": 7.6669
+        }
+      ]
+    },
+    {
+      "id": "sh05_echo_overlap_ecu",
+      "start": 27.4177,
+      "end": 33.2887,
+      "duration": 5.8709,
+      "clauses": [
+        {
+          "id": "sh05_echo_overlap_ecu_0",
+          "text": "Các đợt âm phản xạ ấy chồng lên nhau trong phòng kín khiến chỉ một câu nói bình thường nghe cũng vang ầm ĩ.",
+          "subs": [
+            "Các đợt âm phản xạ ấy chồng lên nhau trong phòng kín",
+            "khiến chỉ một câu nói bình thường nghe cũng vang ầm ĩ."
+          ],
+          "start": 27.4177,
+          "end": 33.0687,
+          "duration": 5.6509
+        }
+      ]
+    },
+    {
+      "id": "sh06_rug_curtain_setup",
+      "start": 33.2887,
+      "end": 40.0877,
+      "duration": 6.799,
+      "clauses": [
+        {
+          "id": "sh06_rug_curtain_setup_0",
+          "text": "Cả ba bắt đầu trải tấm thảm dày xuống sàn, treo rèm vải lên cửa sổ rồi đặt chiếc ghế nệm êm ái vào sát tường.",
+          "subs": [
+            "Cả ba bắt đầu trải tấm thảm dày xuống sàn,",
+            "treo rèm vải lên cửa sổ rồi đặt chiếc ghế nệm êm ái",
+            "vào sát tường."
+          ],
+          "start": 33.2887,
+          "end": 40.0877,
+          "duration": 6.799
+        }
+      ]
+    },
+    {
+      "id": "sh07_soft_absorb_ecu",
+      "start": 40.0877,
+      "end": 47.687,
+      "duration": 7.5993,
+      "clauses": [
+        {
+          "id": "sh07_soft_absorb_ecu_0",
+          "text": "Những món đồ mềm xốp như vải rèm, thảm và nệm giữ lại phần lớn năng lượng sóng âm, không cho nó nảy loạn xạ khắp phòng nữa.",
+          "subs": [
+            "Những món đồ mềm xốp như vải rèm, thảm và nệm",
+            "giữ lại phần lớn năng lượng sóng âm,",
+            "không cho nó nảy loạn xạ khắp phòng nữa."
+          ],
+          "start": 40.0877,
+          "end": 47.687,
+          "duration": 7.5993
+        }
+      ]
+    },
+    {
+      "id": "sh08_room_calm_ms",
+      "start": 47.687,
+      "end": 51.9702,
+      "duration": 4.2833,
+      "clauses": [
+        {
+          "id": "sh08_room_calm_ms_0",
+          "text": "Chỉ vài phút sau, cả căn phòng đã trở nên ấm cúng và êm ru hẳn đi.",
+          "subs": [
+            "Chỉ vài phút sau, cả căn phòng đã trở nên",
+            "ấm cúng và êm ru hẳn đi."
+          ],
+          "start": 47.687,
+          "end": 51.7502,
+          "duration": 4.0633
+        }
+      ]
+    },
+    {
+      "id": "sh09_teu_test_alo_cu",
+      "start": 51.9702,
+      "end": 59.2982,
+      "duration": 7.328,
+      "clauses": [
+        {
+          "id": "sh09_teu_test_alo_cu_0",
+          "text": "Không tin lắm, Tếu hít hơi thật sâu rồi hét to: A-lô! Nhưng lần này tiếng rơi gọn trong phòng, chẳng còn chút vang nào.",
+          "subs": [
+            "Không tin lắm, Tếu hít hơi thật sâu rồi hét to: A-lô!",
+            "Nhưng lần này tiếng rơi gọn trong phòng,",
+            "chẳng còn chút vang nào."
+          ],
+          "start": 51.9702,
+          "end": 59.2982,
+          "duration": 7.328
+        }
+      ]
+    },
+    {
+      "id": "sh10_friends_laugh_end",
+      "start": 59.2982,
+      "end": 65.4272,
+      "duration": 6.129,
+      "clauses": [
+        {
+          "id": "sh10_friends_laugh_end_0",
+          "text": "Tếu tẽn tò gãi đầu, còn Tép với Kính chỉ biết phì cười nhìn ông bạn vừa hết hồn vì chính giọng mình!",
+          "subs": [
+            "Tếu tẽn tò gãi đầu, còn Tép với Kính chỉ biết phì cười",
+            "nhìn ông bạn vừa hết hồn vì chính giọng mình!"
+          ],
+          "start": 59.2982,
+          "end": 64.9772,
+          "duration": 5.679
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_alo_echo_hook",
+      "text": "A-lô! Tép ơi! Tếu vừa gọi một câu giữa phòng trọ mới",
+      "start": 0.0,
+      "end": 3.4088
+    },
+    {
+      "scene": "sh01_alo_echo_hook",
+      "text": "của bạn thì cả căn phòng rền vang lên",
+      "start": 3.4088,
+      "end": 5.8343
+    },
+    {
+      "scene": "sh01_alo_echo_hook",
+      "text": "như có người đang nhại lại!",
+      "start": 5.8343,
+      "end": 7.6043
+    },
+    {
+      "scene": "sh02_teu_looks_around",
+      "text": "Tếu giật nảy người, ngó sau mấy thùng các-tông",
+      "start": 7.6043,
+      "end": 10.6454
+    },
+    {
+      "scene": "sh02_teu_looks_around",
+      "text": "rồi ngó ra ban công mà chẳng thấy bóng ai.",
+      "start": 10.6454,
+      "end": 13.422
+    },
+    {
+      "scene": "sh03_tep_kinh_enter",
+      "text": "Lúc này Tép và Kính mới khiêng tấm thảm cuộn tròn",
+      "start": 13.642,
+      "end": 16.3882
+    },
+    {
+      "scene": "sh03_tep_kinh_enter",
+      "text": "cùng rèm cửa bước vào, thấy Tếu đứng ngơ ngác liền bật cười.",
+      "start": 16.3882,
+      "end": 19.7509
+    },
+    {
+      "scene": "sh04_hard_walls_bounce",
+      "text": "Trong phòng trống toàn tường trơn với sàn gạch cứng,",
+      "start": 19.7509,
+      "end": 22.6609
+    },
+    {
+      "scene": "sh04_hard_walls_bounce",
+      "text": "sóng âm phát ra không có gì cản lại nên cứ đập vào tường",
+      "start": 22.6609,
+      "end": 25.7948
+    },
+    {
+      "scene": "sh04_hard_walls_bounce",
+      "text": "rồi bật qua bật lại liên tục.",
+      "start": 25.7948,
+      "end": 27.4177
+    },
+    {
+      "scene": "sh05_echo_overlap_ecu",
+      "text": "Các đợt âm phản xạ ấy chồng lên nhau trong phòng kín",
+      "start": 27.4177,
+      "end": 30.1899
+    },
+    {
+      "scene": "sh05_echo_overlap_ecu",
+      "text": "khiến chỉ một câu nói bình thường nghe cũng vang ầm ĩ.",
+      "start": 30.1899,
+      "end": 33.0687
+    },
+    {
+      "scene": "sh06_rug_curtain_setup",
+      "text": "Cả ba bắt đầu trải tấm thảm dày xuống sàn,",
+      "start": 33.2887,
+      "end": 35.9574
+    },
+    {
+      "scene": "sh06_rug_curtain_setup",
+      "text": "treo rèm vải lên cửa sổ rồi đặt chiếc ghế nệm êm ái",
+      "start": 35.9574,
+      "end": 39.1981
+    },
+    {
+      "scene": "sh06_rug_curtain_setup",
+      "text": "vào sát tường.",
+      "start": 39.1981,
+      "end": 40.0877
+    },
+    {
+      "scene": "sh07_soft_absorb_ecu",
+      "text": "Những món đồ mềm xốp như vải rèm, thảm và nệm",
+      "start": 40.0877,
+      "end": 42.9138
+    },
+    {
+      "scene": "sh07_soft_absorb_ecu",
+      "text": "giữ lại phần lớn năng lượng sóng âm,",
+      "start": 42.9138,
+      "end": 45.1748
+    },
+    {
+      "scene": "sh07_soft_absorb_ecu",
+      "text": "không cho nó nảy loạn xạ khắp phòng nữa.",
+      "start": 45.1748,
+      "end": 47.687
+    },
+    {
+      "scene": "sh08_room_calm_ms",
+      "text": "Chỉ vài phút sau, cả căn phòng đã trở nên",
+      "start": 47.687,
+      "end": 50.25
+    },
+    {
+      "scene": "sh08_room_calm_ms",
+      "text": "ấm cúng và êm ru hẳn đi.",
+      "start": 50.25,
+      "end": 51.7502
+    },
+    {
+      "scene": "sh09_teu_test_alo_cu",
+      "text": "Không tin lắm, Tếu hít hơi thật sâu rồi hét to: A-lô!",
+      "start": 51.9702,
+      "end": 55.2898
+    },
+    {
+      "scene": "sh09_teu_test_alo_cu",
+      "text": "Nhưng lần này tiếng rơi gọn trong phòng,",
+      "start": 55.2898,
+      "end": 57.795
+    },
+    {
+      "scene": "sh09_teu_test_alo_cu",
+      "text": "chẳng còn chút vang nào.",
+      "start": 57.795,
+      "end": 59.2982
+    },
+    {
+      "scene": "sh10_friends_laugh_end",
+      "text": "Tếu tẽn tò gãi đầu, còn Tép với Kính chỉ biết phì cười",
+      "start": 59.2982,
+      "end": 62.3959
+    },
+    {
+      "scene": "sh10_friends_laugh_end",
+      "text": "nhìn ông bạn vừa hết hồn vì chính giọng mình!",
+      "start": 62.3959,
+      "end": 64.9772
+    }
+  ]
+}

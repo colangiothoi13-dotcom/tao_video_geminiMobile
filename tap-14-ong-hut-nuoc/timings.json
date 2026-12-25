@@ -1,0 +1,324 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.15x)",
+  "atempo": 1.15,
+  "total_duration": 54.8865,
+  "total_frames_30fps": 1647,
+  "scenes": [
+    {
+      "id": "sh01_suck_fail_hook",
+      "start": 0.0,
+      "end": 6.4995,
+      "duration": 6.4995,
+      "clauses": [
+        {
+          "id": "sh01_suck_fail_hook_0",
+          "text": "Rột... rột... Ly nước mía đầy ắp trước mặt, Tếu phồng má hút đỏ cả tai mà nước vẫn nằm im dưới đáy!",
+          "subs": [
+            "Rột... rột... Ly nước mía đầy ắp trước mặt,",
+            "Tếu phồng má hút đỏ cả tai",
+            "mà nước vẫn nằm im dưới đáy!"
+          ],
+          "start": 0.0,
+          "end": 6.4995,
+          "duration": 6.4995
+        }
+      ]
+    },
+    {
+      "id": "sh02_cosau_spots_hole",
+      "start": 6.4995,
+      "end": 13.7061,
+      "duration": 7.2066,
+      "clauses": [
+        {
+          "id": "sh02_cosau_spots_hole_0",
+          "text": "Cô Sáu đứng sau xe nước mía liếc nhẹ một cái, rút ống hút lên soi ra nắng: ngay trên miệng ly có lỗ kim nhỏ xíu.",
+          "subs": [
+            "Cô Sáu đứng sau xe nước mía liếc nhẹ một cái,",
+            "rút ống hút lên soi ra nắng:",
+            "ngay trên miệng ly có lỗ kim nhỏ xíu."
+          ],
+          "start": 6.4995,
+          "end": 13.4861,
+          "duration": 6.9866
+        }
+      ]
+    },
+    {
+      "id": "sh03_finger_plug_action",
+      "start": 13.7061,
+      "end": 18.5384,
+      "duration": 4.8323,
+      "clauses": [
+        {
+          "id": "sh03_finger_plug_action_0",
+          "text": "Chẳng nói lời nào, Cô Sáu đặt ngón tay bịt kín lỗ hở đó rồi ra hiệu cho Tếu hút lại.",
+          "subs": [
+            "Chẳng nói lời nào, Cô Sáu đặt ngón tay bịt kín lỗ hở đó",
+            "rồi ra hiệu cho Tếu hút lại."
+          ],
+          "start": 13.7061,
+          "end": 18.5384,
+          "duration": 4.8323
+        }
+      ]
+    },
+    {
+      "id": "sh04_juice_shoots_up",
+      "start": 18.5384,
+      "end": 22.1465,
+      "duration": 3.6081,
+      "clauses": [
+        {
+          "id": "sh04_juice_shoots_up_0",
+          "text": "Vừa hút nhẹ một hơi, dòng nước mía lập tức vọt thẳng lên tận miệng!",
+          "subs": [
+            "Vừa hút nhẹ một hơi,",
+            "dòng nước mía lập tức vọt thẳng lên tận miệng!"
+          ],
+          "start": 18.5384,
+          "end": 21.9265,
+          "duration": 3.3881
+        }
+      ]
+    },
+    {
+      "id": "sh05_air_push_ecu",
+      "start": 22.1465,
+      "end": 29.3073,
+      "duration": 7.1608,
+      "clauses": [
+        {
+          "id": "sh05_air_push_ecu_0",
+          "text": "Hóa ra miệng mình không hề kéo nước đi lên. Chính lớp không khí bên ngoài đang đè xuống mặt ly, đẩy nước chui vào trong ống.",
+          "subs": [
+            "Hóa ra miệng mình không hề kéo nước đi lên.",
+            "Chính lớp không khí bên ngoài đang đè xuống mặt ly,",
+            "đẩy nước chui vào trong ống."
+          ],
+          "start": 22.1465,
+          "end": 29.3073,
+          "duration": 7.1608
+        }
+      ]
+    },
+    {
+      "id": "sh06_sealed_straw_rise",
+      "start": 29.3073,
+      "end": 35.6793,
+      "duration": 6.372,
+      "clauses": [
+        {
+          "id": "sh06_sealed_straw_rise_0",
+          "text": "Khi ống hút kín, hút bớt khí bên trong đi thì áp suất trong ống thấp hơn bên ngoài, nước liền bị đẩy lên ngon lành.",
+          "subs": [
+            "Khi ống hút kín, hút bớt khí bên trong đi",
+            "thì áp suất trong ống thấp hơn bên ngoài,",
+            "nước liền bị đẩy lên ngon lành."
+          ],
+          "start": 29.3073,
+          "end": 35.6793,
+          "duration": 6.372
+        }
+      ]
+    },
+    {
+      "id": "sh07_hole_leak_drop",
+      "start": 35.6793,
+      "end": 43.3717,
+      "duration": 7.6924,
+      "clauses": [
+        {
+          "id": "sh07_hole_leak_drop_0",
+          "text": "Còn hễ có lỗ thủng nằm trên mặt nước, không khí ngoài tràn ùa vào qua lỗ đó làm hai bên ngang áp suất, nên nước tụt thẳng về đáy ly.",
+          "subs": [
+            "Còn hễ có lỗ thủng nằm trên mặt nước,",
+            "không khí ngoài tràn ùa vào qua lỗ đó làm hai bên ngang áp suất,",
+            "nên nước tụt thẳng về đáy ly."
+          ],
+          "start": 35.6793,
+          "end": 43.1517,
+          "duration": 7.4724
+        }
+      ]
+    },
+    {
+      "id": "sh08_teu_big_sip",
+      "start": 43.3717,
+      "end": 49.2665,
+      "duration": 5.8948,
+      "clauses": [
+        {
+          "id": "sh08_teu_big_sip_0",
+          "text": "Đổi xong ống hút nguyên vẹn, Tếu làm một hơi dài cạn gần nửa ly, mắt nhắm tịt đầy khoan khoái.",
+          "subs": [
+            "Đổi xong ống hút nguyên vẹn, Tếu làm một hơi dài",
+            "cạn gần nửa ly, mắt nhắm tịt đầy khoan khoái."
+          ],
+          "start": 43.3717,
+          "end": 49.2665,
+          "duration": 5.8948
+        }
+      ]
+    },
+    {
+      "id": "sh09_cosau_smirk_end",
+      "start": 49.2665,
+      "end": 54.8865,
+      "duration": 5.62,
+      "clauses": [
+        {
+          "id": "sh09_cosau_smirk_end_0",
+          "text": "Cô Sáu chống hông cười tủm tỉm: nắng thế này mà cứ hút không khí thì bao giờ mới đã khát!",
+          "subs": [
+            "Cô Sáu chống hông cười tủm tỉm:",
+            "nắng thế này mà cứ hút không khí thì bao giờ mới đã khát!"
+          ],
+          "start": 49.2665,
+          "end": 54.4365,
+          "duration": 5.17
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_suck_fail_hook",
+      "text": "Rột... rột... Ly nước mía đầy ắp trước mặt,",
+      "start": 0.0,
+      "end": 2.8812
+    },
+    {
+      "scene": "sh01_suck_fail_hook",
+      "text": "Tếu phồng má hút đỏ cả tai",
+      "start": 2.8812,
+      "end": 4.6234
+    },
+    {
+      "scene": "sh01_suck_fail_hook",
+      "text": "mà nước vẫn nằm im dưới đáy!",
+      "start": 4.6234,
+      "end": 6.4995
+    },
+    {
+      "scene": "sh02_cosau_spots_hole",
+      "text": "Cô Sáu đứng sau xe nước mía liếc nhẹ một cái,",
+      "start": 6.4995,
+      "end": 9.3577
+    },
+    {
+      "scene": "sh02_cosau_spots_hole",
+      "text": "rút ống hút lên soi ra nắng:",
+      "start": 9.3577,
+      "end": 11.1361
+    },
+    {
+      "scene": "sh02_cosau_spots_hole",
+      "text": "ngay trên miệng ly có lỗ kim nhỏ xíu.",
+      "start": 11.1361,
+      "end": 13.4861
+    },
+    {
+      "scene": "sh03_finger_plug_action",
+      "text": "Chẳng nói lời nào, Cô Sáu đặt ngón tay bịt kín lỗ hở đó",
+      "start": 13.7061,
+      "end": 16.9082
+    },
+    {
+      "scene": "sh03_finger_plug_action",
+      "text": "rồi ra hiệu cho Tếu hút lại.",
+      "start": 16.9082,
+      "end": 18.5384
+    },
+    {
+      "scene": "sh04_juice_shoots_up",
+      "text": "Vừa hút nhẹ một hơi,",
+      "start": 18.5384,
+      "end": 19.5651
+    },
+    {
+      "scene": "sh04_juice_shoots_up",
+      "text": "dòng nước mía lập tức vọt thẳng lên tận miệng!",
+      "start": 19.5651,
+      "end": 21.9265
+    },
+    {
+      "scene": "sh05_air_push_ecu",
+      "text": "Hóa ra miệng mình không hề kéo nước đi lên.",
+      "start": 22.1465,
+      "end": 24.6704
+    },
+    {
+      "scene": "sh05_air_push_ecu",
+      "text": "Chính lớp không khí bên ngoài đang đè xuống mặt ly,",
+      "start": 24.6704,
+      "end": 27.6638
+    },
+    {
+      "scene": "sh05_air_push_ecu",
+      "text": "đẩy nước chui vào trong ống.",
+      "start": 27.6638,
+      "end": 29.3073
+    },
+    {
+      "scene": "sh06_sealed_straw_rise",
+      "text": "Khi ống hút kín, hút bớt khí bên trong đi",
+      "start": 29.3073,
+      "end": 31.6193
+    },
+    {
+      "scene": "sh06_sealed_straw_rise",
+      "text": "thì áp suất trong ống thấp hơn bên ngoài,",
+      "start": 31.6193,
+      "end": 33.9312
+    },
+    {
+      "scene": "sh06_sealed_straw_rise",
+      "text": "nước liền bị đẩy lên ngon lành.",
+      "start": 33.9312,
+      "end": 35.6793
+    },
+    {
+      "scene": "sh07_hole_leak_drop",
+      "text": "Còn hễ có lỗ thủng nằm trên mặt nước,",
+      "start": 35.6793,
+      "end": 37.8061
+    },
+    {
+      "scene": "sh07_hole_leak_drop",
+      "text": "không khí ngoài tràn ùa vào qua lỗ đó làm hai bên ngang áp suất,",
+      "start": 37.8061,
+      "end": 41.4848
+    },
+    {
+      "scene": "sh07_hole_leak_drop",
+      "text": "nên nước tụt thẳng về đáy ly.",
+      "start": 41.4848,
+      "end": 43.1517
+    },
+    {
+      "scene": "sh08_teu_big_sip",
+      "text": "Đổi xong ống hút nguyên vẹn, Tếu làm một hơi dài",
+      "start": 43.3717,
+      "end": 46.4142
+    },
+    {
+      "scene": "sh08_teu_big_sip",
+      "text": "cạn gần nửa ly, mắt nhắm tịt đầy khoan khoái.",
+      "start": 46.4142,
+      "end": 49.2665
+    },
+    {
+      "scene": "sh09_cosau_smirk_end",
+      "text": "Cô Sáu chống hông cười tủm tỉm:",
+      "start": 49.2665,
+      "end": 51.0878
+    },
+    {
+      "scene": "sh09_cosau_smirk_end",
+      "text": "nắng thế này mà cứ hút không khí thì bao giờ mới đã khát!",
+      "start": 51.0878,
+      "end": 54.4365
+    }
+  ]
+}

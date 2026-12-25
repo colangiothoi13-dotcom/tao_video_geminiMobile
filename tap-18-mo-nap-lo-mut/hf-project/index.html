@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #fef3c7; }
+      #root { position: relative; width: 100%; height: 100%; }
+      #root > div { position: absolute; inset: 0; }
+      #captions { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="47.763" data-width="1080" data-height="1920">
+      <div id="sh01_tep_strain_hook" data-composition-id="sh01_tep_strain_hook" data-composition-src="compositions/sh01_tep_strain_hook.html" data-start="0.000" data-duration="4.134" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh02_teu_brag_fail" data-composition-id="sh02_teu_brag_fail" data-composition-src="compositions/sh02_teu_brag_fail.html" data-start="4.134" data-duration="6.761" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh03_cosau_warm_bowl" data-composition-id="sh03_cosau_warm_bowl" data-composition-src="compositions/sh03_cosau_warm_bowl.html" data-start="10.895" data-duration="5.561" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh04_pop_open_ecu" data-composition-id="sh04_pop_open_ecu" data-composition-src="compositions/sh04_pop_open_ecu.html" data-start="16.456" data-duration="4.727" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh05_metal_glass_ecu" data-composition-id="sh05_metal_glass_ecu" data-composition-src="compositions/sh05_metal_glass_ecu.html" data-start="21.183" data-duration="6.763" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh06_sugar_melt_ecu" data-composition-id="sh06_sugar_melt_ecu" data-composition-src="compositions/sh06_sugar_melt_ecu.html" data-start="27.946" data-duration="7.996" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh07_jam_spread_ms" data-composition-id="sh07_jam_spread_ms" data-composition-src="compositions/sh07_jam_spread_ms.html" data-start="35.942" data-duration="4.162" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh08_hands_shake_cu" data-composition-id="sh08_hands_shake_cu" data-composition-src="compositions/sh08_hands_shake_cu.html" data-start="40.104" data-duration="4.359" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh09_kitchen_callback_end" data-composition-id="sh09_kitchen_callback_end" data-composition-src="compositions/sh09_kitchen_callback_end.html" data-start="44.463" data-duration="3.300" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="47.763" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="47.763" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

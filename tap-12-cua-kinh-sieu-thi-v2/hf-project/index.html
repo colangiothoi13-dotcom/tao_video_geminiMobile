@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #38bdf8; }
+      #root { position: relative; width: 100%; height: 100%; }
+      #root > div { position: absolute; inset: 0; }
+      #captions { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="45.092" data-width="1080" data-height="1920">
+      <div id="sh01_door_open_bonk_hook" data-composition-id="sh01_door_open_bonk_hook" data-composition-src="compositions/sh01_door_open_bonk_hook.html" data-start="0.000" data-duration="3.981" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh02_rub_forehead_na_pass" data-composition-id="sh02_rub_forehead_na_pass" data-composition-src="compositions/sh02_rub_forehead_na_pass.html" data-start="3.981" data-duration="7.325" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh03_teu_sees_icecream_pov" data-composition-id="sh03_teu_sees_icecream_pov" data-composition-src="compositions/sh03_teu_sees_icecream_pov.html" data-start="11.306" data-duration="7.993" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh04_kinh_signals_look" data-composition-id="sh04_kinh_signals_look" data-composition-src="compositions/sh04_kinh_signals_look.html" data-start="19.299" data-duration="3.049" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh05_na_exits_door_slides" data-composition-id="sh05_na_exits_door_slides" data-composition-src="compositions/sh05_na_exits_door_slides.html" data-start="22.348" data-duration="7.227" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh06_fixed_glass_reveal" data-composition-id="sh06_fixed_glass_reveal" data-composition-src="compositions/sh06_fixed_glass_reveal.html" data-start="29.575" data-duration="5.862" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh07_teu_grope_exit_ms" data-composition-id="sh07_teu_grope_exit_ms" data-composition-src="compositions/sh07_teu_grope_exit_ms.html" data-start="35.437" data-duration="5.561" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sh08_kinh_follows_grope_end" data-composition-id="sh08_kinh_follows_grope_end" data-composition-src="compositions/sh08_kinh_follows_grope_end.html" data-start="40.998" data-duration="4.093" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="45.092" data-track-index="1" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="master-audio" class="clip" src="assets/audio/master_audio.wav" data-start="0" data-duration="45.092" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

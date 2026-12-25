@@ -1,0 +1,33 @@
+# Dependencies & local toolchains
+node_modules/
+.tools/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Temporary folders & archives
+temp/
+*.zip
+github-release/
+
+# Rendered outputs & large media artifacts (delivered via Google Drive)
+videoDauRa/
+*.mp4
+*.webm
+*.wav
+*.mp3
+**/qa/
+**/qa_v2/
+**/qa_precheck/
+**/qa_check.json
+**/sulafat_takes/
+**/sfx/
+**/hf-project/.hyperframes/
+**/hf-project/assets/clips/
+**/hf-project/assets/audio/
+
+# Keep required reference assets & Vietnamese subtitle font
+!Dan-nguoi-que/**
+!mau-goc-nghieng-tay/*.png
+!tap-01-noi-doi-cinema/hf-project/assets/fonts/BeVietnamPro-ExtraBold.ttf

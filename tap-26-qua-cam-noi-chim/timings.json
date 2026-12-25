@@ -1,0 +1,241 @@
+{
+  "voice": "Gemini Sulafat (4 continuous takes @ 1.14x)",
+  "atempo": 1.143,
+  "total_duration": 52.0295,
+  "total_frames_30fps": 1561,
+  "scenes": [
+    {
+      "id": "sh01_whole_orange_floats_hook",
+      "start": 0.0,
+      "end": 10.1632,
+      "duration": 10.1632,
+      "clauses": [
+        {
+          "id": "sh01_whole_orange_floats_hook_0",
+          "text": "Chiều mát ngoài hiên, Na thả nguyên một quả cam tròn nặng vào bể nước. Tưởng nó sẽ chìm nghỉm, ai dè quả cam bật thẳng lên mặt nước nổi phềnh.",
+          "subs": [
+            "Chiều mát ngoài hiên, Na thả nguyên một quả cam tròn nặng vào bể nước.",
+            "Tưởng nó sẽ chìm nghỉm,",
+            "ai dè quả cam bật thẳng lên mặt nước nổi phềnh."
+          ],
+          "start": 0.0,
+          "end": 10.1632,
+          "duration": 10.1632
+        }
+      ]
+    },
+    {
+      "id": "sh02_peeled_orange_sinks_ms",
+      "start": 10.1632,
+      "end": 18.5734,
+      "duration": 8.4102,
+      "clauses": [
+        {
+          "id": "sh02_peeled_orange_sinks_ms_0",
+          "text": "Chưa tin mắt mình, Na bóc sạch vỏ cho quả cam nhẹ bớt rồi thả lại. Lạ chưa, lần này nó lại chìm thẳng xuống đáy bể!",
+          "subs": [
+            "Chưa tin mắt mình, Na bóc sạch vỏ cho quả cam nhẹ bớt rồi thả lại.",
+            "Lạ chưa, lần này nó lại chìm thẳng xuống đáy bể!"
+          ],
+          "start": 10.1632,
+          "end": 18.3534,
+          "duration": 8.1902
+        }
+      ]
+    },
+    {
+      "id": "sh03_chutu_pinches_peel_cu",
+      "start": 18.5734,
+      "end": 25.7895,
+      "duration": 7.2162,
+      "clauses": [
+        {
+          "id": "sh03_chutu_pinches_peel_cu_0",
+          "text": "Thấy Na ngơ ngác, Chú Tư quay sang kẹp lấy một miếng vỏ cam, khẽ bóp nhẹ cho cô bé nhìn kỹ lớp cùi trắng xốp bên trong.",
+          "subs": [
+            "Thấy Na ngơ ngác, Chú Tư quay sang kẹp lấy một miếng vỏ cam,",
+            "khẽ bóp nhẹ cho cô bé nhìn kỹ lớp cùi trắng xốp bên trong."
+          ],
+          "start": 18.5734,
+          "end": 25.5695,
+          "duration": 6.9962
+        }
+      ]
+    },
+    {
+      "id": "sh04_air_pockets_ecu",
+      "start": 25.7895,
+      "end": 31.7669,
+      "duration": 5.9773,
+      "clauses": [
+        {
+          "id": "sh04_air_pockets_ecu_0",
+          "text": "Chính lớp vỏ xốp này giấu hàng nghìn túi khí li ti, hoạt động chẳng khác nào một chiếc áo phao bao quanh quả cam.",
+          "subs": [
+            "Chính lớp vỏ xốp này giấu hàng nghìn túi khí li ti,",
+            "hoạt động chẳng khác nào một chiếc áo phao bao quanh quả cam."
+          ],
+          "start": 25.7895,
+          "end": 31.7669,
+          "duration": 5.9773
+        }
+      ]
+    },
+    {
+      "id": "sh05_density_compare_ecu",
+      "start": 31.7669,
+      "end": 40.0341,
+      "duration": 8.2672,
+      "clauses": [
+        {
+          "id": "sh05_density_compare_ecu_0",
+          "text": "Có vỏ phao, khối lượng riêng trung bình của cả quả nhẹ hơn nước nên nổi. Bóc vỏ mất áo phao rồi, phần ruột mọng nước đặc hơn nước nên chìm ngay.",
+          "subs": [
+            "Có vỏ phao, khối lượng riêng trung bình của cả quả nhẹ hơn nước nên nổi.",
+            "Bóc vỏ mất áo phao rồi,",
+            "phần ruột mọng nước đặc hơn nước nên chìm ngay."
+          ],
+          "start": 31.7669,
+          "end": 39.8141,
+          "duration": 8.0472
+        }
+      ]
+    },
+    {
+      "id": "sh06_peel_boat_test_ms",
+      "start": 40.0341,
+      "end": 45.4925,
+      "duration": 5.4583,
+      "clauses": [
+        {
+          "id": "sh06_peel_boat_test_ms_0",
+          "text": "Na thả thử một dải vỏ cam xuống bể: quả nhiên, chiếc thuyền cam nhỏ cứ bồng bềnh trên mặt nước!",
+          "subs": [
+            "Na thả thử một dải vỏ cam xuống bể:",
+            "quả nhiên, chiếc thuyền cam nhỏ cứ bồng bềnh trên mặt nước!"
+          ],
+          "start": 40.0341,
+          "end": 45.4925,
+          "duration": 5.4583
+        }
+      ]
+    },
+    {
+      "id": "sh07_share_orange_end",
+      "start": 45.4925,
+      "end": 52.0295,
+      "duration": 6.5371,
+      "clauses": [
+        {
+          "id": "sh07_share_orange_end_0",
+          "text": "Chú Tư tách một múi cam ngọt đưa cho Na, rồi cười rung cả vai ngắm chiếc thuyền vỏ lướt nhẹ trên mặt bể.",
+          "subs": [
+            "Chú Tư tách một múi cam ngọt đưa cho Na,",
+            "rồi cười rung cả vai ngắm chiếc thuyền vỏ lướt nhẹ trên mặt bể."
+          ],
+          "start": 45.4925,
+          "end": 51.5795,
+          "duration": 6.0871
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_whole_orange_floats_hook",
+      "text": "Chiều mát ngoài hiên, Na thả nguyên một quả cam tròn nặng vào bể nước.",
+      "start": 0.0,
+      "end": 5.0816
+    },
+    {
+      "scene": "sh01_whole_orange_floats_hook",
+      "text": "Tưởng nó sẽ chìm nghỉm,",
+      "start": 5.0816,
+      "end": 6.7512
+    },
+    {
+      "scene": "sh01_whole_orange_floats_hook",
+      "text": "ai dè quả cam bật thẳng lên mặt nước nổi phềnh.",
+      "start": 6.7512,
+      "end": 10.1632
+    },
+    {
+      "scene": "sh02_peeled_orange_sinks_ms",
+      "text": "Chưa tin mắt mình, Na bóc sạch vỏ cho quả cam nhẹ bớt rồi thả lại.",
+      "start": 10.1632,
+      "end": 14.9049
+    },
+    {
+      "scene": "sh02_peeled_orange_sinks_ms",
+      "text": "Lạ chưa, lần này nó lại chìm thẳng xuống đáy bể!",
+      "start": 14.9049,
+      "end": 18.3534
+    },
+    {
+      "scene": "sh03_chutu_pinches_peel_cu",
+      "text": "Thấy Na ngơ ngác, Chú Tư quay sang kẹp lấy một miếng vỏ cam,",
+      "start": 18.5734,
+      "end": 22.1308
+    },
+    {
+      "scene": "sh03_chutu_pinches_peel_cu",
+      "text": "khẽ bóp nhẹ cho cô bé nhìn kỹ lớp cùi trắng xốp bên trong.",
+      "start": 22.1308,
+      "end": 25.5695
+    },
+    {
+      "scene": "sh04_air_pockets_ecu",
+      "text": "Chính lớp vỏ xốp này giấu hàng nghìn túi khí li ti,",
+      "start": 25.7895,
+      "end": 28.5114
+    },
+    {
+      "scene": "sh04_air_pockets_ecu",
+      "text": "hoạt động chẳng khác nào một chiếc áo phao bao quanh quả cam.",
+      "start": 28.5114,
+      "end": 31.7669
+    },
+    {
+      "scene": "sh05_density_compare_ecu",
+      "text": "Có vỏ phao, khối lượng riêng trung bình của cả quả nhẹ hơn nước nên nổi.",
+      "start": 31.7669,
+      "end": 35.8472
+    },
+    {
+      "scene": "sh05_density_compare_ecu",
+      "text": "Bóc vỏ mất áo phao rồi,",
+      "start": 35.8472,
+      "end": 37.1506
+    },
+    {
+      "scene": "sh05_density_compare_ecu",
+      "text": "phần ruột mọng nước đặc hơn nước nên chìm ngay.",
+      "start": 37.1506,
+      "end": 39.8141
+    },
+    {
+      "scene": "sh06_peel_boat_test_ms",
+      "text": "Na thả thử một dải vỏ cam xuống bể:",
+      "start": 40.0341,
+      "end": 42.0665
+    },
+    {
+      "scene": "sh06_peel_boat_test_ms",
+      "text": "quả nhiên, chiếc thuyền cam nhỏ cứ bồng bềnh trên mặt nước!",
+      "start": 42.0665,
+      "end": 45.4925
+    },
+    {
+      "scene": "sh07_share_orange_end",
+      "text": "Chú Tư tách một múi cam ngọt đưa cho Na,",
+      "start": 45.4925,
+      "end": 47.8564
+    },
+    {
+      "scene": "sh07_share_orange_end",
+      "text": "rồi cười rung cả vai ngắm chiếc thuyền vỏ lướt nhẹ trên mặt bể.",
+      "start": 47.8564,
+      "end": 51.5795
+    }
+  ]
+}

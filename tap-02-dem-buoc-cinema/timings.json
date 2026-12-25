@@ -1,0 +1,300 @@
+{
+  "voice": "gTTS vi @ 1.15x (reused lossless from original EP02)",
+  "total_duration": 54.2172,
+  "total_frames_30fps": 1627,
+  "scenes": [
+    {
+      "id": "sh01_park_sprint_hook",
+      "start": 0.0,
+      "end": 3.9336,
+      "duration": 3.9336,
+      "clauses": []
+    },
+    {
+      "id": "sh02_watch_zero_ecu",
+      "start": 3.9336,
+      "end": 5.8593,
+      "duration": 1.9257,
+      "clauses": []
+    },
+    {
+      "id": "sh03_halfhour_handoff",
+      "start": 5.8593,
+      "end": 8.8495,
+      "duration": 2.9902,
+      "clauses": []
+    },
+    {
+      "id": "sh04_tep_snatch_run",
+      "start": 8.8495,
+      "end": 12.3944,
+      "duration": 3.5449,
+      "clauses": []
+    },
+    {
+      "id": "sh05_park_lap_sweat",
+      "start": 12.3944,
+      "end": 16.5139,
+      "duration": 4.1195,
+      "clauses": []
+    },
+    {
+      "id": "sh06_stop_check_zero",
+      "start": 16.5139,
+      "end": 19.8125,
+      "duration": 3.2986,
+      "clauses": []
+    },
+    {
+      "id": "sh07_jump_shake_ms",
+      "start": 19.8125,
+      "end": 23.4542,
+      "duration": 3.6417,
+      "clauses": []
+    },
+    {
+      "id": "sh08_wrist_still_zero_ecu",
+      "start": 23.4542,
+      "end": 27.0505,
+      "duration": 3.5963,
+      "clauses": []
+    },
+    {
+      "id": "sh09_accuse_na_ms",
+      "start": 27.0505,
+      "end": 29.6048,
+      "duration": 2.5543,
+      "clauses": []
+    },
+    {
+      "id": "sh10_na_smirk_point_ots",
+      "start": 29.6048,
+      "end": 33.4644,
+      "duration": 3.8596,
+      "clauses": []
+    },
+    {
+      "id": "sh11_peel_nylon_ecu",
+      "start": 33.4644,
+      "end": 36.7047,
+      "duration": 3.2403,
+      "clauses": []
+    },
+    {
+      "id": "sh12_printed_zero_reveal",
+      "start": 36.7047,
+      "end": 40.4576,
+      "duration": 3.7529,
+      "clauses": []
+    },
+    {
+      "id": "sh13_press_power_on",
+      "start": 40.4576,
+      "end": 46.8416,
+      "duration": 6.384,
+      "clauses": []
+    },
+    {
+      "id": "sh14_tep_shame_scratch",
+      "start": 46.8416,
+      "end": 50.1207,
+      "duration": 3.2791,
+      "clauses": []
+    },
+    {
+      "id": "sh15_run_counting_end",
+      "start": 50.1207,
+      "end": 54.2172,
+      "duration": 4.0965,
+      "clauses": []
+    }
+  ],
+  "subtitles": [
+    {
+      "scene": "sh01_park_sprint_hook",
+      "text": "Tép chạy hồng hộc suốt nửa tiếng,",
+      "start": 0.0,
+      "end": 1.817
+    },
+    {
+      "scene": "sh01_park_sprint_hook",
+      "text": "mà đồng hồ vẫn báo đúng không bước.",
+      "start": 1.817,
+      "end": 3.8936
+    },
+    {
+      "scene": "sh02_watch_zero_ecu",
+      "text": "Chẳng lẽ máy hỏng thật rồi?",
+      "start": 3.9736,
+      "end": 5.6393
+    },
+    {
+      "scene": "sh03_halfhour_handoff",
+      "text": "Nửa tiếng trước,",
+      "start": 5.8593,
+      "end": 6.6639
+    },
+    {
+      "scene": "sh03_halfhour_handoff",
+      "text": "Na vừa đưa đồng hồ đếm bước mới.",
+      "start": 6.6639,
+      "end": 8.8095
+    },
+    {
+      "scene": "sh04_tep_snatch_run",
+      "text": "Na chưa kịp dặn xong,",
+      "start": 8.8895,
+      "end": 10.2749
+    },
+    {
+      "scene": "sh04_tep_snatch_run",
+      "text": "Tép đã giật lấy chạy vù đi.",
+      "start": 10.2749,
+      "end": 12.2144
+    },
+    {
+      "scene": "sh05_park_lap_sweat",
+      "text": "Tép cắm đầu chạy vòng quanh công viên,",
+      "start": 12.3944,
+      "end": 14.7255
+    },
+    {
+      "scene": "sh05_park_lap_sweat",
+      "text": "mồ hôi ướt đẫm cả trán.",
+      "start": 14.7255,
+      "end": 16.4739
+    },
+    {
+      "scene": "sh06_stop_check_zero",
+      "text": "Dừng lại xem màn hình:",
+      "start": 16.5539,
+      "end": 17.8283
+    },
+    {
+      "scene": "sh06_stop_check_zero",
+      "text": "vẫn đứng im ở đúng số không!",
+      "start": 17.8283,
+      "end": 19.6125
+    },
+    {
+      "scene": "sh07_jump_shake_ms",
+      "text": "Tưởng đồng hồ cần lắc mạnh hơn,",
+      "start": 19.8125,
+      "end": 21.7519
+    },
+    {
+      "scene": "sh07_jump_shake_ms",
+      "text": "Tép nhảy tới tấp tại chỗ.",
+      "start": 21.7519,
+      "end": 23.4142
+    },
+    {
+      "scene": "sh08_wrist_still_zero_ecu",
+      "text": "Nhưng nhìn kỹ cổ tay Tép đi:",
+      "start": 23.4942,
+      "end": 25.2907
+    },
+    {
+      "scene": "sh08_wrist_still_zero_ecu",
+      "text": "số không chẳng hề nhúc nhích!",
+      "start": 25.2907,
+      "end": 26.8305
+    },
+    {
+      "scene": "sh09_accuse_na_ms",
+      "text": "Tép chạy về trách Na",
+      "start": 27.0505,
+      "end": 28.3076
+    },
+    {
+      "scene": "sh09_accuse_na_ms",
+      "text": "mua phải đồng hồ dỏm.",
+      "start": 28.3076,
+      "end": 29.5648
+    },
+    {
+      "scene": "sh10_na_smirk_point_ots",
+      "text": "Na chỉ chống hông cười nửa miệng,",
+      "start": 29.6448,
+      "end": 31.5831
+    },
+    {
+      "scene": "sh10_na_smirk_point_ots",
+      "text": "rồi chỉ thẳng vào mặt kính.",
+      "start": 31.5831,
+      "end": 33.2444
+    },
+    {
+      "scene": "sh11_peel_nylon_ecu",
+      "text": "Na nhẹ nhàng bóc phăng",
+      "start": 33.4644,
+      "end": 34.9191
+    },
+    {
+      "scene": "sh11_peel_nylon_ecu",
+      "text": "miếng dán nilon ngoài màn hình.",
+      "start": 34.9191,
+      "end": 36.6647
+    },
+    {
+      "scene": "sh12_printed_zero_reveal",
+      "text": "Hóa ra số không ban nãy",
+      "start": 36.7447,
+      "end": 38.2331
+    },
+    {
+      "scene": "sh12_printed_zero_reveal",
+      "text": "chỉ là hình in sẵn trên miếng dán!",
+      "start": 38.2331,
+      "end": 40.2176
+    },
+    {
+      "scene": "sh13_press_power_on",
+      "text": "Tệ hơn nữa,",
+      "start": 40.4576,
+      "end": 41.3237
+    },
+    {
+      "scene": "sh13_press_power_on",
+      "text": "Tép còn chưa bấm nút nguồn.",
+      "start": 41.3237,
+      "end": 43.0559
+    },
+    {
+      "scene": "sh13_press_power_on",
+      "text": "Na nhấn giữ một giây,",
+      "start": 43.1359,
+      "end": 44.58
+    },
+    {
+      "scene": "sh13_press_power_on",
+      "text": "màn hình liền sáng xanh lên ngay!",
+      "start": 44.58,
+      "end": 46.6016
+    },
+    {
+      "scene": "sh14_tep_shame_scratch",
+      "text": "Tép đứng hình quê độ,",
+      "start": 46.8416,
+      "end": 48.2321
+    },
+    {
+      "scene": "sh14_tep_shame_scratch",
+      "text": "chỉ biết gãi đầu cười trừ.",
+      "start": 48.2321,
+      "end": 49.9007
+    },
+    {
+      "scene": "sh15_run_counting_end",
+      "text": "Lần này Tép vừa chạy lại,",
+      "start": 50.3407,
+      "end": 51.9222
+    },
+    {
+      "scene": "sh15_run_counting_end",
+      "text": "đồng hồ liền nhảy số liên tục!",
+      "start": 51.9222,
+      "end": 53.7672
+    }
+  ]
+}
