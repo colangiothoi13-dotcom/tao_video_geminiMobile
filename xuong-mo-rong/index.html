@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Xưởng diễn • Hội Người Que</title>
+<style>/*CSS*/</style></head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#125d4a"/><g transform="rotate(-10 20 20)"><rect x="7" y="9" width="26" height="23" rx="4" fill="#fcf7e7"/><path d="M7 16H33M15 9l-4 7m12-7-4 7m12-7-4 7" stroke="#125d4a" stroke-width="2.6"/><circle cx="16" cy="22" r="1.6" fill="#194638"/><circle cx="24" cy="22" r="1.6" fill="#194638"/><path d="M16 26Q20 31 24 26" stroke="#125d4a" stroke-width="1.8" fill="none" /></g></svg><div><small>HỘI NGƯỜI QUE</small><h1>Xưởng diễn</h1></div></div>
+  <nav>
+    <button id="reset" data-icon="reset" title="Khôi phục thông số của nền này">Đặt lại</button>
+    <button id="load" data-icon="folder">Mở JSON</button><input hidden type="file" id="file" accept=".json">
+    <button id="save" data-icon="save">Lưu JSON</button>
+    <button id="copy" data-icon="copy">Chép cho Anti</button>
+    <button id="export" class="primary" data-icon="download">Xuất hình</button>
+  </nav>
+</header>
+<main>
+  <aside class="left" id="shelf"><div class="sectionHead"><h2>Bối cảnh</h2><span class="counter">21 nền</span></div>
+    <div class="segments" id="source"><button data-group="new">8 nền mới</button><button data-group="old">13 nền cũ</button><button data-group="scene">Cảnh mẫu</button></div>
+    <div id="handoff" hidden><button id="learn" data-icon="copy">Chép prompt cho Anti</button><p id="tip">Chọn một cảnh để mở cả nhân vật, nền và máy quay.</p></div>
+    <div id="sets"></div>
+  </aside>
+  <section id="desk">
+    <div class="topbar"><div><b id="title"></b> <span id="status"></span></div>
+      <div class="row"><label for="ratio" class="sr">Tỉ lệ</label><select id="ratio" data-field></select><button id="empty" data-icon="eye" aria-pressed="false" title="Ẩn nhân vật và dụng cụ cầm tay">Chỉ nền</button></div>
+    </div>
+    <div id="board"><canvas id="monitor" aria-label="Khung hình. Kéo nhân vật hoặc đạo cụ để đổi vị trí."></canvas>
+    <button id="focus" class="float" data-icon="expand" title="Phóng lớn khung xem" aria-label="Phóng lớn khung xem"></button>
+    <span id="hint"><i data-icon="drag"></i> Kéo nhân vật hoặc đạo cụ để sắp cảnh</span></div>
+    <div id="deck"><div class="row top"><strong id="phase"></strong><span id="time"></span></div>
+      <div class="row controls"><button data-icon="prev" aria-label="Lùi 1 khung" title="Lùi 1 khung (←)" id="prev"></button><button aria-label="Phát" title="Phát hoặc dừng (Space)" id="play" class="primary"></button><button data-icon="next" aria-label="Tiến 1 khung" title="Tiến 1 khung (→)" id="next"></button><input id="scrub" type="range" min="0" max="179" value="0" aria-label="Khung đang xem"><output id="frame"></output></div>
+    </div>
+  </section>
+  <div class="mobile segments"><button id="mobileSets">Bối cảnh</button><button id="mobileEditor">Nhân vật & máy</button></div>
+  <aside class="right" id="inspector">
+    <section><div class="sectionHead"><h2>Nhân vật</h2><span class="counter">6 chính · 3 khách</span></div>
+      <div id="actors"></div>
+      <div class="segments" id="modes"><button data-act="press">Bấm nút</button><button data-act="cup">Nâng cốc</button><button data-act="action">164 động tác</button></div>
+      <label class="field" id="actLine">Động tác<select id="action" data-field></select></label>
+      <label class="field" id="duo">Bạn diễn<select id="partner" data-field></select></label>
+      <label class="field">Biểu cảm<select id="expression" data-field></select></label>
+      <label class="field">Hướng mặt<select id="gaze" data-field></select></label>
+      <label class="field" id="zoomLine">Khung hình<select id="shot" data-field></select></label>
+      <div class="switchrow"><label><input type="checkbox" id="flip" data-field> Lật hướng</label><label><input type="checkbox" id="fg" data-field> Tiền cảnh</label></div>
+    </section>
+    <section><div class="sectionHead"><h2>Tương tác</h2><button id="toggle" title="Bật hoặc tắt hiệu ứng nền" data-icon="power"></button></div>
+      <div class="help" id="effectName"></div>
+      <div class="segments" id="power"><button data-pwr="auto">Tự động</button><button data-pwr="on">Bật</button><button data-pwr="off">Tắt</button></div>
+      <label class="field">Đạo cụ kéo thả<select id="prop" data-field></select></label>
+      <label class="field">Ánh sáng<select id="light" data-field></select></label>
+      <label class="field">Máy quay<select id="cam" data-field></select></label>
+      <div id="params"></div>
+      <details><summary>Vị trí và chiều sâu</summary><div id="coords"></div></details>
+    </section>
+  </aside>
+</main>
+<dialog id="dialog"><form method="dialog"><h2>Xuất hình</h2><button aria-label="Đóng" data-icon="close"></button></form>
+  <p id="format"></p><button id="png" data-icon="image">Lưu khung này · PNG</button>
+  <button id="mp4" data-icon="play" class="primary">Xuất đoạn chuyển động · MP4</button>
+  <p>MP4 là bản diễn thử 30 fps, không kèm tiếng hay phụ đề.</p><progress hidden id="progress" max="1"></progress><span id="error" role="alert"></span>
+</dialog>
+<dialog id="prompt"><form method="dialog"><h2>Chép cho Anti</h2><button aria-label="Đóng" data-icon="close"></button></form><p>Chọn và sao chép toàn bộ nội dung bên dưới.</p><textarea id="instructions" rows="10" readonly></textarea></dialog>
+<div id="notice" role="status" hidden></div>
+<script>/*JS*/</script>
+<!--LICENSE-->
+</body></html>

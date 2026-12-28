@@ -20,6 +20,7 @@ description: >-
 - **Bộ dựng dùng chung V3**:
   - `hanh-dong-v3.mjs`: khung xương & chuyển động 6 nhân vật gốc (bản sửa tay `swingArms`/`farArm`).
   - `lib_ep_v3/goc-nghieng-tay.mjs`: thư viện góc nhìn nhân vật `-90°..+90°` (`faceSide`, `drawSide`, `angledHead`, `glassesPoint`), bản chỉnh sửa riêng cho Chú Tư (`chuTuFace`, `chuTuHair`), bàn tay có ngón & khớp tay (`grip`, `armTo`) và camera cận thao tác (`camera`, `frameHands`, `easeIn`, `between`). Tham chiếu mẫu chuẩn tại `mau-goc-nghieng-tay/` (`Chu-Tu-5-goc.png`, `Chu-Tu-quay-dau.mp4`, `goc-nhin-6-nhan-vat.png`, `Goc-nghieng-va-can-tay-18-22.mp4`, `canh.mjs`).
+  - `lib_ep_v3/xuong-nen.mjs`: Xưởng nền 2,5D (`render`, `preset`, 6 lớp `far → midbg → floor → mid → fg → light`, `sprite`, `shadow`, `point`, `block`, 7 chế độ máy & 4 thời điểm) — dùng trực tiếp để đặt nhân vật và đạo cụ cùng hệ tọa độ phối cảnh 2,5D; tự viết code mở rộng nền mới khi cần, không dùng nguyên xi cùng một nền cho nhiều tập. Tham chiếu `PROMPT-XUONG-NEN.md` và `xuong-nen/Bo-nen.jpg`.
   - `lib_ep_v3/sulafat_tts.py`: thu giọng `Sulafat` theo các đoạn cảm xúc, đo F0/RMS, ghép SFX/BGM/SRT.
   - `lib_ep_v3/hf_builder.py`: dựng HyperFrames hỗ trợ sân khấu full-frame `1080 × 1920`, 5 lớp chiều sâu 2,5D + ánh sáng + chế độ soi sạch không chữ.
 - **Phông phụ đề**: `BeVietnamPro-ExtraBold.ttf`.

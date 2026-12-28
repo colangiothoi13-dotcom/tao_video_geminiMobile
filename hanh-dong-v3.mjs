@@ -747,7 +747,11 @@ function person(d, p, j, debug = false, skipHead = false) {
   });
   if (p.bodyMark) p.bodyMark(j);
   for (let k = 0; k < 2; k++) if (k !== p.farArm && p.behind?.[k]) arm(k);
-  if (!skipHead) drawHead(g, p.i, ...H, (p.tilt + p.lean * (p.follow ?? 0.58)) * rad, { ...p.f, turn: p.turn }, p.headScale || 1);
+  if (!skipHead) {
+    const roll = p.tilt + p.lean * (p.follow ?? 0.58);
+    if (p.paintHead) p.paintHead(d, p, H, roll);
+    else drawHead(g, p.i, ...H, roll * rad, { ...p.f, turn: p.turn }, p.headScale || 1);
+  }
   for (let k = 0; k < 2; k++) if (k !== p.farArm && !p.behind?.[k]) arm(k);
   if (debug) bones(d, j, p);
 }
@@ -2887,6 +2891,13 @@ function drawFrame(g, id, i, frame, opt = {}) {
   blink(q, Math.floor(0.38 * n));
   if (opt.face) F(opt.face);
   if (id === "kinh") p.bE = [136, -178 - 39 * K];
+  // The optional head director runs after choreography, before any layers are painted.
+  // This keeps the original draw order for hands in front of the face and for props.
+  if (opt.directHead) {
+    const timing = { id, frame: f, frames: n, flip: !!opt.flip, pair: !solo };
+    opt.directHead(p, timing, false);
+    if (!solo) opt.directHead(q, timing, true);
+  }
   const a = solve(p), b = solo ? null : solve(q);
   if (scale < 0.1) throw Error("Tỉ lệ sai");
   const flip = opt.flip ? -1 : 1, zoom = (opt.zoom || 1) * scale;
@@ -2916,7 +2927,7 @@ function drawFrame(g, id, i, frame, opt = {}) {
     let o = {};
     for (const point of ["H", "neck", "hip", "a", "aE", "A", "b", "bE", "B", "l", "aK", "L", "r", "bK", "R"]) o[point] = project(z[point]).map((v2) => Math.round(v2 * 100) / 100);
     const depth = v.farArm == null ? {} : { farArm: v.farArm ? "B" : "A" };
-    return { character: v.i, points: o, face: { ...v.f, turn: v.turn }, roll: v.tilt + v.lean * (v.follow ?? 0.58), ...depth };
+    return { character: v.i, points: o, face: { ...v.f, turn: v.turn, ...(v.headYaw == null ? {} : { yaw: v.headYaw * flip }) }, roll: v.tilt + v.lean * (v.follow ?? 0.58), ...depth };
   }
   return { id, frame: f, fps: 30, actor: data(p, a), partner: b ? data(q, b) : null };
 }
@@ -2970,7 +2981,7 @@ function render(canvas, choice, f, options = {}) {
   g.imageSmoothingQuality = "high";
   g.scale(w / 800, h / 580);
   paintStage(g, options.theme || "grid", f / byId[choice.id].frames);
-  const result = drawFrame(g, choice.id, choice.i, f, { partner: choice.j, flip: choice.flip, props: choice.props, debug: options.debug, face: options.face });
+  const result = drawFrame(g, choice.id, choice.i, f, { partner: choice.j, flip: choice.flip, props: choice.props, debug: options.debug, face: options.face, directHead: options.directHead });
   g.restore();
   return result;
 }
@@ -3069,6 +3080,8 @@ export {
   mint,
   mix,
   motionData,
+  packet,
+  paintStage,
   paper,
   pencil,
   person,

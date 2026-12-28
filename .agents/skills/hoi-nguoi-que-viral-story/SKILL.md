@@ -21,12 +21,14 @@ Mục tiêu tối thượng: **viết một câu chuyện mà khán giả có th
 ## 1. Dấu ấn kênh & Soi 3 tập gần nhất (Cả CÁCH KỂ lẫn HÌNH ẢNH)
 - **Tài sản bất biến**: Giữ nguyên tạo hình 6 nhân vật gốc (`Tếu`, `Kính`, `Na`, `Tép`, `Chú Tư`, `Cô Sáu`), chuyển động sửa tay `hanh-dong-v3.mjs`, giọng kể tiếng Việt tự nhiên và phụ đề `Be Vietnam Pro ExtraBold`.
 - **Đối chiếu 3 tập gần nhất (BẮT BUỘC trước khi viết)**:
-  1. Đọc `nhat-ky-tap.md`, đọc **lời kể** và **xem trực tiếp hình thực tế** (đoạn mở, khoảnh khắc phát hiện, đoạn kết) của **3 tập gần nhất trong `videoDauRa/`**.
+  1. **Đọc `kho-giai-thich/da-giai-thich.md` (BẮT BUỘC)** để loại bỏ 100% cơ chế giải thích và từ khóa cấm lặp đã dùng ở mọi tập trước. Sau khi bàn giao tập mới, ghi bổ sung ngay cơ chế vừa dùng vào cuối bảng `kho-giai-thich/da-giai-thich.md`.
+  2. Đọc `nhat-ky-tap.md`, đọc **lời kể** và **xem trực tiếp hình thực tế** (đoạn mở, khoảnh khắc phát hiện, đoạn kết) của **3 tập gần nhất trong `videoDauRa/`**.
   2. Ghi ngắn gọn vào đầu `kich-ban.md` hai nhóm cần tránh lặp:
      - **Cách kể đã lặp**: chú ý cả những tập đổi bối cảnh nhưng vẫn cùng khuôn (*hỏi hai câu → kể lại sự cố → giảng giải → cho lời khuyên → đặt câu hỏi xin ý kiến người xem*).
      - **Bố cục/góc máy đã lặp**: địa điểm, vị trí nhân vật, cỡ cảnh.
   3. **Bài test chống sao chép kịch bản**: Nếu bỏ tên nhân vật và thay đạo cụ mà lời kể vẫn dùng được nguyên xi cho tập trước, **đổi quyết định của nhân vật, cách phát hiện hoặc hậu quả** — đổi địa điểm thôi chưa đủ.
   4. Xoay vòng cặp diễn viên và mô-típ kết; tận dụng các nhân vật còn lại trong dàn 6 người que làm người qua đường hoặc nhân vật phụ khi câu chuyện cần.
+  5. **Chế độ Studio tự chủ (≥5 ý tưởng nội bộ/tập)**: Với mỗi tập, tự đề xuất nội bộ ít nhất **5 ý tưởng** đa dạng (đời sống, khoa học, tâm lý, công nghệ, hài hước, hiện tượng gây tò mò), tự chấm điểm độ hấp dẫn/tính trực quan và chọn 1 ý tưởng tốt nhất (ghi ngắn gọn bảng 5 ý tưởng vào đầu `kich-ban.md`). Không hỏi người dùng duyệt ý tưởng, nhân vật hay bối cảnh.
 
 ---
 

@@ -126,7 +126,7 @@ function features(d,i,v,f) {
     tr(cx,h-(side>0?1.8:0),0,()=>{
       const thick=i===3?6.5:3.4;
       const off=(side>0?-1:1)*(f.quirk??(i===1?36:0))*.05;
-      const by=(i===1?-36:i===5?-19:-25)-bLift+off;
+      const by=(i===1?(f.stableTurn?-40:-36):i===5?-19:-25)-bLift+off;
       const slope=(i===3?-4:0)+(f.tilt||0)*.05;
       path([[-10,by-side*slope],[0,by-6+Math.abs(slope)*.65,10,by+side*slope]],INK,thick);
       if(height>.055) {
@@ -141,6 +141,10 @@ function features(d,i,v,f) {
     const bias=f.glassesY||0, gy=h+bias;
     const rx=27*(1-.21*k), start=near-rx;
     path([[-75+8*q,gy-2-4*q],[-59,gy-4-3*q,start,gy-2]],INK,4.3);
+    if (f.stableTurn && q<.32) {
+      g.save();g.globalAlpha*=1-easeIn(q,0,.32);
+      path([[75,gy-2],[66,gy-4,far+26,gy-2]],INK,4.3);g.restore();
+    }
     if(fv>.03){
       const rw=Math.min(27*fv,Math.max(1,far-near-rx-3));
       path([[near+rx-1,gy-1],[(near+far)*.5,gy-7,far-rw+2,gy-2]],INK,4);
@@ -154,7 +158,8 @@ function features(d,i,v,f) {
   const smile=(f.smile??28)*.01, gap=(f.mouth??0)*.01;
   const my=[40,47,40,39,47,35][i]-5*k;
   const w=20*(1-.44*q)*(1-(f.round||0)*.004);
-  tr(x*(1-.034*k),my,-4-(f.skew||0)*.03,()=>{
+  const mouthX=x*(1-.034*k)-(f.stableTurn&&i===1?7*k:0);
+  tr(mouthX,my,(-4-(f.skew||0)*.03)*(f.stableTurn?q:1),()=>{
     if(gap<.04) {
       path([[-w,-smile*5],[0,smile*12,w,-smile*6]],INK,3.9);
     } else {
@@ -206,6 +211,8 @@ export function angledHead(d,i,x,y,yaw=65,tilt=0,f={},scale=1) {
   const {g,tr,oval,path,box,line}=d;
   const v=faceMap(i,yaw),q=v.turn,k=v.k;
   const charcoal='#555357',black='#0b0a10';
+  const stable=f.stableTurn, sign=stable && yaw<0 ? -1 : 1;
+  if(stable && i!==4)v.occlusion=1-easeIn(v.a,.51,.705);
   tr(x,y,tilt,()=>{
     const r=i===5?83:i===3?89:87, ry=i===5?82:86;
     g.lineCap='round';g.lineJoin='round';
@@ -214,35 +221,52 @@ export function angledHead(d,i,x,y,yaw=65,tilt=0,f={},scale=1) {
       oval(bx,-91+q*15,36,34,charcoal,INK,5.5);
       oval(bx+4*q,-72+q*16,30,12,'#f27469',INK,4);
     }
-    if(i===2){
+    if(i===2&&stable){
+      const edge=105-94*q;
+      path([[0,-88],[-95,-99,-123,35,-99,70],[-92,63,-95,73,-87,76],[edge-12,76],[edge+12,64,edge,-78,0,-88]],black,4,black,true);
+    }else if(i===2){
       const edge=96-98*q;
       path([[-2,-88],[-94,-99,-132,24,-96,67],[-95,59,-94,55],[-80,88,-39,79,-24,77],[edge,74],[edge+6,53,edge+9,71],[edge+21,37,edge+8,-67,-2,-88]],black,5,black,true);
     }
-    if(i===3)path([[-63,-22],[-106,-7,-144-9*q,11,-119-8*q,23],[-109-7*q,30,-72,24,-55,18]],INK,5,'#ef3223',true);
+    if(i===3) {
+      const brim=()=>path([[-63,-22],[-106,-7,-144-9*q,11,-119-8*q,23],[-109-7*q,30,-72,24,-55,18]],INK,5,'#ef3223',true);
+      if(stable)tr(0,0,0,brim,.51+.49*q,1);
+      else brim();
+    }
     g.save();
-    if(i===4&&yaw<0)g.scale(-1,1);
+    if((i===4||stable)&&yaw<0)g.scale(-1,1);
     oval(0,0,r,ry,radial(g,27,-28,129,'#ffd1a2',skin),INK,5.6);
     g.clip();
     path([[-58,-85],[-106,22,-45,97,63,58],[9,126,-114,90,-112,-15],[-98,-91]],null,0,'#9d521d44',true);
     g.restore();
-    if(i===1)for (let j=0;j<3;j++) {
-      const a=-6+14*j+q*3;
-      path([[a,-84],[a+3,-104+j*3,a+13,-108+j*4,a+23,-105+j*4]],INK,4.1);
-    }
-    if(i===2) {
+    if(i===1)tr(0,0,0,()=>{
+      for (let j=0;j<3;j++) {
+        const a=-6+14*j+q*3*sign;
+        path([[a,-84],[a+3,-104+j*3,a+13,-108+j*4,a+23,-105+j*4]],INK,4.1);
+      }
+    },sign,1);
+    if(i===2 && stable) {
+      // The clip belongs to the same side of Na's hair as she passes through 0°.
+      tr(0,0,0,()=>{
+        const side=sign*q,part=-12+37*side,l=-85+7*Math.max(0,-side),r=85-7*Math.max(0,side);
+        const ly=-18+17*side,ry=-18-17*side;
+        path([[l,ly],[-76,-114,74,-114,r,ry],[r-12,ry-13,part+22,-34,part,-60],[part-13,-34,l+13,ly-20,l,ly]],black,5,black,true);
+        smoothStar(d,49-34*q*q+9*side,-56-5*q,13,-8);
+      },sign,1);
+    } else if(i===2) {
       const hx=-36+77*q;
       path([[-86,22],[-91,-35,-61,-90,2,-91],[52,-90,82,-55,86,-14],[75,-34,64,-35,hx+21,-46],[hx+28,-39,hx+31,-37],[hx+15,-37,hx,-43,hx-3,-59],[hx-17,-39,hx-49,-51,hx-51,3],[hx-53,27,hx-52,58,hx-78,72],[-108,69,-109,35,-86,22]],black,3,black,true);
       smoothStar(d,60-88*q,-42+7*q,14,-8);
     }
     if(i===3){
-      const cx=9+47*q;
+      const cx=stable?52*q:9+47*q;
       path([[-88,-3],[-95,-117,71,-146,86,-23],[63,-69,-40,-82,-88,-3]],INK,5,'#fa3122',true);
       path([[cx-21,-62+7*q],[cx-21,-84+5*q,cx+18,-79+3*q,cx+20,-54+6*q]],INK,4);
-      path([[cx-14,-61+6*q],[cx-14,-51+5*q,cx-23,-39+4*q],[cx-9,-45,cx-2,-53],[cx-4,-36],[cx+9,-46,cx+12,-58+5*q]],INK,3,black,true);
+      tr(cx,0,0,()=>path([[-14,-61+6*q],[-14,-51+5*q,-23,-39+4*q],[-9,-45,-2,-53],[-4,-36],[9,-46,12,-58+5*q]],INK,3,black,true),sign,1);
     }
     if(i===4)chuTuHair(d,v,r,ry,charcoal);
     if(i===5){
-      const part=-16+68*q;
+      const part=stable?52*q:-16+68*q;
       path([[-82,-2],[-81,-114,73,-113,82,-6-17*q],[74,-24-12*q,part+8,-35,part,-63],[part-19,-22,-66,-28,-82,-2]],INK,4.5,charcoal,true);
     }
     features(d,i,v,{...f,look:(f.look??(yaw<0?-32:32))*(yaw<0?-1:1)});
@@ -265,7 +289,8 @@ export function drawSide(d,p,j=solve(p),options={}) {
   for(const a of options.hideArms||[])arms[a]=false;
   const shown={...p,arms,behind:[true,true]};
   person(d,shown,j,false,true);
-  if(p.yaw==null)drawHead(d.g,p.i,...j.H,roll(p)*R,p.f,p.headScale||1);
+  if(p.paintHead)p.paintHead(d,p,j.H,roll(p));
+  else if(p.yaw==null)drawHead(d.g,p.i,...j.H,roll(p)*R,p.f,p.headScale||1);
   else angledHead(d,p.i,...j.H,p.yaw,roll(p),p.f,p.headScale||1);
   return j;
 }

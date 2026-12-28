@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xưởng nền 2.5D · Hội Người Que</title>
+<style>/*STYLE*/</style></head>
+<body>
+<header>
+ <div class="brand"><svg width="41" height="42" viewBox="0 0 44 44" aria-hidden="true"><path d="M3 27 22 39 41 27" fill="none" stroke="#17725a" stroke-width="3.6" stroke-linejoin="round"/><path d="m3 21 19 11 19-11" fill="#ace2bd" stroke="#176951" stroke-width="3" stroke-linejoin="round"/><path d="M2 16 22 4l20 12-20 12Z" fill="#1b7659"/><path d="M10 17 18 9l6 8 4-4 7 5-13 7Z" fill="#dbf4ce"/><circle cx="27" cy="7" r="4.9" fill="#ffb53f" stroke="#fff" stroke-width="1.6"/></svg><div>Xưởng nền 2.5D<small>Hội Người Que</small></div></div>
+ <div class="row edit"><button id="undo" title="Hoàn tác (Ctrl + Z)" data-icon="undo"></button><button id="redo" title="Làm lại (Ctrl + Y)" data-icon="redo"></button><span id="autosave"></span></div>
+ <div class="row actions">
+  <button id="load" title="Mở cấu hình JSON" data-icon="folder"><span>Mở</span></button>
+  <input type="file" id="jsonfile" accept=".json,application/json" hidden>
+  <button id="anti" data-icon="code">Mã cho Anti</button>
+  <button class="primary" id="export" data-icon="export">Xuất nền</button>
+ </div>
+</header>
+<main>
+ <aside id="library">
+  <div class="libtop">
+   <div class="row"><h2>Thư viện nền</h2><span id="total"></span></div>
+   <div class="search"><i data-icon="search"></i><input type="search" id="q" aria-label="Tìm nền" placeholder="Tìm theo tên, đồ vật…"></div>
+   <div class="row"><select id="group" aria-label="Nhóm bối cảnh"><option value="-1">Tất cả bối cảnh</option></select><button id="random" title="Chọn ngẫu nhiên trong nhóm" data-icon="random"></button></div>
+  </div>
+  <div id="tiles"></div>
+ </aside>
+ <section id="work">
+  <div id="topbar" class="row">
+   <h1 id="title"></h1>
+   <div class="row"><select id="ratio" aria-label="Tỉ lệ khung hình"></select>
+   <button title="Vùng an toàn cho phụ đề" id="guide" data-icon="safe"></button>
+   <button title="Phóng lớn hoặc thu gọn (F)" id="big" data-icon="big"></button></div>
+  </div>
+  <div id="stage">
+   <div id="film"><canvas id="screen" width="540" height="960" aria-label="Khung xem nền 2.5D"></canvas><div id="safe" hidden><span>Phụ đề</span></div></div>
+  </div>
+  <div id="bar">
+   <div class="row lane"><span id="time"></span><input type="range" aria-label="Khung hình" id="seek" min="0" max="179" step="1" value="0"><span id="end"></span></div>
+   <div class="row playback">
+    <div class="row"><button id="repeat" title="Lặp lại" data-icon="repeat" aria-pressed="true"></button><span>30 fps</span></div>
+    <div class="row transport">
+     <button title="Đầu cảnh" data-icon="first" id="firstFrame"></button>
+     <button title="Lùi một khung (←)" data-icon="prev" id="prev"></button>
+     <button class="primary" id="play" title="Phát hay dừng (Space)"></button>
+     <button title="Tiến một khung (→)" data-icon="next" id="next"></button>
+     <button title="Cuối cảnh" data-icon="last" id="lastFrame"></button>
+    </div>
+    <select title="Tốc độ xem" aria-label="Tốc độ xem" id="speed"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+   </div>
+  </div>
+ </section>
+ <aside id="inspect">
+  <nav><button data-tab="cam" aria-pressed="true">Máy quay</button><button data-tab="layers">Lớp nền</button><button data-tab="cast">Nhân vật</button></nav>
+  <div id="scroll">
+   <div id="cam">
+    <section id="trans" hidden><h2 id="trname">Chuyển cảnh</h2><label><span id="afrom">Từ</span><select id="first"></select></label><label><span id="bto">Đến</span><select id="second"></select></label><div id="fraction"></div></section>
+    <section><div class="row"><h2>Ánh sáng</h2><button data-icon="reset" id="reset" title="Đặt lại bối cảnh này"></button></div><div id="times"></div></section>
+    <section><h2>Chuyển động</h2>
+     <div class="row"><select id="camera" aria-label="Chuyển động camera"></select><button id="reverse" data-icon="swap" title="Đảo chiều máy"></button></div>
+     <div id="power"></div>
+     <label>Thời lượng <div class="num"><input id="duration" aria-label="Số giây" type="number" min="1" max="60" step="1" value="6">giây</div></label>
+    </section>
+    <section><h2>Khung hình</h2><div id="lens"></div><button id="center" data-icon="move">Đưa máy về giữa</button></section>
+    <section><h2>Không khí</h2><div id="atmos"></div><button id="change" data-icon="random">Đổi chi tiết nền</button></section>
+   </div>
+   <div id="layers" hidden>
+    <section><h2>Thứ tự lớp</h2><p>Lớp ở trên nằm gần máy hơn. Chọn một lớp rồi kéo trên khung xem.</p><div id="layerList"></div></section>
+    <section><div class="row"><h2 id="lname"></h2><button id="reLayer" data-icon="reset" title="Đặt lại lớp"></button></div><div id="moveLayer"></div></section>
+   </div>
+   <div id="cast" hidden>
+    <section><h2>Thử tỉ lệ nhân vật</h2><p>Chọn người rồi kéo trên sàn. Bóng và kích thước thay đổi theo vị trí.</p>
+    <div id="actors"></div><button id="clearCast" data-icon="hide">Ẩn nhân vật</button></section>
+    <section id="pose"><h2>Tư thế và vị trí</h2><div id="moves"></div></section>
+   </div>
+  </div>
+  <div id="tip"><i data-icon="move"></i><span>Kéo trong khung để dịch máy.</span></div>
+ </aside>
+</main>
+<dialog id="dialog"><div class="row"><h2 id="heading"></h2><button title="Đóng" id="close" data-icon="close"></button></div>
+ <div id="handoff">
+  <p>Dán cả đoạn vào Antigravity trong dự án Hội Người Que. Mã này giữ nguyên các thông số bạn đã chọn.</p>
+  <textarea id="code" spellcheck="false" readonly aria-label="Lệnh và cấu hình cho Antigravity"></textarea>
+  <div class="row"><button id="jsonSave" data-icon="save">Lưu JSON</button><button id="copy" class="primary" data-icon="copy">Sao chép</button></div>
+ </div>
+ <div id="outputs">
+  <fieldset id="opts">
+   <label>Định dạng<select id="format"><option value="mp4">Video MP4</option><option value="png">Ảnh PNG</option><option value="zip">Các lớp PNG + JSON</option><option value="json">Cấu hình JSON</option></select></label>
+   <label id="resrow">Kích thước<select id="res"><option value="1">Full HD</option><option value="0.6666667">HD</option></select></label>
+   <label id="castrow"><span>Kèm nhân vật đang thử</span><input type="checkbox" id="withCast"></label>
+   <p id="summary"></p>
+  </fieldset>
+  <progress value="0" max="1" hidden></progress>
+  <div id="note" role="status"></div>
+  <div class="row foot"><button id="stop" hidden>Dừng xuất</button><button class="primary" id="start" data-icon="save">Tải xuống</button></div>
+ </div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script>/*CODE*/</script>
+<template id="licenses"><!--LICENSE--></template></body></html>

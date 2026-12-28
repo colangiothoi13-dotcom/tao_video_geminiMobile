@@ -700,3 +700,253 @@
   - Bằng chứng QA: `tap-28-dong-xu-bien-mat/qa_v2/` (`contact_sheet_2fps_01..04.png`, `hands_60f_30fps_sh02.png`, `full_s01/s02/s03/s05/s07.png`, `mp4_audio.mp3`).
 - **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (sửa góc nghiêng bình nước `42°`, căn dòng nước rót sát miệng bình & không cắt mắt Kính ở `sh02`, dời cốc nước sang khoảng trống giữa Kính–Na ở `sh07`, thay glyph `→` thành `-`/`=`). Ghi chú thu âm: 3 đoạn đầu (`seg1..3`) thu bằng Gemini `Sulafat`, riêng đoạn cuối (`seg4_ket`) dùng fallback `edge-tts vi-VN-HoaiMyNeural` do cả 4 model Gemini TTS free-tier hết hạn mức ngày `10/day`; nghe lại toàn bộ `mp4_audio.mp3` liền mạch và khớp 100% 21 dòng phụ đề.
 - **Lỗi còn lại**: Không có.
+
+
+## Tập 29 — `tap-29-la-sen-khong-uot`
+- **Tên tập**: Sao lá sen không bao giờ bị ướt? *(Hiệu ứng lá sen / siêu kỵ nước & góc tiếp xúc > 150°)*
+- **Ý tưởng chọn (từ ≥5 phương án nội bộ)**: Chế độ Studio tự động chọn hiện tượng tự nhiên gần gũi tại đầm sen sáng sớm, đối lập giữa khăn vải thấm nước và lá sen sạch bụi.
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `lib_ep_v3/goc-nghieng-tay.mjs`)**: Na (`03-Na.png`), Chú Tư (`05-Chu-Tu.png` — đúng chuẩn `chuTuFace`/`chuTuHair`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `sen` (`morning`) + `studio` (`night`).
+- **So sánh 3 tập gần nhất (`tap-26`, `tap-27`, `tap-28`)**:
+  - Cách kể: So sánh song song hai bề mặt ngay từ cảnh mở đầu (khăn vải loang ướt vs lá sen vo tròn) → nghiêng lá để nước cuốn bụi → soi vi mô gai sáp & túi khí → nêu điều kiện không trầy xước → kết hài hước đội lá sen làm nón che sương.
+  - Bối cảnh/hình ảnh: Cầu gỗ đầm sen buổi sáng (núi xa, thuyền gỗ, hoa sen hồng, tán lá tiền cảnh) kết hợp sơ đồ vi mô `studio night`; khác hẳn hiên gỗ bể kính (`tap-26`), sân bóng bàn hoàng hôn (`tap-27`), quán cà phê tối (`tap-28`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:12.3` (`sh02`) — mặt đầm sen và mạn thuyền phía sau Chú Tư làm rõ vị trí đứng trên cầu gỗ khi chú nghiêng lá thả các giọt nước cuốn bụi rơi thẳng xuống đầm.
+- **Thời lượng thực**: `50,23 giây` (`1507 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `34,7 MB` / `36,388,658` bytes).
+- **Đường dẫn**:
+  - Video: `videoDauRa/tap-29-la-sen-khong-uot.mp4`
+  - Phụ đề: `videoDauRa/tap-29-la-sen-khong-uot.srt`
+  - Bằng chứng QA: `tap-29-la-sen-khong-uot/qa_v2/` (`contact_sheet_2fps_01..03.png`, `hands_60f_30fps_sh02.png`, `full_s01/s02/s04/s06/s07.png`, `cut_check_10s/43s.png`, `mp4_audio.mp3`).
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (đã sửa thiếu import `C`, thêm giọt nước đổ vào khăn & lá sen ở `sh01`, căn khung cận thắt lưng trở lên & cho bụi lăn cùng giọt nước ở `sh02`, bọc pill đáy `sh04`, nâng mũ lá sen lên `y=-402` ở `sh07`). Giọng thu đồng nhất bằng `edge-tts vi-VN-HoaiMyNeural` (`+4%`) do 4 model Gemini TTS free-tier hết hạn mức ngày `10/day`; khớp 100% 18 dòng phụ đề.
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 30 — `tap-30-cat-uot-cung-hon-cat-kho`
+- **Tên tập**: Sao lâu đài cát phải ẩm vừa đủ mới đứng vững? *(Cầu mao dẫn giữa các hạt cát)*
+- **Ý tưởng chọn (từ ≥5 phương án nội bộ)**: Chế độ Studio tự động chọn nghịch lý bãi biển ai cũng từng gặp: quá khô sụp, quá ướt tan nhão, chỉ ẩm ~1–5% mới đứng vững.
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `lib_ep_v3/goc-nghieng-tay.mjs`)**: Tếu (`01-Teu.png`), Kính (`02-Kinh.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `bien` (`noon`) + `studio` (`noon`).
+- **So sánh 3 tập gần nhất (`tap-27`, `tap-28`, `tap-29`)**:
+  - Cách kể: Chuỗi thử – sai 3 cấp độ độ ẩm (khô → ẩm vừa → ngập sũng) → giải thích cầu mao dẫn ở từng khe hạt → hợp tác xây lâu đài hai tầng trước khi sóng tới.
+  - Bối cảnh/hình ảnh: Bãi biển nắng trưa (hải đăng, dừa, thuyền buồm, ô sọc, sao biển tiền cảnh) kết hợp sơ đồ `studio noon` sáng sạch; khác hẳn sân bóng bàn (`tap-27`), quán cà phê (`tap-28`), đầm sen sáng (`tap-29`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:03.0` (`sh01`) — bãi cát vàng phẳng cùng sóng biển trắng phía sau giải thích ngay vì sao Tếu vừa nhấc xô đỏ là đống cát khô sụp phẳng lì xuống bãi.
+- **Thời lượng thực**: `49,47 giây` (`1484 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `25,8 MB` / `27,059,765` bytes).
+- **Đường dẫn**:
+  - Video: `videoDauRa/tap-30-cat-uot-cung-hon-cat-kho.mp4`
+  - Phụ đề: `videoDauRa/tap-30-cat-uot-cung-hon-cat-kho.srt`
+  - Bằng chứng QA: `tap-30-cat-uot-cung-hon-cat-kho/qa_v2/` (`contact_sheet_2fps_01..03.png`, `hands_60f_30fps_sh02.png`, `full_s01/s02/s04/s05/s07.png`, `mp4_audio.mp3`).
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (đã căn lại khung cận `sh02`, bọc pill tương phản cao cho `sh04..06`, nâng 6 hạt cát rơi `sh04` lên 65px tránh chạm pill đáy). Giọng thu đồng nhất bằng `edge-tts vi-VN-HoaiMyNeural` (`+4%`) do Gemini TTS hết hạn mức ngày; khớp 100% 18 dòng phụ đề.
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 31 — `tap-31-lua-trai-khong-tan-khoi`
+- **Tên tập**: Ngồi đâu quanh lửa trại khói cũng bám theo? *(Hiệu ứng chắn gió & túi áp suất thấp cục bộ)*
+- **Ý tưởng chọn (từ ≥5 phương án nội bộ)**: Chế độ Studio tự động chọn tình huống hài cắm trại ban đêm kết hợp cú cắt reverse-shot vật lý.
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `lib_ep_v3/goc-nghieng-tay.mjs`)**: Tếu (`01-Teu.png`), Cô Sáu (`06-Co-Sau.png`), Tép (`04-Tep.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `rung` (`night`) + `studio` (`night`).
+- **So sánh 3 tập gần nhất (`tap-28`, `tap-29`, `tap-30`)**:
+  - Cách kể: Tình huống trớ trêu lặp 2 phía quanh lửa trại (dùng reverse-shot `sh03`) → sơ đồ nhìn từ trên xuống giải thích thân người chắn gió tạo túi áp suất thấp → lùi ra 1 bước hóa giải ngay và kết ấm áp cả hội bên đom đóm.
+  - Bối cảnh/hình ảnh: Rừng thông đêm có lều vàng ấm, trăng tròn, đom đóm bay và đúng 1 đống lửa trại rực sáng của Xưởng nền; khác hẳn quán cà phê (`tap-28`), đầm sen sáng (`tap-29`), bãi biển trưa (`tap-30`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:15.0` (`sh03`) — góc máy đảo ngược quanh lều trại và đống lửa duy nhất cho thấy rõ dù Tếu đổi sang phía đối diện, cột khói vẫn bẻ cong quặt thẳng về mặt cậu.
+- **Thời lượng thực**: `46,03 giây` (`1381 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `23,3 MB` / `24,406,466` bytes).
+- **Đường dẫn**:
+  - Video: `videoDauRa/tap-31-lua-trai-khong-tan-khoi.mp4`
+  - Phụ đề: `videoDauRa/tap-31-lua-trai-khong-tan-khoi.srt`
+  - Bằng chứng QA: `tap-31-lua-trai-khong-tan-khoi/qa_v2/` (`contact_sheet_2fps_01..03.png`, `hands_60f_30fps_sh02.png`, `full_s01/s02/s03/s05/s07.png`, `mp4_audio.mp3`).
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (đã phát hiện & xóa đống lửa vẽ trùng ở nền `rung`, dùng thẳng lửa trại có sẵn ở `(158,-12)` + reverse-shot `sh03`, vẽ rõ dấu X đỏ ở `sh04`, nhấc chữ `"ÁP SUẤT THẤP"` lên trên bầu dục `sh05`, nới khoảng cách `tep/coSau/teu` ở `sh06/sh07`). Giọng thu đồng nhất bằng `edge-tts vi-VN-HoaiMyNeural` (`+4%`) do Gemini TTS hết hạn mức ngày; khớp 100% 18 dòng phụ đề.
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 32 — `tap-32-hieu-ung-zeigarnik-nhac-tai`
+- **Tên tập**: Sao bài hát dở dang cứ lặp mãi trong đầu? *(Hiệu ứng Zeigarnik / vòng lặp trí nhớ ngắn hạn)*
+- **Ý tưởng chọn (từ ≥5 phương án nội bộ)**: Chế độ Studio tự động chọn chủ đề tâm lý học đời thường tại thư viện tối, giải quyết bằng thao tác nhỏ dễ nhớ (nghe nốt 30s cuối).
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `lib_ep_v3/goc-nghieng-tay.mjs`)**: Na (`03-Na.png`), Kính (`02-Kinh.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `sach` (`night`, camera `rack` focus) + `studio` (`night`).
+- **So sánh 3 tập gần nhất (`tap-29`, `tap-30`, `tap-31`)**:
+  - Cách kể: Từ nỗi bực quen thuộc (tắt nhạc giữa điệp khúc → bị earworm quay vòng) → ẩn dụ tab mở / vòng tròn thiếu nốt kết → mẹo nghe nốt đoạn cuối để đóng vòng lặp và học êm ru.
+  - Bối cảnh/hình ảnh: Thư viện đêm ánh đèn bàn vàng ấm, kệ sách sâu nhiều lớp với hiệu ứng `rack focus` và tiền cảnh sách/lọ bút; khác hẳn đầm sen (`tap-29`), bãi biển (`tap-30`), rừng thông cắm trại (`tap-31`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:00.6` (`sh01`) — không gian thư viện đêm tĩnh lặng với ánh đèn chụp phía trên giải thích ngay vì sao Na vội tháo tai nghe giữa điệp khúc để cố ôn bài.
+- **Thời lượng thực**: `41,80 giây` (`1254 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `19,5 MB` / `20,481,551` bytes).
+- **Đường dẫn**:
+  - Video: `videoDauRa/tap-32-hieu-ung-zeigarnik-nhac-tai.mp4`
+  - Phụ đề: `videoDauRa/tap-32-hieu-ung-zeigarnik-nhac-tai.srt`
+  - Bằng chứng QA: `tap-32-hieu-ung-zeigarnik-nhac-tai/qa_v2/` (`contact_sheet_2fps_01..03.png`, `hands_60f_30fps_sh02.png`, `full_s01/s02/s04/s06/s07.png`, `mp4_audio.mp3`).
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (đã sửa tai nghe từ vị trí lệch miệng lên khớp tai `y=-282, s=2.85` rồi trượt mượt xuống cổ `y=-188, s=1.45` ở `sh01`, nâng quỹ đạo nốt nhạc lên `y=-335`, bọc pill đáy `sh05`). Giọng thu đồng nhất bằng `edge-tts vi-VN-HoaiMyNeural` (`+4%`, phát âm `"Zeigarnik"` kiểu phiên âm Việt `"dây-gan-ri-ki"`) do Gemini TTS hết hạn mức ngày; khớp 100% 15 dòng phụ đề.
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 33 — `tap-33-den-long-bay-len-troi`
+- **Tên tập**: Sao đèn trời không có cánh quạt vẫn bay vút? *(Giãn nở nhiệt & lực đẩy nổi Ác-si-mét)*
+- **Ý tưởng chọn (từ ≥5 phương án nội bộ)**: Chế độ Studio tự động chọn hiện tượng giàu hình ảnh trên phố cổ đèn lồng hoàng hôn → đêm, lồng ghép lưu ý an toàn phòng cháy tự nhiên.
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `lib_ep_v3/goc-nghieng-tay.mjs`)**: Tép (`04-Tep.png`), Chú Tư (`05-Chu-Tu.png` — đúng chuẩn `chuTuFace`/`chuTuHair`), Cô Sáu (`06-Co-Sau.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `pho` (`sunset` & `night`) + `sao` (`night`).
+- **So sánh 3 tập gần nhất (`tap-30`, `tap-31`, `tap-32`)**:
+  - Cách kể: Từ đèn giấy rủ mềm tưởng thiếu gió → Chú Tư sưởi ấm kéo đèn bay ngược lên tay Tép → giải thích hạt khí giãn nở & lực đẩy Ác-si-mét → nhắc ngắn gọn điều kiện an toàn phòng cháy → thả đèn lấp lánh trên bầu trời đêm.
+  - Bối cảnh/hình ảnh: Phố cổ treo đèn lồng chuyển sắc từ hoàng hôn ấm (`sunset`) sang đêm sao xanh chàm (`night`) kết hợp nền sơ đồ `sao night`; khác hẳn bãi biển (`tap-30`), rừng thông (`tap-31`), thư viện đêm (`tap-32`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:40.0` (`sh07`) — nền phố đèn lồng đêm sao xanh chàm (`pho night`) tương phản ấm áp với ba chiếc đèn trời vàng rực từ từ bay cao phía trên đầu Tép, Chú Tư và Cô Sáu.
+- **Thời lượng thực**: `43,73 giây` (`1312 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `30,3 MB` / `31,821,322` bytes).
+- **Đường dẫn**:
+  - Video: `videoDauRa/tap-33-den-long-bay-len-troi.mp4`
+  - Phụ đề: `videoDauRa/tap-33-den-long-bay-len-troi.srt`
+  - Bằng chứng QA: `tap-33-den-long-bay-len-troi/qa_v2/` (`contact_sheet_2fps_01..03.png`, `hands_60f_30fps_sh02.png`, `full_s01/s02/s03/s05/s07.png`, `mp4_audio.mp3`).
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (đã nới khoảng cách 3 nhân vật ở `sh01` `hs=0.72` và `sh07` `hs=0.70`, chuyển nền kết `sh07` từ không gian `sao` có hành tinh sang phố đêm đầy sao `pho night` hợp bối cảnh, bọc pill đáy `sh04/sh05`). Giọng thu đồng nhất bằng `edge-tts vi-VN-HoaiMyNeural` (`+4%`) do Gemini TTS hết hạn mức ngày; khớp 100% 15 dòng phụ đề.
+- **Lỗi còn lại**: Không có.
+
+## Tập 44 — `tap-44-phao-hoa-giao-thua-cham-tieng`
+- **Tên tập**: Pháo hoa Giao thừa bừng sáng trước, sao nổ sau? *(Chênh lệch tốc độ ánh sáng vs âm thanh)*
+- **Khóa dịp lễ (`PROMPT-TAP-DIP-LE.md`)**: `DIP_LE | khoa=tet-duong-2027 | ngay=2027-01-01 | phat=2026-12-26 | tap=44 | trang_thai=da-xong | nguon=https://bamgio.com/lich-nghi-tet-duong-lich-2027` (1 tập lễ duy nhất trong cửa sổ 0–7 ngày).
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs` + `quay-mat-164.mjs`)**: Tếu (`01-Teu.png`), Na (`03-Na.png`), Chú Tư (`05-Chu-Tu.png` — đúng chuẩn `chuTuFace`/`chuTuHair` + `followTrack`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `pho` (`night`) — **0 dùng `preset("studio")`**, giải thích ngay trên bầu trời đêm bằng thước khoảng cách `~1 km` và sóng âm loang dần.
+- **So sánh 3 tập gần nhất (`tap-35`, `tap-36`, `tap-37`)**:
+  - Cách kể: Mở bằng khoảnh khắc đếm ngược `00:00` + chớp sáng pháo hoa → im lặng thật → tiếng nổ *ĐÙNG!* dội tới (dùng âm thanh làm bằng chứng trực tiếp) → đo khoảng cách ~1 km ngay trên trời đêm → lần 2 đếm nhịp khớp tiếng nổ.
+  - Bối cảnh/hình ảnh: Phố đêm Tết Dương lịch 2027 đầy pháo hoa & đèn lồng; khác hẳn trạm buýt hoàng hôn (`tap-35`), đồi cỏ ban ngày (`tap-36`), phòng khách (`tap-37`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:00.55 – 00:02.05` (`sh01`) — chớp pháo hoa bừng sáng trên nền trời phố đêm, khoảng lặng 1,5 giây rồi mới dội tiếng `firework_boom.wav` khiến khán giả tự cảm nhận độ trễ bằng tai trước khi nghe lời giải.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh01` ngước nhìn/chờ tiếng nổ khớp audio delay; `sh03` Chú Tư `followTrack` quay đầu mượt qua `0°` (`turn_hand_60f_30fps_sh03.png` trích ở `14.34s`, tóc mai ôm cong, chân mày sạch, ria mép/mắt/miệng đồng bộ, ngón chỉ pháo hoa tách rõ khỏi má).
+- **Thời lượng thực**: `48,00 giây` (`1440 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `37,65 MB` / `37,651,998` bytes).
+- **Giọng kể**: `gTTS/vi` đồng nhất 4 đoạn cảm xúc (`atempo=1.04x`, do Gemini TTS/`edge-tts` rớt kết nối), khớp 100% 15 dòng phụ đề + 8 SFX (2× `firework_boom.wav`).
+- **Đường dẫn**: `videoDauRa/tap-44-phao-hoa-giao-thua-cham-tieng.mp4`, `videoDauRa/tap-44-phao-hoa-giao-thua-cham-tieng.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (đã sửa ngón chỉ `sh03` khỏi má Chú Tư và nâng nhãn `"Âm thanh ~343 m/s"` lên trên cung sóng âm `sh04`).
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 45 — `tap-45-trai-chuoi-chin-cung-tao`
+- **Tên tập**: Sao chuối xanh bỏ chung táo trong túi giấy lại chín nhanh gấp bội? *(Khí ethylene `C2H4` tự nhiên)*
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs`)**: Cô Sáu (`06-Co-Sau.png`), Tép (`04-Tep.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `bep` (`morning` → `noon`) — **0 dùng `preset("studio")`**.
+- **So sánh 3 tập gần nhất (`tap-36`, `tap-37`, `tap-44`)**:
+  - Cách kể: Thử nghiệm đối chứng tại nhà bếp (chuối lẻ ngoài bàn vs chuối + táo trong túi giấy) → qua 1 đêm lộ kết quả rõ ràng → mặt cắt túi giấy minh họa khí `C2H4` → lưu ý điều kiện dùng túi giấy thoáng hơi thay ni-lông kín.
+  - Bối cảnh/hình ảnh: Căn bếp gỗ ấm sáng cửa sổ nhìn ra vườn cây; khác hẳn đồi cỏ (`tap-36`), phòng khách (`tap-37`), phố đêm Tết (`tap-44`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:13.0 – 00:19.9` (`sh03`) — `SÁNG HÔM SAU` ngay trong gian bếp quen thuộc đặt song song kết quả `Ngoài túi: xanh cứng` vs `Trong túi: vàng ươm!` phía trên Cô Sáu và Tép.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh01` Cô Sáu cầm chuối xanh với ngón `grip` sạch; `sh02` Tép cầm táo đỏ thả vào túi giấy trên quầy bếp (`turn_hand_60f_30fps_sh02.png` ở `6.07s`, cổ tay liền mạch, không chồng tay); `sh06` Tép cầm chuối vàng chín sạch đẹp.
+- **Thời lượng thực**: `46,00 giây` (`1380 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `23,29 MB` / `23,290,235` bytes).
+- **Giọng kể**: `gTTS/vi` đồng nhất 4 đoạn cảm xúc (`atempo=1.12x`), khớp 100% 12 dòng phụ đề + 6 SFX.
+- **Đường dẫn**: `videoDauRa/tap-45-trai-chuoi-chin-cung-tao.mp4`, `videoDauRa/tap-45-trai-chuoi-chin-cung-tao.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (pre-check đã nâng thẻ so sánh `sh03` khỏi búi tóc Cô Sáu và nâng túi giấy `sh05` khỏi nhãn `"Túi giấy: thoáng ẩm"`).
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 46 — `tap-46-bong-bay-dinh-len-tran`
+- **Tên tập**: Bóng bay cọ tóc vài giây sao dán chặt lên tường không rơi? *(Tĩnh điện & phân cực cảm ứng)*
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs`)**: Na (`03-Na.png`), Kính (`02-Kinh.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `khach` (`morning`) — **0 dùng `preset("studio")`**.
+- **So sánh 3 tập gần nhất (`tap-37`, `tap-44`, `tap-45`)**:
+  - Cách kể: Sự cố hết băng dính trang trí phòng → bóng rơi thẳng xuống sàn → thử cọ nhẹ lên tóc Na → thả hai tay bóng bám lơ lửng → kính lúp điểm chạm điện tích `(-)/(+)` → điều kiện trời khô vs nồm ẩm → kết 2 quả bóng vàng + đỏ bên cửa sổ.
+  - Bối cảnh/hình ảnh: Phòng khách sáng rèm xanh, giá sách, sofa và chậu hoa tiền cảnh; khác hẳn phố đêm (`tap-44`) và nhà bếp (`tap-45`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:11.0 – 00:16.0` (`sh03`) — sau khi buông cả hai tay ngay trong phòng khách, quả bóng đỏ vẫn bám chặt lơ lửng bên tường phải đối lập hoàn toàn với cú rơi tự do ở `sh01`.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh01` Kính thả tay bóng rơi thẳng xuống; `sh02` Kính đưa tay cọ bóng đỏ qua lại trên đỉnh tóc Na (`turn_hand_60f_30fps_sh02.png` ở `5.93s`, cổ tay & biểu cảm Na/Kính mượt 60 khung); `sh03` Kính hạ hai tay bóng vẫn dính tường.
+- **Thời lượng thực**: `38,73 giây` (`1162 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `21,64 MB` / `21,643,284` bytes).
+- **Giọng kể**: `edge-tts/vi-VN-HoaiMyNeural` đồng nhất 4 đoạn cảm xúc (`atempo=1.00x`), khớp 100% 13 dòng phụ đề + 6 SFX.
+- **Đường dẫn**: `videoDauRa/tap-46-bong-bay-dinh-len-tran.mp4`, `videoDauRa/tap-46-bong-bay-dinh-len-tran.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (pre-check đã kéo Kính đứng gần hơn `tr(88)` và nâng quả bóng sát đỉnh tóc Na ở `sh02`).
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 47 — `tap-47-day-giay-tu-tuot-khi-chay`
+- **Tên tập**: Sao dây giày buộc kỹ vẫn tự bung phăng khi chạy? *(2 lực phối hợp UC Berkeley 2017)*
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs` + `quay-mat-164.mjs`)**: Tếu (`01-Teu.png` — chạy ngang mượt bằng `drawFrame('chay')` kèm `gaze` liếc quay nhìn Tép!), Tép (`04-Tep.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `doi` (`morning`) — **0 dùng `preset("studio")`**.
+- **So sánh 3 tập gần nhất (`tap-44`, `tap-45`, `tap-46`)**:
+  - Cách kể: Chạy sải dài trên đồi cỏ sáng → Tép gọi từ phía sau, Tếu ngoái lại thấy dây bung → cutaway 2 lực (`~7G` dậm đất + quán tính vung chân) → so sánh nút lệch dọc vs nút vuông ngang → Tếu phóng tiếp chắc nịch.
+  - Bối cảnh/hình ảnh: Ngoại cảnh đồi cỏ đường mòn đất nắng sớm có chim bay, tán cây và bụi hoa tiền cảnh; khác hẳn phố đêm (`tap-44`), gian bếp (`tap-45`), phòng khách (`tap-46`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:02.0 – 00:04.0` (`sh01`) — trên đường mòn đồi cỏ, Tếu chạy ngang `drawFrame('chay')` và liếc đầu quay lại (`gaze`) về phía Tép đang vẫy gọi, mở tự nhiên câu hỏi vì sao dây giày bung khi chạy.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh01` `turn_hand_60f_30fps_sh01.png` (`2.0–4.0s`) xác nhận dáng chạy `drawFrame('chay')` + `gaze` chuyển mượt giữa góc nghiêng `+71°` và liếc sau `-18°`, chân tay sạch không trượt; `sh02` khung inset giày bung phăng bên phải tách hẳn khỏi chân Tếu và cao trên vùng phụ đề; `sh05` Tếu chạy thoát sạch khỏi khung.
+- **Thời lượng thực**: `45,10 giây` (`1353 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `22,81 MB` / `22,805,943` bytes).
+- **Giọng kể**: `gTTS/vi` đồng nhất 4 đoạn cảm xúc (`atempo=1.07x`), khớp 100% 12 dòng phụ đề + 5 SFX.
+- **Đường dẫn**: `videoDauRa/tap-47-day-giay-tu-tuot-khi-chay.mp4`, `videoDauRa/tap-47-day-giay-tu-tuot-khi-chay.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (pre-check đã chuyển giày `sh02` từ đè bụng/đầu gối sang ô inset trắng rõ nét bên phải trên vùng phụ đề).
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 48 — `tap-48-uong-nuoc-da-buot-tran`
+- **Tên tập**: Uống nước đá vào miệng mà sao nhói tận trán? *(Dây thần kinh sinh ba / Brain Freeze)*
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs` + `quay-mat-164.mjs`)**: Tếu (`01-Teu.png`), Chú Tư (`05-Chu-Tu.png` — bản chỉnh chuẩn `chuTuFace`/`chuTuHair` + `followTrack`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `pho` (`noon`) — **0 dùng `preset("studio")`**.
+- **So sánh 3 tập gần nhất (`tap-45`, `tap-46`, `tap-47`)**:
+  - Cách kể: Húp ngụm đá bào giữa trưa nắng gắt → 2 giây sau ôm trán nhăn mặt → sơ đồ dây thần kinh sinh ba nổi ngay trên nền phố trưa → Chú Tư quay sang chỉ mẹo ấn lưỡi ấm lên vòm miệng → Tếu nhấp từng ngụm nhỏ cùng Chú Tư.
+  - Bối cảnh/hình ảnh: Phố cổ trưa nắng giàn hoa giấy & đèn lồng ấm; khác hẳn nhà bếp (`tap-45`), phòng khách (`tap-46`), đồi cỏ sáng (`tap-47`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:05.6 – 00:13.8` (`sh02`) — giữa phố trưa nắng gắt đầy hoa giấy, Tếu nhăn mặt ôm trán kèm tia chớp xanh trên trán tạo ngay nghịch lý thị giác *uống ở miệng nhưng đau ở đầu*.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh01` Tếu cầm ly đá bào ống hút đỏ bằng ngón `grip` sạch; `sh02` tay Tếu chạm đúng thái dương/trán khi nhăn mặt; `sh04` `turn_hand_60f_30fps_sh04.png` (`26.29–28.29s`) xác nhận Chú Tư quay đầu mượt bằng `followTrack` qua `0°` (tóc mai ôm cong, chân mày sạch, mắt–ria mép–miệng đồng bộ); `sh05` Tếu cầm ly đá bào nhấp nhỏ bên Chú Tư.
+- **Thời lượng thực**: `40,53 giây` (`1216 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `32,63 MB` / `32,631,851` bytes).
+- **Giọng kể**: `gTTS/vi` đồng nhất 4 đoạn cảm xúc (`atempo=1.00x`), khớp 100% 11 dòng phụ đề + 5 SFX.
+- **Đường dẫn**: `videoDauRa/tap-48-uong-nuoc-da-buot-tran.mp4`, `videoDauRa/tap-48-uong-nuoc-da-buot-tran.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (pre-check đã đẩy bầu đầu `sh03` sang trái `x=445` và bọc 3 nhãn dark-pill tương phản cao hoàn toàn ngoài viền đầu).
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 49 — `tap-49-tay-ngam-nuoc-nhan-nheo`
+- **Tên tập**: Ngâm tay nước lâu sao đầu ngón nhăn nheo? *(Co mạch giao cảm tạo rãnh thoát nước)*
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs` + `quay-mat-164.mjs`)**: Tép (`04-Tep.png`), Na (`03-Na.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `sen` (`morning`) — **0 dùng `preset("studio")`**.
+- **So sánh 3 tập gần nhất (`tap-46`, `tap-47`, `tap-48`)**:
+  - Cách kể: Trò nhặt bi ướt hụt tay bên bến sen → ngón tay nhăn kẹp phát dính ngay → cutaway mạch máu co nhỏ & rãnh thoát nước như gai lốp xe → điều kiện dây thần kinh ngón còn nguyên vẹn → thi vớt sạch bi.
+  - Bối cảnh/hình ảnh: Bến gỗ đầm sen sáng hồng; khác hẳn phòng khách (`tap-46`), đồi cỏ (`tap-47`), phố trưa (`tap-48`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:01.0 – 00:06.0` (`sh01`) — chậu nước cùng viên bi xanh đặt ngay giữa bến gỗ đầm sen sáng thể hiện trực tiếp cảnh nhặt bi trơn trượt.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh02` `turn_hand_60f_30fps_sh02.png` (`6.77–8.77s`) xác nhận Tép kẹp viên bi xanh mượt bằng `grip` `pinch`, tách rõ khoảng cách với ô inset `BÁM CHẮC!`; `sh03` mạch đỏ co lại tạo rãnh thoát nước, chữ `= rãnh` không lỗi font.
+- **Thời lượng thực**: `44,07 giây` (`1322 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `27,07 MB` / `27,074,126` bytes).
+- **Giọng kể**: `gTTS/vi@1.06x` đồng nhất 4 đoạn (`atempo=1.00x`, do `edge-tts` rớt kết nối `1006`), khớp 100% 12 dòng phụ đề + 5 SFX.
+- **Đường dẫn**: `videoDauRa/tap-49-tay-ngam-nuoc-nhan-nheo.mp4`, `videoDauRa/tap-49-tay-ngam-nuoc-nhan-nheo.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (pre-check đã đưa chậu nước vào `sprite()`, nới margin ô inset `sh02`, đổi `→` sang `=`).
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 50 — `tap-50-co-tu-cung-minh-khong-buon`
+- **Tên tập**: Sao người khác cù cười sặc sụa, tự cù lại không buồn? *(Tiểu não & Efference Copy)*
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs` + `quay-mat-164.mjs`)**: Tếu (`01-Teu.png`), Kính (`02-Kinh.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `lop` (`morning`) — **0 dùng `preset("studio")`**.
+- **So sánh 3 tập gần nhất (`tap-47`, `tap-48`, `tap-49`)**:
+  - Cách kể: Tình huống đối đáp hài giờ ra chơi → Tếu tự cù mặt tỉnh bơ `0% BUỒN CƯỜI!` → cutaway tiểu não bắn bản sao lệnh `"Tay mình đấy!"` → điều kiện trễ >0,2s qua tay máy → Tếu đòi cù lại Kính.
+  - Bối cảnh/hình ảnh: Lớp học sáng bảng phấn xanh; khác hẳn đồi cỏ (`tap-47`), phố trưa (`tap-48`), bến sen (`tap-49`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:05.4 – 00:11.2` (`sh02`) — trước bảng phấn xanh lớp học, Tếu tự chọc vào sườn với nét mặt hoàn toàn tỉnh bơ đối lập hẳn tiếng cười `HA HA HA!!` ở `sh01`.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh01` tay Kính vươn chạm sườn Tếu cười tít; `sh02` `turn_hand_60f_30fps_sh02.png` (`5.94–7.94s`) xác nhận tay Tếu tự chạm sườn mượt 60 khung, cổ tay liền mạch.
+- **Thời lượng thực**: `40,50 giây` (`1215 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `12,09 MB` / `12,085,315` bytes).
+- **Giọng kể**: `gTTS/vi@1.06x` đồng nhất 4 đoạn (`atempo=1.00x`), khớp 100% 11 dòng phụ đề + 5 SFX.
+- **Đường dẫn**: `videoDauRa/tap-50-co-tu-cung-minh-khong-buon.mp4`, `videoDauRa/tap-50-co-tu-cung-minh-khong-buon.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** ngay lượt render đầu tiên.
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 51 — `tap-51-cat-hanh-tay-chay-nuoc-mat`
+- **Tên tập**: Sao cắt hành tây cay xè chảy nước mắt? *(Khí `syn-propanethial-S-oxide`)*
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs` + `quay-mat-164.mjs`)**: Chú Tư (`05-Chu-Tu.png` — đúng chuẩn `chuTuFace`/`chuTuHair` + `followTrack`), Cô Sáu (`06-Co-Sau.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `lang` (`morning`) — **0 dùng `preset("studio")`**.
+- **So sánh 3 tập gần nhất (`tap-48`, `tap-49`, `tap-50`)**:
+  - Cách kể: Thái hành trên hiên làng → nước mắt giàn giụa hài hước → cutaway dao phá tế bào sinh khí bay lên tuyến lệ → 3 mẹo thực tế (ướp lạnh, dao sắc, quạt gió) → Chú Tư thái củ lạnh êm ru quay sang cười hiền.
+  - Bối cảnh/hình ảnh: Đường làng cổng ngói lũy tre sáng sớm; khác hẳn phố trưa (`tap-48`), bến sen (`tap-49`), lớp học (`tap-50`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:00.5 – 00:06.2` (`sh01`) — bàn gỗ thái hành tây đặt ngay trước cổng ngói đường làng thoáng gió, nơi Chú Tư vừa hạ dao đã thấy hơi cay bay lên.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh01` dao đặc sắc thái đúng củ hành trên bàn gỗ; `sh02` giọt lệ xanh sạch ngay dưới mắt Chú Tư; `sh05` `turn_hand_60f_30fps_sh05.png` (`37.60–39.60s`) xác nhận Chú Tư `followTrack` quay đầu qua `0°` mượt, tóc mai ôm cong, ria mép/mắt/miệng đồng bộ khi cầm lát hành lạnh.
+- **Thời lượng thực**: `45,10 giây` (`1353 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `21,77 MB` / `21,767,537` bytes).
+- **Giọng kể**: `gTTS/vi@1.06x` đồng nhất 4 đoạn (`atempo=1.02x`), khớp 100% 12 dòng phụ đề + 5 SFX.
+- **Đường dẫn**: `videoDauRa/tap-51-cat-hanh-tay-chay-nuoc-mat.mp4`, `videoDauRa/tap-51-cat-hanh-tay-chay-nuoc-mat.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (pre-check đã đưa bàn hành vào `sprite()`, nâng giọt lệ `y=-268`, đổi `→` sang `=` và dùng `d.poly` lấp đầy lưỡi dao).
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 52 — `tap-52-hat-xi-nham-mat-vang-nhan-cau`
+- **Tên tập**: Hắt xì sao mắt tự nhắm, có thật mở mắt sẽ văng nhãn cầu? *(Phản xạ thân não & 6 cơ ngoại nhãn)*
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs` + `quay-mat-164.mjs`)**: Tếu (`01-Teu.png` + `followTrack`), Na (`03-Na.png`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `tram` (`sunset`) — **0 dùng `preset("studio")`**.
+- **So sánh 3 tập gần nhất (`tap-49`, `tap-50`, `tap-51`)**:
+  - Cách kể: Gió bụi thổi qua trạm buýt → hắt xì nhắm mắt → lo lắng hỏi tin đồn văng nhãn cầu → cutaway phản xạ thân não → bác bỏ tin đồn bằng 6 cơ ngoại nhãn (`HOÀN TOÀN SAI!`) → thói quen che khuỷu tay lịch sự.
+  - Bối cảnh/hình ảnh: Trạm xe buýt hoàng hôn cam tím có xe buýt chạy qua; khác hẳn bến sen (`tap-49`), lớp học (`tap-50`), đường làng (`tap-51`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:01.6 – 00:03.6` (`sh01`) — ngay tại trạm buýt chiều gió bụi, Tếu giơ khuỷu tay che mặt hắt xì mắt nhắm tịt trong khi xe buýt lăn qua phía sau.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh01/05` tay nâng cao che trước miệng/cằm rõ ràng; `sh02` `turn_hand_60f_30fps_sh02.png` (`8.59–10.59s`) xác nhận Tếu `followTrack` quay đầu mượt hỏi Na không lỗi nét mặt.
+- **Thời lượng thực**: `45,13 giây` (`1354 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `15,96 MB` / `15,963,356` bytes).
+- **Giọng kể**: `gTTS/vi@1.06x` đồng nhất 4 đoạn (`atempo=1.04x`), khớp 100% 12 dòng phụ đề + 5 SFX.
+- **Đường dẫn**: `videoDauRa/tap-52-hat-xi-nham-mat-vang-nhan-cau.mp4`, `videoDauRa/tap-52-hat-xi-nham-mat-vang-nhan-cau.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (pre-check đã nâng tay che khuỷu `y=-242` ở `sh01/05`).
+- **Lỗi còn lại**: Không có.
+
+
+## Tập 53 — `tap-53-nuoc-bien-man-song-khong-man`
+- **Tên tập**: Sông ngọt đổ ra biển triệu năm, sao biển vẫn mặn chát? *(Phong hóa đá & bốc hơi giữ muối)*
+- **Diễn viên gốc (`hanh-dong-v3.mjs` + `goc-nghieng-tay.mjs` + `quay-mat-164.mjs`)**: Chú Tư (`05-Chu-Tu.png` — đúng chuẩn `chuTuFace`/`chuTuHair` + `followTrack`), Tép (`04-Tep.png` — dạo biển bằng `drawFrame('di', 3)`).
+- **Xưởng nền 2,5D (`lib_ep_v3/xuong-nen.mjs`)**: `bien` (`sunset`) — **0 dùng `preset("studio")`**.
+- **So sánh 3 tập gần nhất (`tap-50`, `tap-51`, `tap-52`)**:
+  - Cách kể: Nghịch sóng nếm trúng nước biển nhăn mặt `"MẶN CHÁT!!"` → quay hỏi Chú Tư → cutaway vòng tuần hoàn mưa CO2 bào mòn đá → nắng chỉ bốc hơi H2O bỏ lại muối → đối chiếu ~3,5% vs Biển Chết ~30–34% → thong thả dạo biển hoàng hôn.
+  - Bối cảnh/hình ảnh: Bờ biển cát vàng hoàng hôn có hải đăng, dừa, dù sọc, sao biển; khác hẳn lớp học (`tap-50`), đường làng (`tap-51`), trạm buýt (`tap-52`).
+- **Mốc thời gian bối cảnh trực tiếp kể chuyện**: `00:37.8 – 00:45.0` (`sh05`) — khung cảnh bờ biển hoàng hôn ấm áp với hải đăng sáng đèn khi Tép bước đi tự nhiên (`drawFrame('di', 3)`) cạnh Chú Tư.
+- **Kiểm tra động từ trên MP4 (`PROMPT-SOI-HANH-DONG.md`)**: `sh01` Tép chấm giọt nước biển đưa lên miệng nhăn mặt; `sh02` `turn_hand_60f_30fps_sh02.png` (`7.39–9.39s`) xác nhận Chú Tư `followTrack` quay qua `0°` mượt, tóc mai/chân mày/ria mép/miệng sạch; `sh03` vạch bay hơi nằm gọn dưới `Bốc hơi CHỈ H2O`; `sh05` dáng đi `drawFrame('di', 3)` mượt.
+- **Thời lượng thực**: `45,10 giây` (`1353 khung @ 30 fps`, `1080 × 1920`, H.264 + AAC stereo 48 kHz, `20,39 MB` / `20,387,820` bytes).
+- **Giọng kể**: `gTTS/vi@1.06x` đồng nhất 4 đoạn (`atempo=1.15x`), khớp 100% 11 dòng phụ đề + 5 SFX.
+- **Đường dẫn**: `videoDauRa/tap-53-nuoc-bien-man-song-khong-man.mp4`, `videoDauRa/tap-53-nuoc-bien-man-song-khong-man.srt`.
+- **Kết quả tự kiểm tra QA (12/12 tiêu chí)**: **ĐẠT** (pre-check đã đổi `CO₂`/`H₂O` sang `CO2`/`H2O`, lấp đầy núi bằng `d.poly`, nâng `Bốc hơi CHỈ H2O` lên `y=560`).
+- **Lỗi còn lại**: Không có.

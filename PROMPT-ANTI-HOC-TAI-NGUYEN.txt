@@ -1,0 +1,12 @@
+Hãy tiếp nhận cả bộ cũ và bộ mới của Hội Người Que trong dự án đang mở. Lần này chỉ đọc, kiểm tra và báo kết quả. Chưa làm tập phim, sửa tệp, tạo giọng, gửi hay đăng bất cứ thứ gì.
+
+1. Đọc AGENTS.md, Bo-9-nhan-vat/README.md, PROMPT-XUONG-DIEN.md và Bo-9-nhan-vat/Danh-muc-Anti.json. Xem ảnh Bo-9-nhan-vat/Bang-21-phan-canh.jpg và các tệp cảnh trong Bo-9-nhan-vat/Canh/. Đối chiếu các hướng dẫn PROMPT-XUONG-NEN.md, PROMPT-QUAY-MAT-164.md, PROMPT-GOC-NGHIENG-CAN-TAY.md và PROMPT-SOI-HANH-DONG.md. Xem mẫu hình hoặc video có sẵn nếu công cụ cho phép.
+
+2. Kiểm tra cả 6 vai gốc lẫn Mây, Bắp, Dâu. Khi vai chính hoặc bạn diễn là khách mời, dùng drawFrame từ lib_ep_v3/khach-moi.mjs. Dùng render và frameCount từ lib_ep_v3/xuong-mo-rong.mjs cho JSON của xưởng, bấm nút và nâng cốc. Phân biệt động tác V3, tương tác tay và biểu cảm. Số thứ tự ô ở video bắt đầu từ 1, mã nhân vật bắt đầu từ 0.
+
+3. Từ gốc dự án, chạy lệnh kiểm tra chỉ đọc sau nếu được phép.
+node xuong-mo-rong/goi-phan-canh.mjs
+
+4. Báo ngắn bằng tiếng Việt số nhân vật, động tác, biểu cảm, tương tác, nền và cảnh thực tế. Đọc các JSON số 01, 02 và 20 rồi nêu ai làm gì, góc máy và mốc xem từng cảnh. Cho biết kết quả lệnh kiểm tra. Nêu đúng phần nào chưa mở được hoặc chưa chạy được. Dừng sau khi báo cáo.
+
+Khi tôi giao tập mới, hãy tự chọn người và bối cảnh theo câu chuyện. Có thể đổi góc, thay đạo cụ, viết cảnh mới và dựng động tác còn thiếu. Dùng mẫu làm tham chiếu, tránh lặp nguyên cảnh, lưới giới thiệu hoặc một công thức mở đầu. Giữ nhận diện nhân vật, tính liên tục của tay và vật, lời thoại, âm thanh, phụ đề và quy trình kiểm tra phim của dự án.

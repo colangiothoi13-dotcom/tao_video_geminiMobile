@@ -1,0 +1,18 @@
+{
+  "name": "xuong-nen-hoi-nguoi-que",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node dong-goi.mjs",
+    "test": "cd .. && node xuong-nen/kiem-tra.mjs",
+    "pack:png": "cd .. && node xuong-nen/goi-anh.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.3",
+    "mediabunny": "1.66.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.0"
+  }
+}
